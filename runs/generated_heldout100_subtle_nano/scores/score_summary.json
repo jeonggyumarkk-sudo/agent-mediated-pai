@@ -1,0 +1,8 @@
+{
+  "predictions": 300,
+  "scored_slots": 2400,
+  "attribute_scores": "runs\\generated_heldout100_subtle_nano\\scores\\attribute_scores.csv",
+  "condition_summary": "runs\\generated_heldout100_subtle_nano\\scores\\condition_summary.csv",
+  "condition_attribute_summary": "runs\\generated_heldout100_subtle_nano\\scores\\condition_attribute_summary.csv",
+  "condition_deltas": "runs\\generated_heldout100_subtle_nano\\scores\\condition_deltas.csv"
+}

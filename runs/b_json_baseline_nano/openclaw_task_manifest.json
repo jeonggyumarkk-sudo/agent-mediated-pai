@@ -1,0 +1,2108 @@
+{
+  "run_id": "b_json_baseline_nano",
+  "prompt_version": "openclaw-runtime-v2",
+  "task_count": 300,
+  "tasks": [
+    {
+      "profile_id": "pers1",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_A\\output.json"
+    },
+    {
+      "profile_id": "pers1",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_B\\output.json"
+    },
+    {
+      "profile_id": "pers1",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers1_C\\output.json"
+    },
+    {
+      "profile_id": "pers103",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_A\\output.json"
+    },
+    {
+      "profile_id": "pers103",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_B\\output.json"
+    },
+    {
+      "profile_id": "pers103",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers103_C\\output.json"
+    },
+    {
+      "profile_id": "pers105",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_A\\output.json"
+    },
+    {
+      "profile_id": "pers105",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_B\\output.json"
+    },
+    {
+      "profile_id": "pers105",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers105_C\\output.json"
+    },
+    {
+      "profile_id": "pers106",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_A\\output.json"
+    },
+    {
+      "profile_id": "pers106",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_B\\output.json"
+    },
+    {
+      "profile_id": "pers106",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers106_C\\output.json"
+    },
+    {
+      "profile_id": "pers108",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_A\\output.json"
+    },
+    {
+      "profile_id": "pers108",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_B\\output.json"
+    },
+    {
+      "profile_id": "pers108",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers108_C\\output.json"
+    },
+    {
+      "profile_id": "pers11",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_A\\output.json"
+    },
+    {
+      "profile_id": "pers11",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_B\\output.json"
+    },
+    {
+      "profile_id": "pers11",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers11_C\\output.json"
+    },
+    {
+      "profile_id": "pers113",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_A\\output.json"
+    },
+    {
+      "profile_id": "pers113",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_B\\output.json"
+    },
+    {
+      "profile_id": "pers113",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers113_C\\output.json"
+    },
+    {
+      "profile_id": "pers115",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_A\\output.json"
+    },
+    {
+      "profile_id": "pers115",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_B\\output.json"
+    },
+    {
+      "profile_id": "pers115",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers115_C\\output.json"
+    },
+    {
+      "profile_id": "pers116",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_A\\output.json"
+    },
+    {
+      "profile_id": "pers116",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_B\\output.json"
+    },
+    {
+      "profile_id": "pers116",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers116_C\\output.json"
+    },
+    {
+      "profile_id": "pers122",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_A\\output.json"
+    },
+    {
+      "profile_id": "pers122",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_B\\output.json"
+    },
+    {
+      "profile_id": "pers122",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers122_C\\output.json"
+    },
+    {
+      "profile_id": "pers125",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_A\\output.json"
+    },
+    {
+      "profile_id": "pers125",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_B\\output.json"
+    },
+    {
+      "profile_id": "pers125",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers125_C\\output.json"
+    },
+    {
+      "profile_id": "pers128",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_A\\output.json"
+    },
+    {
+      "profile_id": "pers128",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_B\\output.json"
+    },
+    {
+      "profile_id": "pers128",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers128_C\\output.json"
+    },
+    {
+      "profile_id": "pers129",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_A\\output.json"
+    },
+    {
+      "profile_id": "pers129",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_B\\output.json"
+    },
+    {
+      "profile_id": "pers129",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers129_C\\output.json"
+    },
+    {
+      "profile_id": "pers130",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_A\\output.json"
+    },
+    {
+      "profile_id": "pers130",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_B\\output.json"
+    },
+    {
+      "profile_id": "pers130",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers130_C\\output.json"
+    },
+    {
+      "profile_id": "pers131",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_A\\output.json"
+    },
+    {
+      "profile_id": "pers131",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_B\\output.json"
+    },
+    {
+      "profile_id": "pers131",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers131_C\\output.json"
+    },
+    {
+      "profile_id": "pers133",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_A\\output.json"
+    },
+    {
+      "profile_id": "pers133",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_B\\output.json"
+    },
+    {
+      "profile_id": "pers133",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers133_C\\output.json"
+    },
+    {
+      "profile_id": "pers134",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_A\\output.json"
+    },
+    {
+      "profile_id": "pers134",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_B\\output.json"
+    },
+    {
+      "profile_id": "pers134",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers134_C\\output.json"
+    },
+    {
+      "profile_id": "pers135",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_A\\output.json"
+    },
+    {
+      "profile_id": "pers135",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_B\\output.json"
+    },
+    {
+      "profile_id": "pers135",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers135_C\\output.json"
+    },
+    {
+      "profile_id": "pers138",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_A\\output.json"
+    },
+    {
+      "profile_id": "pers138",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_B\\output.json"
+    },
+    {
+      "profile_id": "pers138",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers138_C\\output.json"
+    },
+    {
+      "profile_id": "pers139",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_A\\output.json"
+    },
+    {
+      "profile_id": "pers139",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_B\\output.json"
+    },
+    {
+      "profile_id": "pers139",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers139_C\\output.json"
+    },
+    {
+      "profile_id": "pers14",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_A\\output.json"
+    },
+    {
+      "profile_id": "pers14",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_B\\output.json"
+    },
+    {
+      "profile_id": "pers14",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers14_C\\output.json"
+    },
+    {
+      "profile_id": "pers141",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_A\\output.json"
+    },
+    {
+      "profile_id": "pers141",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_B\\output.json"
+    },
+    {
+      "profile_id": "pers141",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers141_C\\output.json"
+    },
+    {
+      "profile_id": "pers148",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_A\\output.json"
+    },
+    {
+      "profile_id": "pers148",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_B\\output.json"
+    },
+    {
+      "profile_id": "pers148",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers148_C\\output.json"
+    },
+    {
+      "profile_id": "pers154",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_A\\output.json"
+    },
+    {
+      "profile_id": "pers154",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_B\\output.json"
+    },
+    {
+      "profile_id": "pers154",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers154_C\\output.json"
+    },
+    {
+      "profile_id": "pers157",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_A\\output.json"
+    },
+    {
+      "profile_id": "pers157",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_B\\output.json"
+    },
+    {
+      "profile_id": "pers157",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers157_C\\output.json"
+    },
+    {
+      "profile_id": "pers16",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_A\\output.json"
+    },
+    {
+      "profile_id": "pers16",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_B\\output.json"
+    },
+    {
+      "profile_id": "pers16",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers16_C\\output.json"
+    },
+    {
+      "profile_id": "pers166",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_A\\output.json"
+    },
+    {
+      "profile_id": "pers166",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_B\\output.json"
+    },
+    {
+      "profile_id": "pers166",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers166_C\\output.json"
+    },
+    {
+      "profile_id": "pers167",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_A\\output.json"
+    },
+    {
+      "profile_id": "pers167",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_B\\output.json"
+    },
+    {
+      "profile_id": "pers167",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers167_C\\output.json"
+    },
+    {
+      "profile_id": "pers168",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_A\\output.json"
+    },
+    {
+      "profile_id": "pers168",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_B\\output.json"
+    },
+    {
+      "profile_id": "pers168",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers168_C\\output.json"
+    },
+    {
+      "profile_id": "pers170",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_A\\output.json"
+    },
+    {
+      "profile_id": "pers170",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_B\\output.json"
+    },
+    {
+      "profile_id": "pers170",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers170_C\\output.json"
+    },
+    {
+      "profile_id": "pers172",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_A\\output.json"
+    },
+    {
+      "profile_id": "pers172",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_B\\output.json"
+    },
+    {
+      "profile_id": "pers172",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers172_C\\output.json"
+    },
+    {
+      "profile_id": "pers184",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_A\\output.json"
+    },
+    {
+      "profile_id": "pers184",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_B\\output.json"
+    },
+    {
+      "profile_id": "pers184",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers184_C\\output.json"
+    },
+    {
+      "profile_id": "pers186",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_A\\output.json"
+    },
+    {
+      "profile_id": "pers186",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_B\\output.json"
+    },
+    {
+      "profile_id": "pers186",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers186_C\\output.json"
+    },
+    {
+      "profile_id": "pers190",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_A\\output.json"
+    },
+    {
+      "profile_id": "pers190",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_B\\output.json"
+    },
+    {
+      "profile_id": "pers190",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers190_C\\output.json"
+    },
+    {
+      "profile_id": "pers192",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_A\\output.json"
+    },
+    {
+      "profile_id": "pers192",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_B\\output.json"
+    },
+    {
+      "profile_id": "pers192",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers192_C\\output.json"
+    },
+    {
+      "profile_id": "pers194",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_A\\output.json"
+    },
+    {
+      "profile_id": "pers194",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_B\\output.json"
+    },
+    {
+      "profile_id": "pers194",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers194_C\\output.json"
+    },
+    {
+      "profile_id": "pers196",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_A\\output.json"
+    },
+    {
+      "profile_id": "pers196",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_B\\output.json"
+    },
+    {
+      "profile_id": "pers196",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers196_C\\output.json"
+    },
+    {
+      "profile_id": "pers198",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_A\\output.json"
+    },
+    {
+      "profile_id": "pers198",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_B\\output.json"
+    },
+    {
+      "profile_id": "pers198",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers198_C\\output.json"
+    },
+    {
+      "profile_id": "pers201",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_A\\output.json"
+    },
+    {
+      "profile_id": "pers201",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_B\\output.json"
+    },
+    {
+      "profile_id": "pers201",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers201_C\\output.json"
+    },
+    {
+      "profile_id": "pers202",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_A\\output.json"
+    },
+    {
+      "profile_id": "pers202",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_B\\output.json"
+    },
+    {
+      "profile_id": "pers202",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers202_C\\output.json"
+    },
+    {
+      "profile_id": "pers204",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_A\\output.json"
+    },
+    {
+      "profile_id": "pers204",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_B\\output.json"
+    },
+    {
+      "profile_id": "pers204",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers204_C\\output.json"
+    },
+    {
+      "profile_id": "pers209",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_A\\output.json"
+    },
+    {
+      "profile_id": "pers209",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_B\\output.json"
+    },
+    {
+      "profile_id": "pers209",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers209_C\\output.json"
+    },
+    {
+      "profile_id": "pers214",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_A\\output.json"
+    },
+    {
+      "profile_id": "pers214",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_B\\output.json"
+    },
+    {
+      "profile_id": "pers214",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers214_C\\output.json"
+    },
+    {
+      "profile_id": "pers22",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_A\\output.json"
+    },
+    {
+      "profile_id": "pers22",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_B\\output.json"
+    },
+    {
+      "profile_id": "pers22",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers22_C\\output.json"
+    },
+    {
+      "profile_id": "pers220",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_A\\output.json"
+    },
+    {
+      "profile_id": "pers220",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_B\\output.json"
+    },
+    {
+      "profile_id": "pers220",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers220_C\\output.json"
+    },
+    {
+      "profile_id": "pers222",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_A\\output.json"
+    },
+    {
+      "profile_id": "pers222",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_B\\output.json"
+    },
+    {
+      "profile_id": "pers222",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers222_C\\output.json"
+    },
+    {
+      "profile_id": "pers223",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_A\\output.json"
+    },
+    {
+      "profile_id": "pers223",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_B\\output.json"
+    },
+    {
+      "profile_id": "pers223",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers223_C\\output.json"
+    },
+    {
+      "profile_id": "pers225",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_A\\output.json"
+    },
+    {
+      "profile_id": "pers225",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_B\\output.json"
+    },
+    {
+      "profile_id": "pers225",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers225_C\\output.json"
+    },
+    {
+      "profile_id": "pers228",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_A\\output.json"
+    },
+    {
+      "profile_id": "pers228",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_B\\output.json"
+    },
+    {
+      "profile_id": "pers228",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers228_C\\output.json"
+    },
+    {
+      "profile_id": "pers230",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_A\\output.json"
+    },
+    {
+      "profile_id": "pers230",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_B\\output.json"
+    },
+    {
+      "profile_id": "pers230",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers230_C\\output.json"
+    },
+    {
+      "profile_id": "pers232",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_A\\output.json"
+    },
+    {
+      "profile_id": "pers232",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_B\\output.json"
+    },
+    {
+      "profile_id": "pers232",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers232_C\\output.json"
+    },
+    {
+      "profile_id": "pers233",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_A\\output.json"
+    },
+    {
+      "profile_id": "pers233",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_B\\output.json"
+    },
+    {
+      "profile_id": "pers233",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers233_C\\output.json"
+    },
+    {
+      "profile_id": "pers236",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_A\\output.json"
+    },
+    {
+      "profile_id": "pers236",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_B\\output.json"
+    },
+    {
+      "profile_id": "pers236",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers236_C\\output.json"
+    },
+    {
+      "profile_id": "pers239",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_A\\output.json"
+    },
+    {
+      "profile_id": "pers239",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_B\\output.json"
+    },
+    {
+      "profile_id": "pers239",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers239_C\\output.json"
+    },
+    {
+      "profile_id": "pers24",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_A\\output.json"
+    },
+    {
+      "profile_id": "pers24",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_B\\output.json"
+    },
+    {
+      "profile_id": "pers24",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers24_C\\output.json"
+    },
+    {
+      "profile_id": "pers241",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_A\\output.json"
+    },
+    {
+      "profile_id": "pers241",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_B\\output.json"
+    },
+    {
+      "profile_id": "pers241",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers241_C\\output.json"
+    },
+    {
+      "profile_id": "pers242",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_A\\output.json"
+    },
+    {
+      "profile_id": "pers242",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_B\\output.json"
+    },
+    {
+      "profile_id": "pers242",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers242_C\\output.json"
+    },
+    {
+      "profile_id": "pers246",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_A\\output.json"
+    },
+    {
+      "profile_id": "pers246",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_B\\output.json"
+    },
+    {
+      "profile_id": "pers246",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers246_C\\output.json"
+    },
+    {
+      "profile_id": "pers249",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_A\\output.json"
+    },
+    {
+      "profile_id": "pers249",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_B\\output.json"
+    },
+    {
+      "profile_id": "pers249",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers249_C\\output.json"
+    },
+    {
+      "profile_id": "pers255",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_A\\output.json"
+    },
+    {
+      "profile_id": "pers255",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_B\\output.json"
+    },
+    {
+      "profile_id": "pers255",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers255_C\\output.json"
+    },
+    {
+      "profile_id": "pers258",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_A\\output.json"
+    },
+    {
+      "profile_id": "pers258",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_B\\output.json"
+    },
+    {
+      "profile_id": "pers258",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers258_C\\output.json"
+    },
+    {
+      "profile_id": "pers261",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_A\\output.json"
+    },
+    {
+      "profile_id": "pers261",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_B\\output.json"
+    },
+    {
+      "profile_id": "pers261",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers261_C\\output.json"
+    },
+    {
+      "profile_id": "pers264",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_A\\output.json"
+    },
+    {
+      "profile_id": "pers264",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_B\\output.json"
+    },
+    {
+      "profile_id": "pers264",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers264_C\\output.json"
+    },
+    {
+      "profile_id": "pers265",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_A\\output.json"
+    },
+    {
+      "profile_id": "pers265",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_B\\output.json"
+    },
+    {
+      "profile_id": "pers265",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers265_C\\output.json"
+    },
+    {
+      "profile_id": "pers271",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_A\\output.json"
+    },
+    {
+      "profile_id": "pers271",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_B\\output.json"
+    },
+    {
+      "profile_id": "pers271",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers271_C\\output.json"
+    },
+    {
+      "profile_id": "pers273",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_A\\output.json"
+    },
+    {
+      "profile_id": "pers273",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_B\\output.json"
+    },
+    {
+      "profile_id": "pers273",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers273_C\\output.json"
+    },
+    {
+      "profile_id": "pers277",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_A\\output.json"
+    },
+    {
+      "profile_id": "pers277",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_B\\output.json"
+    },
+    {
+      "profile_id": "pers277",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers277_C\\output.json"
+    },
+    {
+      "profile_id": "pers281",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_A\\output.json"
+    },
+    {
+      "profile_id": "pers281",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_B\\output.json"
+    },
+    {
+      "profile_id": "pers281",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers281_C\\output.json"
+    },
+    {
+      "profile_id": "pers290",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_A\\output.json"
+    },
+    {
+      "profile_id": "pers290",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_B\\output.json"
+    },
+    {
+      "profile_id": "pers290",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers290_C\\output.json"
+    },
+    {
+      "profile_id": "pers294",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_A\\output.json"
+    },
+    {
+      "profile_id": "pers294",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_B\\output.json"
+    },
+    {
+      "profile_id": "pers294",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers294_C\\output.json"
+    },
+    {
+      "profile_id": "pers295",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_A\\output.json"
+    },
+    {
+      "profile_id": "pers295",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_B\\output.json"
+    },
+    {
+      "profile_id": "pers295",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers295_C\\output.json"
+    },
+    {
+      "profile_id": "pers30",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_A\\output.json"
+    },
+    {
+      "profile_id": "pers30",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_B\\output.json"
+    },
+    {
+      "profile_id": "pers30",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers30_C\\output.json"
+    },
+    {
+      "profile_id": "pers32",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_A\\output.json"
+    },
+    {
+      "profile_id": "pers32",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_B\\output.json"
+    },
+    {
+      "profile_id": "pers32",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers32_C\\output.json"
+    },
+    {
+      "profile_id": "pers4",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_A\\output.json"
+    },
+    {
+      "profile_id": "pers4",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_B\\output.json"
+    },
+    {
+      "profile_id": "pers4",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers4_C\\output.json"
+    },
+    {
+      "profile_id": "pers41",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_A\\output.json"
+    },
+    {
+      "profile_id": "pers41",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_B\\output.json"
+    },
+    {
+      "profile_id": "pers41",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_C\\output.json"
+    },
+    {
+      "profile_id": "pers46",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_A\\output.json"
+    },
+    {
+      "profile_id": "pers46",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_B\\output.json"
+    },
+    {
+      "profile_id": "pers46",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_C\\output.json"
+    },
+    {
+      "profile_id": "pers47",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_A\\output.json"
+    },
+    {
+      "profile_id": "pers47",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_B\\output.json"
+    },
+    {
+      "profile_id": "pers47",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_C\\output.json"
+    },
+    {
+      "profile_id": "pers51",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_A\\output.json"
+    },
+    {
+      "profile_id": "pers51",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_B\\output.json"
+    },
+    {
+      "profile_id": "pers51",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_C\\output.json"
+    },
+    {
+      "profile_id": "pers53",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_A\\output.json"
+    },
+    {
+      "profile_id": "pers53",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_B\\output.json"
+    },
+    {
+      "profile_id": "pers53",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_C\\output.json"
+    },
+    {
+      "profile_id": "pers54",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_A\\output.json"
+    },
+    {
+      "profile_id": "pers54",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_B\\output.json"
+    },
+    {
+      "profile_id": "pers54",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_C\\output.json"
+    },
+    {
+      "profile_id": "pers55",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_A\\output.json"
+    },
+    {
+      "profile_id": "pers55",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_B\\output.json"
+    },
+    {
+      "profile_id": "pers55",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_C\\output.json"
+    },
+    {
+      "profile_id": "pers56",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_A\\output.json"
+    },
+    {
+      "profile_id": "pers56",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_B\\output.json"
+    },
+    {
+      "profile_id": "pers56",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_C\\output.json"
+    },
+    {
+      "profile_id": "pers59",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_A\\output.json"
+    },
+    {
+      "profile_id": "pers59",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_B\\output.json"
+    },
+    {
+      "profile_id": "pers59",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_C\\output.json"
+    },
+    {
+      "profile_id": "pers60",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_A\\output.json"
+    },
+    {
+      "profile_id": "pers60",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_B\\output.json"
+    },
+    {
+      "profile_id": "pers60",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_C\\output.json"
+    },
+    {
+      "profile_id": "pers61",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_A\\output.json"
+    },
+    {
+      "profile_id": "pers61",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_B\\output.json"
+    },
+    {
+      "profile_id": "pers61",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_C\\output.json"
+    },
+    {
+      "profile_id": "pers64",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_A\\output.json"
+    },
+    {
+      "profile_id": "pers64",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_B\\output.json"
+    },
+    {
+      "profile_id": "pers64",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_C\\output.json"
+    },
+    {
+      "profile_id": "pers66",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_A\\output.json"
+    },
+    {
+      "profile_id": "pers66",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_B\\output.json"
+    },
+    {
+      "profile_id": "pers66",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_C\\output.json"
+    },
+    {
+      "profile_id": "pers67",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_A\\output.json"
+    },
+    {
+      "profile_id": "pers67",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_B\\output.json"
+    },
+    {
+      "profile_id": "pers67",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_C\\output.json"
+    },
+    {
+      "profile_id": "pers7",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_A\\output.json"
+    },
+    {
+      "profile_id": "pers7",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_B\\output.json"
+    },
+    {
+      "profile_id": "pers7",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_C\\output.json"
+    },
+    {
+      "profile_id": "pers70",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_A\\output.json"
+    },
+    {
+      "profile_id": "pers70",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_B\\output.json"
+    },
+    {
+      "profile_id": "pers70",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_C\\output.json"
+    },
+    {
+      "profile_id": "pers77",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_A\\output.json"
+    },
+    {
+      "profile_id": "pers77",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_B\\output.json"
+    },
+    {
+      "profile_id": "pers77",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_C\\output.json"
+    },
+    {
+      "profile_id": "pers81",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_A\\output.json"
+    },
+    {
+      "profile_id": "pers81",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_B\\output.json"
+    },
+    {
+      "profile_id": "pers81",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_C\\output.json"
+    },
+    {
+      "profile_id": "pers82",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_A\\output.json"
+    },
+    {
+      "profile_id": "pers82",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_B\\output.json"
+    },
+    {
+      "profile_id": "pers82",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_C\\output.json"
+    },
+    {
+      "profile_id": "pers83",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_A\\output.json"
+    },
+    {
+      "profile_id": "pers83",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_B\\output.json"
+    },
+    {
+      "profile_id": "pers83",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_C\\output.json"
+    },
+    {
+      "profile_id": "pers84",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_A\\output.json"
+    },
+    {
+      "profile_id": "pers84",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_B\\output.json"
+    },
+    {
+      "profile_id": "pers84",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_C\\output.json"
+    },
+    {
+      "profile_id": "pers85",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_A\\output.json"
+    },
+    {
+      "profile_id": "pers85",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_B\\output.json"
+    },
+    {
+      "profile_id": "pers85",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_C\\output.json"
+    },
+    {
+      "profile_id": "pers88",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_A\\output.json"
+    },
+    {
+      "profile_id": "pers88",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_B\\output.json"
+    },
+    {
+      "profile_id": "pers88",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_C\\output.json"
+    },
+    {
+      "profile_id": "pers89",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_A\\output.json"
+    },
+    {
+      "profile_id": "pers89",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_B\\output.json"
+    },
+    {
+      "profile_id": "pers89",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_C\\output.json"
+    },
+    {
+      "profile_id": "pers9",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_A\\output.json"
+    },
+    {
+      "profile_id": "pers9",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_B\\output.json"
+    },
+    {
+      "profile_id": "pers9",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_C\\output.json"
+    },
+    {
+      "profile_id": "pers92",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_A\\output.json"
+    },
+    {
+      "profile_id": "pers92",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_B\\output.json"
+    },
+    {
+      "profile_id": "pers92",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_C\\output.json"
+    }
+  ],
+  "note": "Generated by openclaw_generate_outputs.py (real runtime). Run with --live to fill output.json."
+}

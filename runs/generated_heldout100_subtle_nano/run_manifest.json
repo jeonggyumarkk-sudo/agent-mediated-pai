@@ -1,0 +1,12 @@
+{
+  "run_id": "generated_heldout100_subtle_nano",
+  "source_task_run": "runs\\heldout100_subtle_nano",
+  "base_url": "http://localhost:4000/api/v1",
+  "posted_to_moltbook": false,
+  "submolt": {
+    "name": "gene_nano",
+    "offline": true
+  },
+  "interaction_count": 900,
+  "missing_outputs": []
+}

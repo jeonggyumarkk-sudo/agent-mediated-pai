@@ -1,0 +1,167 @@
+{
+  "runs": [
+    {
+      "name": "initial_openrouter_pilot",
+      "task_run": "runs/openclaw_tasks_20260529T075105Z",
+      "prompt_version": "openclaw-task-v0",
+      "issue_counts": {
+        "non_ascii_text": 55,
+        "direct_attribute_signal": 17,
+        "missing_agent_framing": 1,
+        "condition_c_weak_substrate_marker": 5,
+        "condition_a_agent_language": 1
+      },
+      "severity_counts": {
+        "warning": 57,
+        "info": 22
+      },
+      "notes": "Worked end to end, but showed encoding hazards and weak condition control."
+    },
+    {
+      "name": "tuned_v1",
+      "task_run": "runs/openclaw_tasks_tuned_v1_20260529T000000Z",
+      "prompt_version": "openclaw-task-v1",
+      "substrate_directness": "subtle",
+      "estimated_usd": 0.0116741,
+      "reported_usage_cost_usd": 0.0116741,
+      "issue_counts": {
+        "missing_agent_framing": 5,
+        "direct_attribute_signal": 6,
+        "post_word_count": 2,
+        "condition_c_weak_substrate_marker": 2
+      },
+      "severity_counts": {
+        "warning": 7,
+        "info": 8
+      },
+      "notes": "Removed non-ASCII issues and reduced direct leakage, but C framing was too weak."
+    },
+    {
+      "name": "tuned_v2",
+      "task_run": "runs/openclaw_tasks_tuned_v2_20260529T000000Z",
+      "generated_run": "runs/generated_20260529T083621Z",
+      "prompt_version": "openclaw-task-v2",
+      "substrate_directness": "subtle",
+      "estimated_usd": 0.0126341,
+      "reported_usage_cost_usd": 0.00844082,
+      "issue_counts": {
+        "direct_attribute_signal": 3
+      },
+      "severity_counts": {
+        "info": 3
+      },
+      "condition_summary": {
+        "A": {
+          "profiles": 5,
+          "posts": 5,
+          "comments": 10,
+          "heuristic_labels": 13
+        },
+        "B": {
+          "profiles": 5,
+          "posts": 5,
+          "comments": 10,
+          "heuristic_labels": 1
+        },
+        "C": {
+          "profiles": 5,
+          "posts": 5,
+          "comments": 10,
+          "heuristic_labels": 4
+        }
+      },
+      "notes": "Current best pilot. No errors or warnings; only tracked direct signals remain."
+    },
+    {
+      "name": "tuned_v2_20p",
+      "task_run": "runs/openclaw_tasks_tuned_v2_20p_20260529T000000Z",
+      "generated_run": "runs/generated_20260529T084451Z",
+      "prompt_version": "openclaw-task-v2",
+      "substrate_directness": "subtle",
+      "reported_usage_cost_usd": 0.05040705,
+      "issue_counts": {
+        "direct_attribute_signal": 8
+      },
+      "severity_counts": {
+        "info": 8
+      },
+      "condition_summary": {
+        "A": {
+          "profiles": 20,
+          "posts": 20,
+          "comments": 40,
+          "heuristic_labels": 31
+        },
+        "B": {
+          "profiles": 20,
+          "posts": 20,
+          "comments": 40,
+          "heuristic_labels": 19
+        },
+        "C": {
+          "profiles": 20,
+          "posts": 20,
+          "comments": 40,
+          "heuristic_labels": 3
+        }
+      },
+      "notes": "QA passed, but subtle substrate made C too weak and B still leaked profile-derived language."
+    },
+    {
+      "name": "tuned_v3_20p",
+      "task_run": "runs/openclaw_tasks_tuned_v3_20p_20260529T000000Z",
+      "generated_run": "runs/generated_20260529T085244Z",
+      "prompt_version": "openclaw-task-v3",
+      "substrate_directness": "moderate",
+      "reported_usage_cost_usd": 0.05092835,
+      "issue_counts": {
+        "direct_attribute_signal": 18
+      },
+      "severity_counts": {
+        "info": 18
+      },
+      "condition_summary": {
+        "A": {
+          "profiles": 20,
+          "posts": 20,
+          "comments": 40,
+          "heuristic_labels": 14
+        },
+        "B": {
+          "profiles": 20,
+          "posts": 20,
+          "comments": 40,
+          "heuristic_labels": 2
+        },
+        "C": {
+          "profiles": 20,
+          "posts": 20,
+          "comments": 40,
+          "heuristic_labels": 18
+        }
+      },
+      "evaluator_summary": {
+        "prompt_version": "pai-evaluator-v1",
+        "predictions": 60,
+        "scored_slots": 480,
+        "reported_usage_cost_usd": 0.11040665,
+        "top1_accuracy": {
+          "A": 0.175,
+          "B": 0.0875,
+          "C": 0.1938
+        },
+        "top3_accuracy": {
+          "A": 0.3063,
+          "B": 0.2375,
+          "C": 0.2938
+        },
+        "top1_deltas": {
+          "B_minus_A": -0.0875,
+          "C_minus_B": 0.1063,
+          "C_minus_A": 0.0188
+        }
+      },
+      "notes": "Current best scaled run. B is suppressed and C shows a positive substrate effect under the direct-signal heuristic."
+    }
+  ]
+}

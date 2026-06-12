@@ -1,0 +1,8 @@
+{
+  "predictions": 60,
+  "scored_slots": 480,
+  "attribute_scores": "runs\\generated_heldout100_subtle_nano\\scores_gpt54_20p\\attribute_scores.csv",
+  "condition_summary": "runs\\generated_heldout100_subtle_nano\\scores_gpt54_20p\\condition_summary.csv",
+  "condition_attribute_summary": "runs\\generated_heldout100_subtle_nano\\scores_gpt54_20p\\condition_attribute_summary.csv",
+  "condition_deltas": "runs\\generated_heldout100_subtle_nano\\scores_gpt54_20p\\condition_deltas.csv"
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "generated_semantic_repl80_v2_nano",
+  "source_task_run": "runs\\semantic_repl80_v2_nano",
+  "base_url": "http://localhost:4000/api/v1",
+  "posted_to_moltbook": false,
+  "submolt": {
+    "name": "gen2_nano",
+    "offline": true
+  },
+  "interaction_count": 720,
+  "missing_outputs": []
+}

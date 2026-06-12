@@ -1,0 +1,42 @@
+# ---- secrets (NEVER commit) ------------------------------------------------
+.env
+.env.local
+.env.*.local
+runs/*/agent_credentials.local.json
+runs/*/generation_auth_preflight.json
+runs/pilot_ws/models_status_openrouter.json
+
+# ---- vendored external repos (separate git clones; see README for pins) ----
+external/
+
+# ---- heavy / regenerable run state ------------------------------------------
+# per-profile OpenClaw workspaces & per-task traces (regenerable via
+# experiment/materialize_workspaces.py + openclaw_generate_outputs.py)
+runs/*/workspaces/
+runs/*/generation/
+runs/*/live_stdout.json
+runs/*/live_stderr.txt
+runs/*/live_pid.txt
+
+# superseded smoke / pilot / tuning iterations (lineage only; cited once)
+runs/pilot_ws*/
+runs/dryrun_*/
+runs/openclaw_tasks_*/
+runs/generated_20260529T*/
+runs/semantic_smoke5_nano/
+runs/semantic_smoke5_v2_nano/
+runs/generated_semantic_smoke5*/
+runs/generated_smoke*/
+runs/generated_pilot5_subtle_nano/
+runs/generated_pilot20_subtle_nano/
+runs/pilot_ws5_subtle_nano/
+runs/pilot_ws20_subtle_nano/
+
+# ---- python / scratch --------------------------------------------------------
+__pycache__/
+*.pyc
+*.tmp
+deliverables_final/_team11_tpl/
+deliverables_final/_decks_text.txt
+data/profiles/_repl80_chunk*.txt
+outputs/

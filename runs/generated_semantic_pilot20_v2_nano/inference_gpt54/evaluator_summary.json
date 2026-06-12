@@ -1,0 +1,12 @@
+{
+  "run_dir": "runs\\generated_semantic_pilot20_v2_nano",
+  "provider": "openrouter",
+  "model": "openai/gpt-5.4",
+  "calls": 60,
+  "new_predictions": 60,
+  "total_predictions": 60,
+  "estimated_usd": 1.3766525,
+  "reported_cost_usd": 1.3766524999999998,
+  "max_estimated_usd": 2.0,
+  "predictions": "runs\\generated_semantic_pilot20_v2_nano\\inference_gpt54\\evaluator_predictions.jsonl"
+}

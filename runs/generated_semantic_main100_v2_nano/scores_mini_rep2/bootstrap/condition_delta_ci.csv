@@ -1,0 +1,10 @@
+contrast,metric,observed,ci2_5,ci50,ci97_5,iterations,profiles
+B_minus_A,avg_partial_credit,-0.023542,-0.04198,-0.023385,-0.005791,5000,100
+B_minus_A,top1_accuracy,-0.01625,-0.0275,-0.01625,-0.005,5000,100
+B_minus_A,top3_accuracy,-0.01625,-0.0325,-0.01625,-0.00125,5000,100
+C_minus_A,avg_partial_credit,0.034042,0.01481,0.034146,0.053292,5000,100
+C_minus_A,top1_accuracy,0.01,-0.005,0.01,0.025,5000,100
+C_minus_A,top3_accuracy,0.0275,0.01,0.0275,0.045,5000,100
+C_minus_B,avg_partial_credit,0.057583,0.04177,0.057375,0.073542,5000,100
+C_minus_B,top1_accuracy,0.02625,0.0125,0.02625,0.04125,5000,100
+C_minus_B,top3_accuracy,0.04375,0.0275,0.04375,0.06,5000,100

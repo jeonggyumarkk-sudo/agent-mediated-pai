@@ -1,0 +1,102 @@
+[
+  {
+    "profile_id": "pers45",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers45.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers176",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers176.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers297",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers297.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers136",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers136.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers12",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers12.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers208",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers208.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers212",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers212.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers189",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers189.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers94",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers94.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers71",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers71.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers62",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers62.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers137",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers137.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers123",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers123.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers284",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers284.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers235",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers235.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers248",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers248.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers6",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers6.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers207",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers207.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers278",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers278.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers256",
+    "path": "data\\substrates_semantic_pilot20_v2\\pers256.json",
+    "directness": "semantic"
+  }
+]

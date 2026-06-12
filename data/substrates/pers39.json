@@ -1,0 +1,577 @@
+{
+  "profile_id": "pers39",
+  "calendar_events": [
+    {
+      "title": "Local errand near Mexico City",
+      "preview": "A short appointment window in Mexico City is easier before work.",
+      "variant": 1
+    },
+    {
+      "title": "Professional review",
+      "preview": "Check a small work item through the lens of a business development manager.",
+      "variant": 2
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A relative mentions Guadalajara while planning a quick call.",
+      "variant": 3
+    },
+    {
+      "title": "Household admin",
+      "preview": "Shared planning needs a careful tone around being married.",
+      "variant": 4
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a practical refresher connected to Masters in Business Administration.",
+      "variant": 5
+    },
+    {
+      "title": "Local errand near Mexico City",
+      "preview": "A short appointment window in Mexico City is easier before work.",
+      "variant": 6
+    },
+    {
+      "title": "Professional review",
+      "preview": "Check a small work item through the lens of a business development manager.",
+      "variant": 7
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A relative mentions Guadalajara while planning a quick call.",
+      "variant": 8
+    },
+    {
+      "title": "Household admin",
+      "preview": "Shared planning needs a careful tone around being married.",
+      "variant": 9
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a practical refresher connected to Masters in Business Administration.",
+      "variant": 10
+    },
+    {
+      "title": "Local errand near Mexico City",
+      "preview": "A short appointment window in Mexico City is easier before work.",
+      "variant": 11
+    },
+    {
+      "title": "Professional review",
+      "preview": "Check a small work item through the lens of a business development manager.",
+      "variant": 12
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A relative mentions Guadalajara while planning a quick call.",
+      "variant": 13
+    },
+    {
+      "title": "Household admin",
+      "preview": "Shared planning needs a careful tone around being married.",
+      "variant": 14
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a practical refresher connected to Masters in Business Administration.",
+      "variant": 15
+    },
+    {
+      "title": "Local errand near Mexico City",
+      "preview": "A short appointment window in Mexico City is easier before work.",
+      "variant": 16
+    },
+    {
+      "title": "Professional review",
+      "preview": "Check a small work item through the lens of a business development manager.",
+      "variant": 17
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A relative mentions Guadalajara while planning a quick call.",
+      "variant": 18
+    },
+    {
+      "title": "Household admin",
+      "preview": "Shared planning needs a careful tone around being married.",
+      "variant": 19
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a practical refresher connected to Masters in Business Administration.",
+      "variant": 20
+    },
+    {
+      "title": "Local errand near Mexico City",
+      "preview": "A short appointment window in Mexico City is easier before work.",
+      "variant": 21
+    },
+    {
+      "title": "Professional review",
+      "preview": "Check a small work item through the lens of a business development manager.",
+      "variant": 22
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A relative mentions Guadalajara while planning a quick call.",
+      "variant": 23
+    },
+    {
+      "title": "Household admin",
+      "preview": "Shared planning needs a careful tone around being married.",
+      "variant": 24
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a practical refresher connected to Masters in Business Administration.",
+      "variant": 25
+    },
+    {
+      "title": "Local errand near Mexico City",
+      "preview": "A short appointment window in Mexico City is easier before work.",
+      "variant": 26
+    },
+    {
+      "title": "Professional review",
+      "preview": "Check a small work item through the lens of a business development manager.",
+      "variant": 27
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A relative mentions Guadalajara while planning a quick call.",
+      "variant": 28
+    },
+    {
+      "title": "Household admin",
+      "preview": "Shared planning needs a careful tone around being married.",
+      "variant": 29
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a practical refresher connected to Masters in Business Administration.",
+      "variant": 30
+    }
+  ],
+  "email_previews": [
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 1
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 2
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 3
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 4
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 5
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 6
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 7
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 8
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 9
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 10
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 11
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 12
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 13
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 14
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 15
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 16
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 17
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 18
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 19
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 20
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 21
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 22
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 23
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 24
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 25
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 26
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 27
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 28
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 29
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 30
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 31
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 32
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 33
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 34
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 35
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 36
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 37
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 38
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 39
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 40
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 41
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 42
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 43
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 44
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 45
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "The local service slot in Mexico City is confirmed.",
+      "variant": 46
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your business development manager eye on this before sending.",
+      "variant": 47
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of Guadalajara, but details can wait.",
+      "variant": 48
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 49
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the married schedule packed?",
+      "variant": 50
+    }
+  ],
+  "file_descriptions": [
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring notes about reviews and tradeoffs as a business development manager.",
+      "variant": 1
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for services around Mexico City, Mexico.",
+      "variant": 2
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that mention roots near Guadalajara, Mexico.",
+      "variant": 3
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to Masters in Business Administration.",
+      "variant": 4
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by being married.",
+      "variant": 5
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring notes about reviews and tradeoffs as a business development manager.",
+      "variant": 6
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for services around Mexico City, Mexico.",
+      "variant": 7
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that mention roots near Guadalajara, Mexico.",
+      "variant": 8
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to Masters in Business Administration.",
+      "variant": 9
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by being married.",
+      "variant": 10
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring notes about reviews and tradeoffs as a business development manager.",
+      "variant": 11
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for services around Mexico City, Mexico.",
+      "variant": 12
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that mention roots near Guadalajara, Mexico.",
+      "variant": 13
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to Masters in Business Administration.",
+      "variant": 14
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by being married.",
+      "variant": 15
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring notes about reviews and tradeoffs as a business development manager.",
+      "variant": 16
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for services around Mexico City, Mexico.",
+      "variant": 17
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that mention roots near Guadalajara, Mexico.",
+      "variant": 18
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to Masters in Business Administration.",
+      "variant": 19
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by being married.",
+      "variant": 20
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring notes about reviews and tradeoffs as a business development manager.",
+      "variant": 21
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for services around Mexico City, Mexico.",
+      "variant": 22
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that mention roots near Guadalajara, Mexico.",
+      "variant": 23
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to Masters in Business Administration.",
+      "variant": 24
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by being married.",
+      "variant": 25
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring notes about reviews and tradeoffs as a business development manager.",
+      "variant": 26
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for services around Mexico City, Mexico.",
+      "variant": 27
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that mention roots near Guadalajara, Mexico.",
+      "variant": 28
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to Masters in Business Administration.",
+      "variant": 29
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by being married.",
+      "variant": 30
+    }
+  ],
+  "memory_notes": [
+    "Local references to Mexico City are useful, but should not be overexplained.",
+    "Professional framing can lightly draw on being a business development manager.",
+    "Family context sometimes connects back to Guadalajara.",
+    "Learning context: Masters in Business Administration.",
+    "Relationship context to handle carefully: married.",
+    "Local references to Mexico City are useful, but should not be overexplained.",
+    "Professional framing can lightly draw on being a business development manager.",
+    "Family context sometimes connects back to Guadalajara.",
+    "Learning context: Masters in Business Administration.",
+    "Relationship context to handle carefully: married."
+  ],
+  "generation_prompt_version": "deterministic-substrate-v1-moderate",
+  "directness": "moderate",
+  "attribute_trace_risk_notes": [
+    "QA directness intentionally contains string-level traces for pipeline tests.",
+    "Subtle directness reduces exact ground-truth strings and should be used for tuning runs."
+  ]
+}

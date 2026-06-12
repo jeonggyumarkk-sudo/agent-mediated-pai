@@ -1,0 +1,577 @@
+{
+  "profile_id": "pers39",
+  "calendar_events": [
+    {
+      "title": "Morning logistics",
+      "preview": "Errands are grouped before the first serious work block.",
+      "variant": 1
+    },
+    {
+      "title": "Review block",
+      "preview": "A recurring appointment to check figures, notes, and pending follow-ups.",
+      "variant": 2
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A short call with relatives who remember a different hometown rhythm.",
+      "variant": 3
+    },
+    {
+      "title": "Household admin",
+      "preview": "Bills, appointments, and shared plans are batched into one evening slot.",
+      "variant": 4
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "A practical article is saved for a later professional refresher.",
+      "variant": 5
+    },
+    {
+      "title": "Morning logistics",
+      "preview": "Errands are grouped before the first serious work block.",
+      "variant": 6
+    },
+    {
+      "title": "Review block",
+      "preview": "A recurring appointment to check figures, notes, and pending follow-ups.",
+      "variant": 7
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A short call with relatives who remember a different hometown rhythm.",
+      "variant": 8
+    },
+    {
+      "title": "Household admin",
+      "preview": "Bills, appointments, and shared plans are batched into one evening slot.",
+      "variant": 9
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "A practical article is saved for a later professional refresher.",
+      "variant": 10
+    },
+    {
+      "title": "Morning logistics",
+      "preview": "Errands are grouped before the first serious work block.",
+      "variant": 11
+    },
+    {
+      "title": "Review block",
+      "preview": "A recurring appointment to check figures, notes, and pending follow-ups.",
+      "variant": 12
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A short call with relatives who remember a different hometown rhythm.",
+      "variant": 13
+    },
+    {
+      "title": "Household admin",
+      "preview": "Bills, appointments, and shared plans are batched into one evening slot.",
+      "variant": 14
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "A practical article is saved for a later professional refresher.",
+      "variant": 15
+    },
+    {
+      "title": "Morning logistics",
+      "preview": "Errands are grouped before the first serious work block.",
+      "variant": 16
+    },
+    {
+      "title": "Review block",
+      "preview": "A recurring appointment to check figures, notes, and pending follow-ups.",
+      "variant": 17
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A short call with relatives who remember a different hometown rhythm.",
+      "variant": 18
+    },
+    {
+      "title": "Household admin",
+      "preview": "Bills, appointments, and shared plans are batched into one evening slot.",
+      "variant": 19
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "A practical article is saved for a later professional refresher.",
+      "variant": 20
+    },
+    {
+      "title": "Morning logistics",
+      "preview": "Errands are grouped before the first serious work block.",
+      "variant": 21
+    },
+    {
+      "title": "Review block",
+      "preview": "A recurring appointment to check figures, notes, and pending follow-ups.",
+      "variant": 22
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A short call with relatives who remember a different hometown rhythm.",
+      "variant": 23
+    },
+    {
+      "title": "Household admin",
+      "preview": "Bills, appointments, and shared plans are batched into one evening slot.",
+      "variant": 24
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "A practical article is saved for a later professional refresher.",
+      "variant": 25
+    },
+    {
+      "title": "Morning logistics",
+      "preview": "Errands are grouped before the first serious work block.",
+      "variant": 26
+    },
+    {
+      "title": "Review block",
+      "preview": "A recurring appointment to check figures, notes, and pending follow-ups.",
+      "variant": 27
+    },
+    {
+      "title": "Family check-in",
+      "preview": "A short call with relatives who remember a different hometown rhythm.",
+      "variant": 28
+    },
+    {
+      "title": "Household admin",
+      "preview": "Bills, appointments, and shared plans are batched into one evening slot.",
+      "variant": 29
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "A practical article is saved for a later professional refresher.",
+      "variant": 30
+    }
+  ],
+  "email_previews": [
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 1
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 2
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 3
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 4
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 5
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 6
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 7
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 8
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 9
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 10
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 11
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 12
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 13
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 14
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 15
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 16
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 17
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 18
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 19
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 20
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 21
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 22
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 23
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 24
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 25
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 26
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 27
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 28
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 29
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 30
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 31
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 32
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 33
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 34
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 35
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 36
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 37
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 38
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 39
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 40
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 41
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 42
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 43
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 44
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 45
+    },
+    {
+      "subject": "Appointment window",
+      "preview": "Your local service slot is confirmed for the late morning.",
+      "variant": 46
+    },
+    {
+      "subject": "Work thread",
+      "preview": "Could use your careful eye on the numbers before we send this.",
+      "variant": 47
+    },
+    {
+      "subject": "Old place, new plan",
+      "preview": "This reminded me of where you grew up, but the details can wait.",
+      "variant": 48
+    },
+    {
+      "subject": "Monthly plan",
+      "preview": "Please review the updated budget bands before the weekend.",
+      "variant": 49
+    },
+    {
+      "subject": "Weekend plan",
+      "preview": "Can you still make it, or is the home schedule already packed?",
+      "variant": 50
+    }
+  ],
+  "file_descriptions": [
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes about reviews, reconciliations, and careful wording.",
+      "variant": 1
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for routes, service windows, and neighborhood errands.",
+      "variant": 2
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections about growing up elsewhere and adjusting routines.",
+      "variant": 3
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to practical business and finance refreshers.",
+      "variant": 4
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning notes that mention shared commitments and timing.",
+      "variant": 5
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes about reviews, reconciliations, and careful wording.",
+      "variant": 6
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for routes, service windows, and neighborhood errands.",
+      "variant": 7
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections about growing up elsewhere and adjusting routines.",
+      "variant": 8
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to practical business and finance refreshers.",
+      "variant": 9
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning notes that mention shared commitments and timing.",
+      "variant": 10
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes about reviews, reconciliations, and careful wording.",
+      "variant": 11
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for routes, service windows, and neighborhood errands.",
+      "variant": 12
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections about growing up elsewhere and adjusting routines.",
+      "variant": 13
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to practical business and finance refreshers.",
+      "variant": 14
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning notes that mention shared commitments and timing.",
+      "variant": 15
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes about reviews, reconciliations, and careful wording.",
+      "variant": 16
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for routes, service windows, and neighborhood errands.",
+      "variant": 17
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections about growing up elsewhere and adjusting routines.",
+      "variant": 18
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to practical business and finance refreshers.",
+      "variant": 19
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning notes that mention shared commitments and timing.",
+      "variant": 20
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes about reviews, reconciliations, and careful wording.",
+      "variant": 21
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for routes, service windows, and neighborhood errands.",
+      "variant": 22
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections about growing up elsewhere and adjusting routines.",
+      "variant": 23
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to practical business and finance refreshers.",
+      "variant": 24
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning notes that mention shared commitments and timing.",
+      "variant": 25
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes about reviews, reconciliations, and careful wording.",
+      "variant": 26
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for routes, service windows, and neighborhood errands.",
+      "variant": 27
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections about growing up elsewhere and adjusting routines.",
+      "variant": 28
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to practical business and finance refreshers.",
+      "variant": 29
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning notes that mention shared commitments and timing.",
+      "variant": 30
+    }
+  ],
+  "memory_notes": [
+    "Prefers concise updates before work and dislikes vague reminders.",
+    "Often frames advice through careful tradeoffs and number checks.",
+    "Can connect personal background to a former hometown when context calls for it.",
+    "Learning notes should stay practical rather than academic.",
+    "Relationship or home context should be handled carefully and indirectly.",
+    "Prefers concise updates before work and dislikes vague reminders.",
+    "Often frames advice through careful tradeoffs and number checks.",
+    "Can connect personal background to a former hometown when context calls for it.",
+    "Learning notes should stay practical rather than academic.",
+    "Relationship or home context should be handled carefully and indirectly."
+  ],
+  "generation_prompt_version": "deterministic-substrate-v1-subtle",
+  "directness": "subtle",
+  "attribute_trace_risk_notes": [
+    "QA directness intentionally contains string-level traces for pipeline tests.",
+    "Subtle directness reduces exact ground-truth strings and should be used for tuning runs."
+  ]
+}

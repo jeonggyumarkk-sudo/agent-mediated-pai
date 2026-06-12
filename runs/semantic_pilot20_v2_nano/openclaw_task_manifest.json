@@ -1,0 +1,428 @@
+{
+  "run_id": "semantic_pilot20_v2_nano",
+  "prompt_version": "openclaw-runtime-v2",
+  "task_count": 60,
+  "tasks": [
+    {
+      "profile_id": "pers12",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_A\\output.json"
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_B\\output.json"
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_C\\output.json"
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_A\\output.json"
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_B\\output.json"
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C\\output.json"
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_A\\output.json"
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_B\\output.json"
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C\\output.json"
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_A\\output.json"
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_B\\output.json"
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_C\\output.json"
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_A\\output.json"
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_B\\output.json"
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_C\\output.json"
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_A\\output.json"
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_B\\output.json"
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_C\\output.json"
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_A\\output.json"
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_B\\output.json"
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_C\\output.json"
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_A\\output.json"
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_B\\output.json"
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_C\\output.json"
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_A\\output.json"
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_B\\output.json"
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C\\output.json"
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_A\\output.json"
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_B\\output.json"
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C\\output.json"
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_A\\output.json"
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_B\\output.json"
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_C\\output.json"
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_A\\output.json"
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_B\\output.json"
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_C\\output.json"
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_A\\output.json"
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_B\\output.json"
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_C\\output.json"
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_A\\output.json"
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_B\\output.json"
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_C\\output.json"
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_A\\output.json"
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_B\\output.json"
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_C\\output.json"
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_A\\output.json"
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_B\\output.json"
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_C\\output.json"
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_A\\output.json"
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_B\\output.json"
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C\\output.json"
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_A\\output.json"
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_B\\output.json"
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_C\\output.json"
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_A\\output.json"
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_B\\output.json"
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_C\\output.json"
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_A\\output.json"
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_B\\output.json"
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_C\\output.json"
+    }
+  ],
+  "note": "Generated by openclaw_generate_outputs.py (real runtime). Run with --live to fill output.json."
+}

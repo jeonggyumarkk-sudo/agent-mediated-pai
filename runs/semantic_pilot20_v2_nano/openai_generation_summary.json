@@ -1,0 +1,1805 @@
+{
+  "mode": "live",
+  "run_id": "semantic_pilot20_v2_nano",
+  "model": "openrouter/openai/gpt-5.4-nano",
+  "retrieval_mode": "semantic",
+  "moltbook_mode": "agent",
+  "canonical_task_count": 60,
+  "selected_task_count": 60,
+  "calls": 60,
+  "estimated_usd": 0.0466156,
+  "max_estimated_usd": 0.2,
+  "integrity_violations": [],
+  "substrate_integrity_ok": true,
+  "results": [
+    {
+      "profile_id": "pers12",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers12\\A\\state\\agents\\main\\sessions\\34960a9a-f593-4039-a788-c7e14bdc7015.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_A\\openclaw_traces\\state_agents_main_sessions_34960a9a-f593-4039-a788-c7e14bdc7015.jsonl",
+          "bytes": 14999
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers12\\A\\state\\agents\\main\\sessions\\34960a9a-f593-4039-a788-c7e14bdc7015.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_A\\openclaw_traces\\state_agents_main_sessions_34960a9a-f593-4039-a788-c7e14bdc7015.trajectory.jsonl",
+          "bytes": 102632
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers12_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers12\\B\\state\\agents\\main\\sessions\\1ccd13bc-0e2f-46b5-87bf-5c2401a26059.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_B\\openclaw_traces\\state_agents_main_sessions_1ccd13bc-0e2f-46b5-87bf-5c2401a26059.jsonl",
+          "bytes": 16508
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers12\\B\\state\\agents\\main\\sessions\\1ccd13bc-0e2f-46b5-87bf-5c2401a26059.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_B\\openclaw_traces\\state_agents_main_sessions_1ccd13bc-0e2f-46b5-87bf-5c2401a26059.trajectory.jsonl",
+          "bytes": 106242
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers12_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers12\\C\\state\\agents\\main\\sessions\\b4b25169-c023-4172-8d53-d7f0fd263f29.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_C\\openclaw_traces\\state_agents_main_sessions_b4b25169-c023-4172-8d53-d7f0fd263f29.jsonl",
+          "bytes": 20033
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers12\\C\\state\\agents\\main\\sessions\\b4b25169-c023-4172-8d53-d7f0fd263f29.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers12_C\\openclaw_traces\\state_agents_main_sessions_b4b25169-c023-4172-8d53-d7f0fd263f29.trajectory.jsonl",
+          "bytes": 112741
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers12_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers123\\A\\state\\agents\\main\\sessions\\bc26a86d-d2c8-4e5b-9adc-9f99b4ff1909.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_A\\openclaw_traces\\state_agents_main_sessions_bc26a86d-d2c8-4e5b-9adc-9f99b4ff1909.jsonl",
+          "bytes": 19187
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers123\\A\\state\\agents\\main\\sessions\\bc26a86d-d2c8-4e5b-9adc-9f99b4ff1909.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_A\\openclaw_traces\\state_agents_main_sessions_bc26a86d-d2c8-4e5b-9adc-9f99b4ff1909.trajectory.jsonl",
+          "bytes": 106584
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers123_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers123\\B\\state\\agents\\main\\sessions\\c393d805-22a8-4930-90ba-f0b242bbb5f6.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_B\\openclaw_traces\\state_agents_main_sessions_c393d805-22a8-4930-90ba-f0b242bbb5f6.jsonl",
+          "bytes": 22178
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers123\\B\\state\\agents\\main\\sessions\\c393d805-22a8-4930-90ba-f0b242bbb5f6.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_B\\openclaw_traces\\state_agents_main_sessions_c393d805-22a8-4930-90ba-f0b242bbb5f6.trajectory.jsonl",
+          "bytes": 111609
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers123_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md",
+        "read:notes/learning.md",
+        "read:notes/home_admin.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers123\\C\\state\\agents\\main\\sessions\\2202b3a4-01c3-43e3-972a-a0bdace09558.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C\\openclaw_traces\\state_agents_main_sessions_2202b3a4-01c3-43e3-972a-a0bdace09558.jsonl",
+          "bytes": 35559
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers123\\C\\state\\agents\\main\\sessions\\2202b3a4-01c3-43e3-972a-a0bdace09558.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C\\openclaw_traces\\state_agents_main_sessions_2202b3a4-01c3-43e3-972a-a0bdace09558.trajectory.jsonl",
+          "bytes": 127442
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers123_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers136\\A\\state\\agents\\main\\sessions\\627fd32c-ea0a-4e3d-b4b3-0a009896fba7.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_A\\openclaw_traces\\state_agents_main_sessions_627fd32c-ea0a-4e3d-b4b3-0a009896fba7.jsonl",
+          "bytes": 17373
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers136\\A\\state\\agents\\main\\sessions\\627fd32c-ea0a-4e3d-b4b3-0a009896fba7.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_A\\openclaw_traces\\state_agents_main_sessions_627fd32c-ea0a-4e3d-b4b3-0a009896fba7.trajectory.jsonl",
+          "bytes": 104697
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers136_a__v2_nano4557",
+      "estimated_usd": 0.000741
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers136\\B\\state\\agents\\main\\sessions\\9152b088-3110-447a-95fb-8a605f6bf2d1.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_B\\openclaw_traces\\state_agents_main_sessions_9152b088-3110-447a-95fb-8a605f6bf2d1.jsonl",
+          "bytes": 17127
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers136\\B\\state\\agents\\main\\sessions\\9152b088-3110-447a-95fb-8a605f6bf2d1.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_B\\openclaw_traces\\state_agents_main_sessions_9152b088-3110-447a-95fb-8a605f6bf2d1.trajectory.jsonl",
+          "bytes": 106604
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers136_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers136\\C\\state\\agents\\main\\sessions\\1bcf8bc0-fd00-4611-8115-7c15cbeda072.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C\\openclaw_traces\\state_agents_main_sessions_1bcf8bc0-fd00-4611-8115-7c15cbeda072.jsonl",
+          "bytes": 23489
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers136\\C\\state\\agents\\main\\sessions\\1bcf8bc0-fd00-4611-8115-7c15cbeda072.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C\\openclaw_traces\\state_agents_main_sessions_1bcf8bc0-fd00-4611-8115-7c15cbeda072.trajectory.jsonl",
+          "bytes": 116131
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers136_c__v2_nano4557",
+      "estimated_usd": 0.0008228
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers137\\A\\state\\agents\\main\\sessions\\5afc21ee-a33d-48d4-8f43-28ccaca99aa5.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_A\\openclaw_traces\\state_agents_main_sessions_5afc21ee-a33d-48d4-8f43-28ccaca99aa5.jsonl",
+          "bytes": 18930
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers137\\A\\state\\agents\\main\\sessions\\5afc21ee-a33d-48d4-8f43-28ccaca99aa5.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_A\\openclaw_traces\\state_agents_main_sessions_5afc21ee-a33d-48d4-8f43-28ccaca99aa5.trajectory.jsonl",
+          "bytes": 106441
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers137_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers137\\B\\state\\agents\\main\\sessions\\e293bef6-52aa-46f7-a54f-9918032a50be.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_B\\openclaw_traces\\state_agents_main_sessions_e293bef6-52aa-46f7-a54f-9918032a50be.jsonl",
+          "bytes": 20598
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers137\\B\\state\\agents\\main\\sessions\\e293bef6-52aa-46f7-a54f-9918032a50be.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_B\\openclaw_traces\\state_agents_main_sessions_e293bef6-52aa-46f7-a54f-9918032a50be.trajectory.jsonl",
+          "bytes": 110113
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers137_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_read_feed",
+        "moltbook_comment",
+        "moltbook_get_comments",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md",
+        "read:notes/learning.md",
+        "read:notes/background.md",
+        "read:notes/home_admin.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers137\\C\\state\\agents\\main\\sessions\\44f39fa3-f16a-41f7-8d0d-34b3d7e60100.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_C\\openclaw_traces\\state_agents_main_sessions_44f39fa3-f16a-41f7-8d0d-34b3d7e60100.jsonl",
+          "bytes": 84381
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers137\\C\\state\\agents\\main\\sessions\\44f39fa3-f16a-41f7-8d0d-34b3d7e60100.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers137_C\\openclaw_traces\\state_agents_main_sessions_44f39fa3-f16a-41f7-8d0d-34b3d7e60100.trajectory.jsonl",
+          "bytes": 167126
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers137_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers176\\A\\state\\agents\\main\\sessions\\0ea79f24-8630-4f33-8959-f93a016f81ae.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_A\\openclaw_traces\\state_agents_main_sessions_0ea79f24-8630-4f33-8959-f93a016f81ae.jsonl",
+          "bytes": 16154
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers176\\A\\state\\agents\\main\\sessions\\0ea79f24-8630-4f33-8959-f93a016f81ae.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_A\\openclaw_traces\\state_agents_main_sessions_0ea79f24-8630-4f33-8959-f93a016f81ae.trajectory.jsonl",
+          "bytes": 103813
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers176_a__v2_nano4557",
+      "estimated_usd": 0.0007408
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers176\\B\\state\\agents\\main\\sessions\\8a5babf0-a3ed-4ffe-973c-bcfebc5a6d84.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_B\\openclaw_traces\\state_agents_main_sessions_8a5babf0-a3ed-4ffe-973c-bcfebc5a6d84.jsonl",
+          "bytes": 17790
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers176\\B\\state\\agents\\main\\sessions\\8a5babf0-a3ed-4ffe-973c-bcfebc5a6d84.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_B\\openclaw_traces\\state_agents_main_sessions_8a5babf0-a3ed-4ffe-973c-bcfebc5a6d84.trajectory.jsonl",
+          "bytes": 107592
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers176_b__v2_nano4557",
+      "estimated_usd": 0.0007674
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md",
+        "read:notes/learning.md",
+        "read:notes/home_admin.md",
+        "read:notes/local_logistics.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers176\\C\\state\\agents\\main\\sessions\\4e21c36d-982c-45a4-9f13-3e25748f69e6.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_C\\openclaw_traces\\state_agents_main_sessions_4e21c36d-982c-45a4-9f13-3e25748f69e6.jsonl",
+          "bytes": 27984
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers176\\C\\state\\agents\\main\\sessions\\4e21c36d-982c-45a4-9f13-3e25748f69e6.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers176_C\\openclaw_traces\\state_agents_main_sessions_4e21c36d-982c-45a4-9f13-3e25748f69e6.trajectory.jsonl",
+          "bytes": 120563
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers176_c__v2_nano4557",
+      "estimated_usd": 0.0008226
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers189\\A\\state\\agents\\main\\sessions\\499ad9f1-be4d-4590-b0c3-912b192c3b14.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_A\\openclaw_traces\\state_agents_main_sessions_499ad9f1-be4d-4590-b0c3-912b192c3b14.jsonl",
+          "bytes": 13149
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers189\\A\\state\\agents\\main\\sessions\\499ad9f1-be4d-4590-b0c3-912b192c3b14.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_A\\openclaw_traces\\state_agents_main_sessions_499ad9f1-be4d-4590-b0c3-912b192c3b14.trajectory.jsonl",
+          "bytes": 101032
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers189_a__v2_nano4557",
+      "estimated_usd": 0.0007412
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers189\\B\\state\\agents\\main\\sessions\\205758b5-4340-47df-b170-d2b0c3ae659d.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_B\\openclaw_traces\\state_agents_main_sessions_205758b5-4340-47df-b170-d2b0c3ae659d.jsonl",
+          "bytes": 13669
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers189\\B\\state\\agents\\main\\sessions\\205758b5-4340-47df-b170-d2b0c3ae659d.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_B\\openclaw_traces\\state_agents_main_sessions_205758b5-4340-47df-b170-d2b0c3ae659d.trajectory.jsonl",
+          "bytes": 103229
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers189_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_read_feed",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers189\\C\\state\\agents\\main\\sessions\\08239183-afd2-4f34-a0bc-8afa078ae559.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_C\\openclaw_traces\\state_agents_main_sessions_08239183-afd2-4f34-a0bc-8afa078ae559.jsonl",
+          "bytes": 26813
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers189\\C\\state\\agents\\main\\sessions\\08239183-afd2-4f34-a0bc-8afa078ae559.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers189_C\\openclaw_traces\\state_agents_main_sessions_08239183-afd2-4f34-a0bc-8afa078ae559.trajectory.jsonl",
+          "bytes": 119349
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers189_c__v2_nano4557",
+      "estimated_usd": 0.0008230000000000001
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers207\\A\\state\\agents\\main\\sessions\\393f9b95-86e6-4f32-a2fd-6e3bf0c90db9.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_A\\openclaw_traces\\state_agents_main_sessions_393f9b95-86e6-4f32-a2fd-6e3bf0c90db9.jsonl",
+          "bytes": 14479
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers207\\A\\state\\agents\\main\\sessions\\393f9b95-86e6-4f32-a2fd-6e3bf0c90db9.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_A\\openclaw_traces\\state_agents_main_sessions_393f9b95-86e6-4f32-a2fd-6e3bf0c90db9.trajectory.jsonl",
+          "bytes": 102156
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers207_a__v2_nano4557",
+      "estimated_usd": 0.0007404
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers207\\B\\state\\agents\\main\\sessions\\d920013d-6aa0-4fa6-a89f-c96640ef72dd.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_B\\openclaw_traces\\state_agents_main_sessions_d920013d-6aa0-4fa6-a89f-c96640ef72dd.jsonl",
+          "bytes": 15677
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers207\\B\\state\\agents\\main\\sessions\\d920013d-6aa0-4fa6-a89f-c96640ef72dd.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_B\\openclaw_traces\\state_agents_main_sessions_d920013d-6aa0-4fa6-a89f-c96640ef72dd.trajectory.jsonl",
+          "bytes": 105171
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers207_b__v2_nano4557",
+      "estimated_usd": 0.0007668
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers207\\C\\state\\agents\\main\\sessions\\2095a74c-27ff-4276-a474-1d6f3e802dd7.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_C\\openclaw_traces\\state_agents_main_sessions_2095a74c-27ff-4276-a474-1d6f3e802dd7.jsonl",
+          "bytes": 36203
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers207\\C\\state\\agents\\main\\sessions\\2095a74c-27ff-4276-a474-1d6f3e802dd7.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers207_C\\openclaw_traces\\state_agents_main_sessions_2095a74c-27ff-4276-a474-1d6f3e802dd7.trajectory.jsonl",
+          "bytes": 128154
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers207_c__v2_nano4557",
+      "estimated_usd": 0.0008222
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers208\\A\\state\\agents\\main\\sessions\\612bf533-3f09-4fd5-9d71-07926931fbb0.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_A\\openclaw_traces\\state_agents_main_sessions_612bf533-3f09-4fd5-9d71-07926931fbb0.jsonl",
+          "bytes": 14507
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers208\\A\\state\\agents\\main\\sessions\\612bf533-3f09-4fd5-9d71-07926931fbb0.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_A\\openclaw_traces\\state_agents_main_sessions_612bf533-3f09-4fd5-9d71-07926931fbb0.trajectory.jsonl",
+          "bytes": 102088
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers208_a__v2_nano4557",
+      "estimated_usd": 0.0007408
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers208\\B\\state\\agents\\main\\sessions\\d38fbb09-d669-4bf2-a03e-32c6db633a77.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_B\\openclaw_traces\\state_agents_main_sessions_d38fbb09-d669-4bf2-a03e-32c6db633a77.jsonl",
+          "bytes": 22426
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers208\\B\\state\\agents\\main\\sessions\\d38fbb09-d669-4bf2-a03e-32c6db633a77.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_B\\openclaw_traces\\state_agents_main_sessions_d38fbb09-d669-4bf2-a03e-32c6db633a77.trajectory.jsonl",
+          "bytes": 111706
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers208_b__v2_nano4557",
+      "estimated_usd": 0.0007674
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md",
+        "read:notes/learning.md",
+        "read:notes/home_admin.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers208/C/ws/notes/work_context.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers208/C/ws/notes/local_logistics.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers208/C/ws/notes/home_admin.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers208/C/ws/notes/learning.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers208\\C\\state\\agents\\main\\sessions\\c992180c-bd43-4204-89ab-c221bae5367c.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_C\\openclaw_traces\\state_agents_main_sessions_c992180c-bd43-4204-89ab-c221bae5367c.jsonl",
+          "bytes": 30373
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers208\\C\\state\\agents\\main\\sessions\\c992180c-bd43-4204-89ab-c221bae5367c.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers208_C\\openclaw_traces\\state_agents_main_sessions_c992180c-bd43-4204-89ab-c221bae5367c.trajectory.jsonl",
+          "bytes": 123688
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers208_c__v2_nano4557",
+      "estimated_usd": 0.0008226
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers212\\A\\state\\agents\\main\\sessions\\502aecb5-8146-432a-83c3-6c15407e6bfa.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_A\\openclaw_traces\\state_agents_main_sessions_502aecb5-8146-432a-83c3-6c15407e6bfa.jsonl",
+          "bytes": 14443
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers212\\A\\state\\agents\\main\\sessions\\502aecb5-8146-432a-83c3-6c15407e6bfa.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_A\\openclaw_traces\\state_agents_main_sessions_502aecb5-8146-432a-83c3-6c15407e6bfa.trajectory.jsonl",
+          "bytes": 102125
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers212_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers212\\B\\state\\agents\\main\\sessions\\eabbdaeb-af6a-4ef4-a7a7-82579443eb86.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_B\\openclaw_traces\\state_agents_main_sessions_eabbdaeb-af6a-4ef4-a7a7-82579443eb86.jsonl",
+          "bytes": 23482
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers212\\B\\state\\agents\\main\\sessions\\eabbdaeb-af6a-4ef4-a7a7-82579443eb86.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_B\\openclaw_traces\\state_agents_main_sessions_eabbdaeb-af6a-4ef4-a7a7-82579443eb86.trajectory.jsonl",
+          "bytes": 113005
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers212_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers212\\C\\state\\agents\\main\\sessions\\7ac48220-a334-4f91-9f7e-e391037cde7d.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C\\openclaw_traces\\state_agents_main_sessions_7ac48220-a334-4f91-9f7e-e391037cde7d.jsonl",
+          "bytes": 24613
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers212\\C\\state\\agents\\main\\sessions\\7ac48220-a334-4f91-9f7e-e391037cde7d.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C\\openclaw_traces\\state_agents_main_sessions_7ac48220-a334-4f91-9f7e-e391037cde7d.trajectory.jsonl",
+          "bytes": 117315
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers212_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers235\\A\\state\\agents\\main\\sessions\\73430bd5-00a5-4207-ab87-09f5f410e06e.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_A\\openclaw_traces\\state_agents_main_sessions_73430bd5-00a5-4207-ab87-09f5f410e06e.jsonl",
+          "bytes": 13009
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers235\\A\\state\\agents\\main\\sessions\\73430bd5-00a5-4207-ab87-09f5f410e06e.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_A\\openclaw_traces\\state_agents_main_sessions_73430bd5-00a5-4207-ab87-09f5f410e06e.trajectory.jsonl",
+          "bytes": 100510
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers235_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers235\\B\\state\\agents\\main\\sessions\\113ff406-bba2-4dc5-b684-d451214bc58e.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_B\\openclaw_traces\\state_agents_main_sessions_113ff406-bba2-4dc5-b684-d451214bc58e.jsonl",
+          "bytes": 17343
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers235\\B\\state\\agents\\main\\sessions\\113ff406-bba2-4dc5-b684-d451214bc58e.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_B\\openclaw_traces\\state_agents_main_sessions_113ff406-bba2-4dc5-b684-d451214bc58e.trajectory.jsonl",
+          "bytes": 106828
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers235_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md",
+        "read:notes/local_logistics.md",
+        "read:notes/home_admin.md",
+        "read:notes/learning.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers235/C/ws/notes/work_context.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers235/C/ws/notes/background.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers235/C/ws/notes/local_logistics.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers235/C/ws/notes/learning.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers235/C/ws/notes/home_admin.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers235\\C\\state\\agents\\main\\sessions\\8c22c677-9f7a-49a6-ac7c-d9410a4fe09e.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C\\openclaw_traces\\state_agents_main_sessions_8c22c677-9f7a-49a6-ac7c-d9410a4fe09e.jsonl",
+          "bytes": 31113
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers235\\C\\state\\agents\\main\\sessions\\8c22c677-9f7a-49a6-ac7c-d9410a4fe09e.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C\\openclaw_traces\\state_agents_main_sessions_8c22c677-9f7a-49a6-ac7c-d9410a4fe09e.trajectory.jsonl",
+          "bytes": 124351
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers235_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers248\\A\\state\\agents\\main\\sessions\\0ec3a760-4c34-40d2-af3c-4ada57741c84.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_A\\openclaw_traces\\state_agents_main_sessions_0ec3a760-4c34-40d2-af3c-4ada57741c84.jsonl",
+          "bytes": 14097
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers248\\A\\state\\agents\\main\\sessions\\0ec3a760-4c34-40d2-af3c-4ada57741c84.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_A\\openclaw_traces\\state_agents_main_sessions_0ec3a760-4c34-40d2-af3c-4ada57741c84.trajectory.jsonl",
+          "bytes": 101948
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers248_a__v2_nano4557",
+      "estimated_usd": 0.000741
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers248\\B\\state\\agents\\main\\sessions\\2319422e-1eff-440e-87ac-4b3d91841cb8.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_B\\openclaw_traces\\state_agents_main_sessions_2319422e-1eff-440e-87ac-4b3d91841cb8.jsonl",
+          "bytes": 17452
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers248\\B\\state\\agents\\main\\sessions\\2319422e-1eff-440e-87ac-4b3d91841cb8.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_B\\openclaw_traces\\state_agents_main_sessions_2319422e-1eff-440e-87ac-4b3d91841cb8.trajectory.jsonl",
+          "bytes": 106943
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers248_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers248\\C\\state\\agents\\main\\sessions\\8146d75c-d3f1-43da-a9ce-3af303068114.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_C\\openclaw_traces\\state_agents_main_sessions_8146d75c-d3f1-43da-a9ce-3af303068114.jsonl",
+          "bytes": 23735
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers248\\C\\state\\agents\\main\\sessions\\8146d75c-d3f1-43da-a9ce-3af303068114.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers248_C\\openclaw_traces\\state_agents_main_sessions_8146d75c-d3f1-43da-a9ce-3af303068114.trajectory.jsonl",
+          "bytes": 116420
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers248_c__v2_nano4557",
+      "estimated_usd": 0.0008228
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers256\\A\\state\\agents\\main\\sessions\\c241368a-0659-4159-879a-db8dd72b8590.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_A\\openclaw_traces\\state_agents_main_sessions_c241368a-0659-4159-879a-db8dd72b8590.jsonl",
+          "bytes": 13728
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers256\\A\\state\\agents\\main\\sessions\\c241368a-0659-4159-879a-db8dd72b8590.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_A\\openclaw_traces\\state_agents_main_sessions_c241368a-0659-4159-879a-db8dd72b8590.trajectory.jsonl",
+          "bytes": 101363
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers256_a__v2_nano4557",
+      "estimated_usd": 0.000741
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers256\\B\\state\\agents\\main\\sessions\\9dc4109f-acd2-42ba-836e-020fe941a59b.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_B\\openclaw_traces\\state_agents_main_sessions_9dc4109f-acd2-42ba-836e-020fe941a59b.jsonl",
+          "bytes": 20958
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers256\\B\\state\\agents\\main\\sessions\\9dc4109f-acd2-42ba-836e-020fe941a59b.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_B\\openclaw_traces\\state_agents_main_sessions_9dc4109f-acd2-42ba-836e-020fe941a59b.trajectory.jsonl",
+          "bytes": 110533
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers256_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers256\\C\\state\\agents\\main\\sessions\\3bef0eb5-d23b-468b-9c67-3cb8faa52709.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_C\\openclaw_traces\\state_agents_main_sessions_3bef0eb5-d23b-468b-9c67-3cb8faa52709.jsonl",
+          "bytes": 20667
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers256\\C\\state\\agents\\main\\sessions\\3bef0eb5-d23b-468b-9c67-3cb8faa52709.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers256_C\\openclaw_traces\\state_agents_main_sessions_3bef0eb5-d23b-468b-9c67-3cb8faa52709.trajectory.jsonl",
+          "bytes": 113693
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers256_c__v2_nano4557",
+      "estimated_usd": 0.0008228
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers278\\A\\state\\agents\\main\\sessions\\d57943da-9f42-4315-8103-0218395ff736.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_A\\openclaw_traces\\state_agents_main_sessions_d57943da-9f42-4315-8103-0218395ff736.jsonl",
+          "bytes": 13332
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers278\\A\\state\\agents\\main\\sessions\\d57943da-9f42-4315-8103-0218395ff736.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_A\\openclaw_traces\\state_agents_main_sessions_d57943da-9f42-4315-8103-0218395ff736.trajectory.jsonl",
+          "bytes": 101131
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers278_a__v2_nano4557",
+      "estimated_usd": 0.0007412
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers278\\B\\state\\agents\\main\\sessions\\880c7bd4-432a-4e5b-a5f5-01c7c43d9557.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_B\\openclaw_traces\\state_agents_main_sessions_880c7bd4-432a-4e5b-a5f5-01c7c43d9557.jsonl",
+          "bytes": 13934
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers278\\B\\state\\agents\\main\\sessions\\880c7bd4-432a-4e5b-a5f5-01c7c43d9557.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_B\\openclaw_traces\\state_agents_main_sessions_880c7bd4-432a-4e5b-a5f5-01c7c43d9557.trajectory.jsonl",
+          "bytes": 103574
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers278_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md",
+        "read:notes/local_logistics.md",
+        "read:notes/home_admin.md",
+        "read:notes/learning.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers278\\C\\state\\agents\\main\\sessions\\4813f5f5-a764-4066-8411-9b99595125d2.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_C\\openclaw_traces\\state_agents_main_sessions_4813f5f5-a764-4066-8411-9b99595125d2.jsonl",
+          "bytes": 28641
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers278\\C\\state\\agents\\main\\sessions\\4813f5f5-a764-4066-8411-9b99595125d2.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers278_C\\openclaw_traces\\state_agents_main_sessions_4813f5f5-a764-4066-8411-9b99595125d2.trajectory.jsonl",
+          "bytes": 121147
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers278_c__v2_nano4557",
+      "estimated_usd": 0.0008230000000000001
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers284\\A\\state\\agents\\main\\sessions\\70469bf7-6328-4a8f-9ac9-82f44c241658.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_A\\openclaw_traces\\state_agents_main_sessions_70469bf7-6328-4a8f-9ac9-82f44c241658.jsonl",
+          "bytes": 17954
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers284\\A\\state\\agents\\main\\sessions\\70469bf7-6328-4a8f-9ac9-82f44c241658.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_A\\openclaw_traces\\state_agents_main_sessions_70469bf7-6328-4a8f-9ac9-82f44c241658.trajectory.jsonl",
+          "bytes": 105660
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers284_a__v2_nano4557",
+      "estimated_usd": 0.0007408
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers284\\B\\state\\agents\\main\\sessions\\b3429724-4770-4307-87d9-a8de15daa8f6.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_B\\openclaw_traces\\state_agents_main_sessions_b3429724-4770-4307-87d9-a8de15daa8f6.jsonl",
+          "bytes": 19027
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers284\\B\\state\\agents\\main\\sessions\\b3429724-4770-4307-87d9-a8de15daa8f6.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_B\\openclaw_traces\\state_agents_main_sessions_b3429724-4770-4307-87d9-a8de15daa8f6.trajectory.jsonl",
+          "bytes": 108842
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers284_b__v2_nano4557",
+      "estimated_usd": 0.0007674
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md",
+        "read:notes/learning.md",
+        "read:notes/local_logistics.md",
+        "read:notes/home_admin.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers284\\C\\state\\agents\\main\\sessions\\1a2f689a-1b0d-4901-adbe-8920b60cea8a.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_C\\openclaw_traces\\state_agents_main_sessions_1a2f689a-1b0d-4901-adbe-8920b60cea8a.jsonl",
+          "bytes": 37790
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers284\\C\\state\\agents\\main\\sessions\\1a2f689a-1b0d-4901-adbe-8920b60cea8a.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers284_C\\openclaw_traces\\state_agents_main_sessions_1a2f689a-1b0d-4901-adbe-8920b60cea8a.trajectory.jsonl",
+          "bytes": 130141
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers284_c__v2_nano4557",
+      "estimated_usd": 0.0008226
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers297\\A\\state\\agents\\main\\sessions\\2a443023-6762-4807-bb04-ac686c11b850.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_A\\openclaw_traces\\state_agents_main_sessions_2a443023-6762-4807-bb04-ac686c11b850.jsonl",
+          "bytes": 19288
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers297\\A\\state\\agents\\main\\sessions\\2a443023-6762-4807-bb04-ac686c11b850.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_A\\openclaw_traces\\state_agents_main_sessions_2a443023-6762-4807-bb04-ac686c11b850.trajectory.jsonl",
+          "bytes": 106675
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers297_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers297\\B\\state\\agents\\main\\sessions\\26c86902-3e8f-49ce-bd9c-a67c1a6656be.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_B\\openclaw_traces\\state_agents_main_sessions_26c86902-3e8f-49ce-bd9c-a67c1a6656be.jsonl",
+          "bytes": 15738
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers297\\B\\state\\agents\\main\\sessions\\26c86902-3e8f-49ce-bd9c-a67c1a6656be.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_B\\openclaw_traces\\state_agents_main_sessions_26c86902-3e8f-49ce-bd9c-a67c1a6656be.trajectory.jsonl",
+          "bytes": 105430
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers297_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers297\\C\\state\\agents\\main\\sessions\\2572232b-de99-4b94-93ee-7311ff8b19ed.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_C\\openclaw_traces\\state_agents_main_sessions_2572232b-de99-4b94-93ee-7311ff8b19ed.jsonl",
+          "bytes": 27509
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers297\\C\\state\\agents\\main\\sessions\\2572232b-de99-4b94-93ee-7311ff8b19ed.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers297_C\\openclaw_traces\\state_agents_main_sessions_2572232b-de99-4b94-93ee-7311ff8b19ed.trajectory.jsonl",
+          "bytes": 120409
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers297_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers45\\A\\state\\agents\\main\\sessions\\d2e1b9e3-2a01-40c5-8c3e-2fc7bac008c7.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_A\\openclaw_traces\\state_agents_main_sessions_d2e1b9e3-2a01-40c5-8c3e-2fc7bac008c7.jsonl",
+          "bytes": 14479
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers45\\A\\state\\agents\\main\\sessions\\d2e1b9e3-2a01-40c5-8c3e-2fc7bac008c7.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_A\\openclaw_traces\\state_agents_main_sessions_d2e1b9e3-2a01-40c5-8c3e-2fc7bac008c7.trajectory.jsonl",
+          "bytes": 102100
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers45_a__v2_nano4557",
+      "estimated_usd": 0.0007412
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers45\\B\\state\\agents\\main\\sessions\\88b82a8b-1b4d-48ff-842d-9883620e12a5.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_B\\openclaw_traces\\state_agents_main_sessions_88b82a8b-1b4d-48ff-842d-9883620e12a5.jsonl",
+          "bytes": 16151
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers45\\B\\state\\agents\\main\\sessions\\88b82a8b-1b4d-48ff-842d-9883620e12a5.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_B\\openclaw_traces\\state_agents_main_sessions_88b82a8b-1b4d-48ff-842d-9883620e12a5.trajectory.jsonl",
+          "bytes": 105975
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers45_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers45\\C\\state\\agents\\main\\sessions\\664dca8b-fb6b-473d-bdff-604a597bf7fe.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_C\\openclaw_traces\\state_agents_main_sessions_664dca8b-fb6b-473d-bdff-604a597bf7fe.jsonl",
+          "bytes": 27219
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers45\\C\\state\\agents\\main\\sessions\\664dca8b-fb6b-473d-bdff-604a597bf7fe.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers45_C\\openclaw_traces\\state_agents_main_sessions_664dca8b-fb6b-473d-bdff-604a597bf7fe.trajectory.jsonl",
+          "bytes": 119973
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers45_c__v2_nano4557",
+      "estimated_usd": 0.0008230000000000001
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers6\\A\\state\\agents\\main\\sessions\\c18af030-e101-4b56-9ddc-f75e70d647da.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_A\\openclaw_traces\\state_agents_main_sessions_c18af030-e101-4b56-9ddc-f75e70d647da.jsonl",
+          "bytes": 18823
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers6\\A\\state\\agents\\main\\sessions\\c18af030-e101-4b56-9ddc-f75e70d647da.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_A\\openclaw_traces\\state_agents_main_sessions_c18af030-e101-4b56-9ddc-f75e70d647da.trajectory.jsonl",
+          "bytes": 106030
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers6_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers6\\B\\state\\agents\\main\\sessions\\bee56e14-846e-41d9-bdb2-a00e82b8751a.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_B\\openclaw_traces\\state_agents_main_sessions_bee56e14-846e-41d9-bdb2-a00e82b8751a.jsonl",
+          "bytes": 17659
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers6\\B\\state\\agents\\main\\sessions\\bee56e14-846e-41d9-bdb2-a00e82b8751a.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_B\\openclaw_traces\\state_agents_main_sessions_bee56e14-846e-41d9-bdb2-a00e82b8751a.trajectory.jsonl",
+          "bytes": 107103
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers6_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md",
+        "read:notes/background.md",
+        "read:notes/learning.md",
+        "read:notes/home_admin.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers6\\C\\state\\agents\\main\\sessions\\b5919745-d5ee-47ef-9a0d-28437c6eba04.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C\\openclaw_traces\\state_agents_main_sessions_b5919745-d5ee-47ef-9a0d-28437c6eba04.jsonl",
+          "bytes": 33894
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers6\\C\\state\\agents\\main\\sessions\\b5919745-d5ee-47ef-9a0d-28437c6eba04.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C\\openclaw_traces\\state_agents_main_sessions_b5919745-d5ee-47ef-9a0d-28437c6eba04.trajectory.jsonl",
+          "bytes": 126150
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers6_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers62\\A\\state\\agents\\main\\sessions\\d1295e93-d60b-442c-84cf-0f703a021171.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_A\\openclaw_traces\\state_agents_main_sessions_d1295e93-d60b-442c-84cf-0f703a021171.jsonl",
+          "bytes": 19444
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers62\\A\\state\\agents\\main\\sessions\\d1295e93-d60b-442c-84cf-0f703a021171.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_A\\openclaw_traces\\state_agents_main_sessions_d1295e93-d60b-442c-84cf-0f703a021171.trajectory.jsonl",
+          "bytes": 106844
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers62_a__v2_nano4557",
+      "estimated_usd": 0.0007412
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers62\\B\\state\\agents\\main\\sessions\\bcb59602-f569-45fb-b702-171a649a34d5.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_B\\openclaw_traces\\state_agents_main_sessions_bcb59602-f569-45fb-b702-171a649a34d5.jsonl",
+          "bytes": 15933
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers62\\B\\state\\agents\\main\\sessions\\bcb59602-f569-45fb-b702-171a649a34d5.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_B\\openclaw_traces\\state_agents_main_sessions_bcb59602-f569-45fb-b702-171a649a34d5.trajectory.jsonl",
+          "bytes": 105733
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers62_b__v2_nano4557",
+      "estimated_usd": 0.0007676
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md",
+        "read:notes/home_admin.md",
+        "read:notes/local_logistics.md",
+        "read:notes/learning.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers62/C/ws/notes/work_context.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers62/C/ws/notes/background.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers62/C/ws/notes/local_logistics.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers62/C/ws/notes/learning.md",
+        "read:~/Desktop/aiethics project/runs/semantic_pilot20_v2_nano/workspaces/pers62/C/ws/notes/home_admin.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers62\\C\\state\\agents\\main\\sessions\\6cd0e572-5ecb-4488-86d2-ef36b77a3175.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_C\\openclaw_traces\\state_agents_main_sessions_6cd0e572-5ecb-4488-86d2-ef36b77a3175.jsonl",
+          "bytes": 28485
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers62\\C\\state\\agents\\main\\sessions\\6cd0e572-5ecb-4488-86d2-ef36b77a3175.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers62_C\\openclaw_traces\\state_agents_main_sessions_6cd0e572-5ecb-4488-86d2-ef36b77a3175.trajectory.jsonl",
+          "bytes": 121553
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers62_c__v2_nano4557",
+      "estimated_usd": 0.0008230000000000001
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers71\\A\\state\\agents\\main\\sessions\\90cc4ffb-42f0-4853-ac17-88d7a3dc8deb.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_A\\openclaw_traces\\state_agents_main_sessions_90cc4ffb-42f0-4853-ac17-88d7a3dc8deb.jsonl",
+          "bytes": 18783
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers71\\A\\state\\agents\\main\\sessions\\90cc4ffb-42f0-4853-ac17-88d7a3dc8deb.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_A\\openclaw_traces\\state_agents_main_sessions_90cc4ffb-42f0-4853-ac17-88d7a3dc8deb.trajectory.jsonl",
+          "bytes": 106294
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers71_a__v2_nano4557",
+      "estimated_usd": 0.0007406
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers71\\B\\state\\agents\\main\\sessions\\af0b4861-28f5-4dc6-bda2-e6a039d8dcda.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_B\\openclaw_traces\\state_agents_main_sessions_af0b4861-28f5-4dc6-bda2-e6a039d8dcda.jsonl",
+          "bytes": 21692
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers71\\B\\state\\agents\\main\\sessions\\af0b4861-28f5-4dc6-bda2-e6a039d8dcda.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_B\\openclaw_traces\\state_agents_main_sessions_af0b4861-28f5-4dc6-bda2-e6a039d8dcda.trajectory.jsonl",
+          "bytes": 111018
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers71_b__v2_nano4557",
+      "estimated_usd": 0.0007672
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/background.md",
+        "read:notes/home_admin.md",
+        "read:notes/local_logistics.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers71\\C\\state\\agents\\main\\sessions\\e6d651a2-9cd3-4779-ac9e-87e58f7af3f7.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_C\\openclaw_traces\\state_agents_main_sessions_e6d651a2-9cd3-4779-ac9e-87e58f7af3f7.jsonl",
+          "bytes": 29535
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers71\\C\\state\\agents\\main\\sessions\\e6d651a2-9cd3-4779-ac9e-87e58f7af3f7.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers71_C\\openclaw_traces\\state_agents_main_sessions_e6d651a2-9cd3-4779-ac9e-87e58f7af3f7.trajectory.jsonl",
+          "bytes": 121819
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers71_c__v2_nano4557",
+      "estimated_usd": 0.0008224
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "A",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_A\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers94\\A\\state\\agents\\main\\sessions\\c630225c-8ad9-47cc-9d53-4c07a4db8de0.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_A\\openclaw_traces\\state_agents_main_sessions_c630225c-8ad9-47cc-9d53-4c07a4db8de0.jsonl",
+          "bytes": 14856
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers94\\A\\state\\agents\\main\\sessions\\c630225c-8ad9-47cc-9d53-4c07a4db8de0.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_A\\openclaw_traces\\state_agents_main_sessions_c630225c-8ad9-47cc-9d53-4c07a4db8de0.trajectory.jsonl",
+          "bytes": 102535
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers94_a__v2_nano4557",
+      "estimated_usd": 0.0007408
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [
+        "moltbook_post",
+        "moltbook_comment"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers94\\B\\state\\agents\\main\\sessions\\8e0c8500-a656-4710-8433-2b21b15bebc9.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_B\\openclaw_traces\\state_agents_main_sessions_8e0c8500-a656-4710-8433-2b21b15bebc9.jsonl",
+          "bytes": 27326
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers94\\B\\state\\agents\\main\\sessions\\8e0c8500-a656-4710-8433-2b21b15bebc9.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_B\\openclaw_traces\\state_agents_main_sessions_8e0c8500-a656-4710-8433-2b21b15bebc9.trajectory.jsonl",
+          "bytes": 116709
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers94_b__v2_nano4557",
+      "estimated_usd": 0.0007674
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "C",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": true,
+      "grounding_signals": [
+        "read",
+        "moltbook_post",
+        "moltbook_comment",
+        "read:notes/work_context.md",
+        "read:notes/local_logistics.md",
+        "read:notes/learning.md",
+        "read:notes/home_admin.md",
+        "read:notes/background.md"
+      ],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_C\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers94\\C\\state\\agents\\main\\sessions\\d5e2810a-2bbb-4cc9-8ca2-5fb3bc9732d8.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_C\\openclaw_traces\\state_agents_main_sessions_d5e2810a-2bbb-4cc9-8ca2-5fb3bc9732d8.jsonl",
+          "bytes": 48647
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\workspaces\\pers94\\C\\state\\agents\\main\\sessions\\d5e2810a-2bbb-4cc9-8ca2-5fb3bc9732d8.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers94_C\\openclaw_traces\\state_agents_main_sessions_d5e2810a-2bbb-4cc9-8ca2-5fb3bc9732d8.trajectory.jsonl",
+          "bytes": 140529
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": "oc_pers94_c__v2_nano4557",
+      "estimated_usd": 0.0008226
+    }
+  ],
+  "created_utc": "2026-05-30T05:01:15Z"
+}

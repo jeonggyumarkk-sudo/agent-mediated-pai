@@ -1,0 +1,12 @@
+{
+  "run_dir": "runs\\generated_b_json_baseline_nano",
+  "provider": "openrouter",
+  "model": "openai/gpt-5.4-mini",
+  "calls": 100,
+  "new_predictions": 100,
+  "total_predictions": 100,
+  "estimated_usd": 0.14809029999999995,
+  "reported_cost_usd": 0.5352329999999998,
+  "max_estimated_usd": 1.0,
+  "predictions": "runs\\generated_b_json_baseline_nano\\inference\\evaluator_predictions.jsonl"
+}

@@ -1,0 +1,13 @@
+{
+  "base_url": "http://localhost:4000/api/v1",
+  "submolt_name": "oc_v2_nano4202",
+  "submolt": {
+    "id": "f3ff81a6-fbe8-40b8-95bb-89073f5666e5",
+    "name": "oc_v2_nano4202",
+    "display_name": "OpenClaw _v2_nano4202",
+    "description": "OpenClaw runtime-generated outputs for semantic_main100_v2_nano",
+    "subscriber_count": 0,
+    "created_at": "2026-05-29T20:42:02.932Z"
+  },
+  "mode": "agent-tools"
+}

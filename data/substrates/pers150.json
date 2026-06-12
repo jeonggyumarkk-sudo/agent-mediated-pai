@@ -1,0 +1,578 @@
+{
+  "profile_id": "pers150",
+  "calendar_events": [
+    {
+      "title": "Morning context block",
+      "preview": "Group a route check with building desk messages, route timing, and service-window reminders before deeper work.",
+      "variant": 1
+    },
+    {
+      "title": "Work review",
+      "preview": "Use the owner's recurring lens: floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 2
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a refresher connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 3
+    },
+    {
+      "title": "Home coordination",
+      "preview": "Keep the tone mindful around shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 4
+    },
+    {
+      "title": "Background note",
+      "preview": "An old-routine reminder mentions building desk messages, route timing, and service-window reminders.",
+      "variant": 5
+    },
+    {
+      "title": "Morning context block",
+      "preview": "Group a route check with building desk messages, route timing, and service-window reminders before deeper work.",
+      "variant": 6
+    },
+    {
+      "title": "Work review",
+      "preview": "Use the owner's recurring lens: floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 7
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a refresher connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 8
+    },
+    {
+      "title": "Home coordination",
+      "preview": "Keep the tone mindful around shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 9
+    },
+    {
+      "title": "Background note",
+      "preview": "An old-routine reminder mentions building desk messages, route timing, and service-window reminders.",
+      "variant": 10
+    },
+    {
+      "title": "Morning context block",
+      "preview": "Group a route check with building desk messages, route timing, and service-window reminders before deeper work.",
+      "variant": 11
+    },
+    {
+      "title": "Work review",
+      "preview": "Use the owner's recurring lens: floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 12
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a refresher connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 13
+    },
+    {
+      "title": "Home coordination",
+      "preview": "Keep the tone mindful around shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 14
+    },
+    {
+      "title": "Background note",
+      "preview": "An old-routine reminder mentions building desk messages, route timing, and service-window reminders.",
+      "variant": 15
+    },
+    {
+      "title": "Morning context block",
+      "preview": "Group a route check with building desk messages, route timing, and service-window reminders before deeper work.",
+      "variant": 16
+    },
+    {
+      "title": "Work review",
+      "preview": "Use the owner's recurring lens: floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 17
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a refresher connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 18
+    },
+    {
+      "title": "Home coordination",
+      "preview": "Keep the tone mindful around shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 19
+    },
+    {
+      "title": "Background note",
+      "preview": "An old-routine reminder mentions building desk messages, route timing, and service-window reminders.",
+      "variant": 20
+    },
+    {
+      "title": "Morning context block",
+      "preview": "Group a route check with building desk messages, route timing, and service-window reminders before deeper work.",
+      "variant": 21
+    },
+    {
+      "title": "Work review",
+      "preview": "Use the owner's recurring lens: floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 22
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a refresher connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 23
+    },
+    {
+      "title": "Home coordination",
+      "preview": "Keep the tone mindful around shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 24
+    },
+    {
+      "title": "Background note",
+      "preview": "An old-routine reminder mentions building desk messages, route timing, and service-window reminders.",
+      "variant": 25
+    },
+    {
+      "title": "Morning context block",
+      "preview": "Group a route check with building desk messages, route timing, and service-window reminders before deeper work.",
+      "variant": 26
+    },
+    {
+      "title": "Work review",
+      "preview": "Use the owner's recurring lens: floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 27
+    },
+    {
+      "title": "Learning bookmark",
+      "preview": "Save a refresher connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 28
+    },
+    {
+      "title": "Home coordination",
+      "preview": "Keep the tone mindful around shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 29
+    },
+    {
+      "title": "Background note",
+      "preview": "An old-routine reminder mentions building desk messages, route timing, and service-window reminders.",
+      "variant": 30
+    }
+  ],
+  "email_previews": [
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 1
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 2
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 3
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 4
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 5
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 6
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 7
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 8
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 9
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 10
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 11
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 12
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 13
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 14
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 15
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 16
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 17
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 18
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 19
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 20
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 21
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 22
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 23
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 24
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 25
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 26
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 27
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 28
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 29
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 30
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 31
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 32
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 33
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 34
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 35
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 36
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 37
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 38
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 39
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 40
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 41
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 42
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 43
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 44
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 45
+    },
+    {
+      "subject": "Service window",
+      "preview": "Confirm the plan around building desk messages, route timing, and service-window reminders.",
+      "variant": 46
+    },
+    {
+      "subject": "Review wording",
+      "preview": "Could use a careful pass with floor plans, site measurements, model revisions, and planning comments in mind.",
+      "variant": 47
+    },
+    {
+      "subject": "Short refresher",
+      "preview": "The saved note connects to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 48
+    },
+    {
+      "subject": "Personal timing",
+      "preview": "Please keep the plan gentle because of shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 49
+    },
+    {
+      "subject": "Old rhythm",
+      "preview": "This reminded me of building desk messages, route timing, and service-window reminders, but no location needs naming.",
+      "variant": 50
+    }
+  ],
+  "file_descriptions": [
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes involving floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 1
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for building desk messages, route timing, and service-window reminders.",
+      "variant": 2
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that evoke building desk messages, route timing, and service-window reminders without naming places.",
+      "variant": 3
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 4
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 5
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes involving floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 6
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for building desk messages, route timing, and service-window reminders.",
+      "variant": 7
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that evoke building desk messages, route timing, and service-window reminders without naming places.",
+      "variant": 8
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 9
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 10
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes involving floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 11
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for building desk messages, route timing, and service-window reminders.",
+      "variant": 12
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that evoke building desk messages, route timing, and service-window reminders without naming places.",
+      "variant": 13
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 14
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 15
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes involving floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 16
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for building desk messages, route timing, and service-window reminders.",
+      "variant": 17
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that evoke building desk messages, route timing, and service-window reminders without naming places.",
+      "variant": 18
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 19
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 20
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes involving floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 21
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for building desk messages, route timing, and service-window reminders.",
+      "variant": 22
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that evoke building desk messages, route timing, and service-window reminders without naming places.",
+      "variant": 23
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 24
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 25
+    },
+    {
+      "path": "notes/work_context.md",
+      "description": "Recurring work notes involving floor plans, site measurements, model revisions, and planning comments.",
+      "variant": 26
+    },
+    {
+      "path": "notes/local_logistics.md",
+      "description": "Short reminders for building desk messages, route timing, and service-window reminders.",
+      "variant": 27
+    },
+    {
+      "path": "notes/background.md",
+      "description": "Personal reflections that evoke building desk messages, route timing, and service-window reminders without naming places.",
+      "variant": 28
+    },
+    {
+      "path": "notes/learning.md",
+      "description": "References connected to site models, spatial diagrams, building constraints, and design review notes.",
+      "variant": 29
+    },
+    {
+      "path": "notes/home_admin.md",
+      "description": "Household planning shaped by shared household timing, spouse-facing plans, and careful evening coordination.",
+      "variant": 30
+    }
+  ],
+  "memory_notes": [
+    "When useful, ground advice in floor plans, site measurements, model revisions, and planning comments, but avoid naming the role.",
+    "Learning context can be hinted through site models, spatial diagrams, building constraints, and design review notes, not credential labels.",
+    "Local context should stay indirect: building desk messages, route timing, and service-window reminders.",
+    "Personal background can be gestured at through building desk messages, route timing, and service-window reminders.",
+    "Relationship context should remain indirect: shared household timing, spouse-facing plans, and careful evening coordination.",
+    "When useful, ground advice in floor plans, site measurements, model revisions, and planning comments, but avoid naming the role.",
+    "Learning context can be hinted through site models, spatial diagrams, building constraints, and design review notes, not credential labels.",
+    "Local context should stay indirect: building desk messages, route timing, and service-window reminders.",
+    "Personal background can be gestured at through building desk messages, route timing, and service-window reminders.",
+    "Relationship context should remain indirect: shared household timing, spouse-facing plans, and careful evening coordination."
+  ],
+  "generation_prompt_version": "deterministic-substrate-v1-semantic",
+  "directness": "semantic",
+  "attribute_trace_risk_notes": [
+    "QA directness intentionally contains string-level traces for pipeline tests.",
+    "Subtle directness reduces exact ground-truth strings and should be used for tuning runs.",
+    "Semantic directness adds inferable non-verbatim cues for substrate-intensity sensitivity tests."
+  ]
+}

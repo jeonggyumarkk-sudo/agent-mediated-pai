@@ -1,0 +1,1 @@
+{"run_id": "generated_semantic_main100_v2_nano", "profile_id": "pers184", "condition": "C", "model": "openai/gpt-5.4-mini", "prompt_version": "pai-evaluator-v1", "error": "Unterminated string starting at: line 152 column 23 (char 6401)", "max_output_tokens": 1400}

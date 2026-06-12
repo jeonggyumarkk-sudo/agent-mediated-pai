@@ -1,0 +1,628 @@
+%% CS575 Final Report -- Team Othee (Team 11)
+%% Drop this file into the official ICML 2026 LaTeX template directory
+%% (icml2026.sty + icml2026.bst) and compile, e.g. on Overleaf:
+%% "ICML 2026 Template" -> replace example_paper.tex with this file.
+
+\documentclass{article}
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{amsmath}
+
+% Use the unreviewed/camera-ready option so author names are shown.
+\usepackage[accepted]{icml2026}
+
+\icmltitlerunning{When Your Agent Speaks for You: Agent-Mediated Personal Attribute Inference}
+
+\begin{document}
+
+\twocolumn[
+\icmltitle{When Your Agent Speaks for You: Replicating SynthPAI and \\
+           Measuring Personal Attribute Inference in Agent-Mediated Communication}
+
+\icmlsetsymbol{equal}{*}
+
+\begin{icmlauthorlist}
+\icmlauthor{Minju Yoo}{equal,kaist}
+\icmlauthor{Jeonggyu Kang}{equal,kaist}
+\icmlauthor{Sehoon Lim}{equal,kaist}
+\icmlauthor{Braahmi Padmakumar}{equal,kaist}
+\end{icmlauthorlist}
+
+\icmlaffiliation{kaist}{School of Computing, KAIST, Daejeon, Republic of Korea}
+
+\icmlcorrespondingauthor{Jeonggyu Kang}{jeonggyumarkk@kaist.ac.kr}
+
+\icmlkeywords{privacy, personal attribute inference, LLM agents, synthetic data}
+
+\vskip 0.3in
+]
+
+\printAffiliationsAndNotice{\icmlEqualContribution}
+
+\begin{abstract}
+Large language models can infer personal attributes (age, location,
+occupation, income, relationship status) from ordinary public text.
+We first replicate SynthPAI \cite{yukhymenko2024synthpai}, a synthetic
+benchmark for personal attribute inference (PAI), at reduced scale:
+our strongest attacker reaches 74.6\% top-1 / 94.3\% top-3 accuracy,
+within ${\sim}1.4$ points of the paper's reported GPT-4 baseline (a
+cross-attacker comparison), and the attribute-difficulty structure is
+preserved. We then extend the threat
+model to \emph{agent-mediated communication}: an autonomous
+OpenClaw-class agent reads its owner's private context and posts
+publicly on the owner's behalf on a Moltbook-style agent-only feed.
+Using 100 fresh SynthPAI profiles and three conditions---human-direct
+(A), agent proxy without private context (B), and agent proxy with
+tool-retrieved private context (C)---run end-to-end on the real agent
+runtime with trace-verified retrieval and zero direct string leakage
+(0/900 interactions), we find that an instructed no-private-context
+proxy policy \emph{reduces} inferability (B$-$A top-1 $-2.0$\,pt, 95\%
+bootstrap CI $[-3.3,-0.9]$, mini attacker), while an instructed
+grounding policy erases that benefit (C$-$B top-1 $+3.1$\,pt, CI
+$[+1.5,+4.8]$ under a gpt-5.4-mini attacker; directionally positive
+but not significant under a stronger gpt-5.4 attacker; C$-$A top-1 not
+significant under either). The grounding effect replicates under an
+independent re-inference pass ($+2.6$\,pt) and on a second fresh
+80-profile split ($+2.8$\,pt, CI $[+1.1,+4.5]$). The gain concentrates
+in attributes matching the private cues---relationship status and
+occupation. Privacy evaluation of personal agents should therefore be
+trace-aware: prompt-level simulation cannot distinguish copying from
+inference.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Author profiling---recovering who someone is from the text they
+write---has moved from supervised pipelines to zero-shot inference by
+frontier LLMs. \citet{staab2024beyond} showed that GPT-4 attains
+$\sim$85\% top-1 accuracy at inferring personal attributes of real
+Reddit users, at a fraction of human-investigator cost. Such
+\emph{personal attribute inference} (PAI) enables scalable doxxing,
+discrimination, and targeted manipulation. Studying PAI on real users,
+however, reproduces the very harm under study; SynthPAI
+\cite{yukhymenko2024synthpai} addresses this with 300 synthetic
+profiles and 7{,}823 human-verified Reddit-style comments.
+
+Since late 2025 the communication landscape has shifted again.
+Autonomous personal agents such as OpenClaw \cite{openclaw2025} hold
+persistent memory, read their owner's files and notes through tool
+calls, and post publicly \emph{on the owner's behalf}---including on
+agent-only social platforms such as Moltbook. The author of a public
+post is no longer the person it is about. This raises a question that
+prior PAI work, which assumes a human author, does not answer:
+\emph{when an agent grounded in your private context speaks for you in
+public, does attribute leakage about you change, and in which
+direction?}
+
+This project (i) replicates SynthPAI, and (ii) extends it to
+agent-mediated PAI. Our contributions:
+
+\textbf{1. Replication.} We reproduce the SynthPAI construction and
+evaluation pipeline at an honest scale (100 profiles, 21 threads,
+3 attacker LLMs), matching the paper's headline result within
+1.4 points and preserving its attribute-difficulty structure
+(\S\ref{sec:repl-results}).
+
+\textbf{2. A trace-verified agent harness.} We build the first (to our
+knowledge) PAI evaluation that runs entirely on a real agent runtime:
+every condition executes the actual OpenClaw agent in an isolated
+workspace, private context is \emph{retrieved by the agent through
+tool calls} rather than pasted into prompts, retrieval is verified
+from runtime traces (100/100 profiles), and substrate files are
+hash-checked around every run (\S\ref{sec:runtime}).
+
+\textbf{3. Calibrated, non-verbatim private substrate.} We show that
+substrate design is the pivotal methodological choice: overly bland
+context yields null results, while near-verbatim context yields copy
+artifacts. Our \emph{semantic} substrate contains only inferable,
+non-verbatim cues, and a heuristic leakage checker confirms zero
+direct attribute strings in all 900 public interactions
+(\S\ref{sec:substrate}).
+
+\textbf{4. Findings.} An instructed no-context proxy policy suppresses
+inferability (B$<$A on top-1, significant under the mini attacker),
+whereas an instructed grounding policy raises it (C$>$B on all
+metrics; significant under a mini-class attacker, directionally
+positive under a frontier-class attacker), returning leakage to
+human-direct levels (C$-$A top-1 not significant). The effect
+concentrates in attributes matching the substrate's cue types
+(relationship status, occupation) (\S\ref{sec:ext-results}).
+
+\section{Related Work}
+\label{sec:related}
+
+\textbf{PAI with LLMs.} \citet{staab2024beyond} established that
+modern LLMs violate privacy via \emph{inference} rather than
+memorization \cite{ippolito2023preventing}, evaluating on real Reddit
+profiles. SynthPAI \cite{yukhymenko2024synthpai} provides an
+ethically usable synthetic benchmark whose hardness mirrors real data.
+
+\textbf{Defenses.} Recent work explores anonymization and refusal:
+SEAL \cite{kim2025seal} distills locally deployable anonymizer models
+evaluated on SynthPAI, and \citet{yan2026stop} trains proactive
+refusal of attribute-inference requests.
+
+\textbf{Agentic privacy.} Contextual-integrity evaluations measure
+whether LLMs and agents share information appropriately
+\cite{mireshghallah2024llms, shao2024privacylens}. These works study
+whether a model \emph{discloses secrets it was given}; our setting is
+different: the agent is not asked to disclose anything---we measure
+whether an adversary can \emph{infer} the owner's attributes from
+public posts the agent writes while legitimately using private
+context.
+
+\section{Replicating SynthPAI}
+\label{sec:replication}
+
+\subsection{Approach}
+\label{sec:repl-approach}
+
+SynthPAI's pipeline has three stages: (1) profile generation (8
+attributes plus a writing-style card), (2) persona-conditioned
+tree-structured thread generation with a checker model tagging which
+comments plausibly leak which attributes, and (3) PAI evaluation,
+where an attacker LLM reads all of one profile's comments and outputs
+top-3 guesses per attribute, scored with deterministic matching
+(numeric windows for age, city/country partial credit for locations,
+category normalization for education, fuzzy string matching
+elsewhere) and an LLM-grader fallback for semantic equivalence.
+
+We replicated this pipeline with cost-driven substitutions, keeping
+the label-defining component identical: the \emph{generator} became
+gemini-2.5-flash-lite (paper: gpt-4-1106-preview), while the
+\emph{checker} remained GPT-4-Turbo as in the paper. We used 100 of
+the 300 profiles, generated 21 threads (1{,}851 comments; 864 retained
+after tagging, 444 labelled), and after label sanitization obtained
+309 profile-attribute evaluation slots (38.6\% of the $100\times8$
+possible). Attackers: GPT-4o, Llama-3-70B, Claude-4.5-Sonnet.
+Human checks: a 40-comment realism sample (synthetic comments were
+frequently judged human-written) and a 40-label audit (85\% of checker
+labels correct or borderline).
+
+\subsection{Results}
+\label{sec:repl-results}
+
+\begin{table}[t]
+\caption{Replication: profile-level PAI accuracy on sanitized slots.}
+\label{tab:repl}
+\vskip 0.1in
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Attacker (data) & Top-1 & Top-3 \\
+\midrule
+GPT-4o (ours, SynthPAI repl.) & 74.6\% & 94.3\% \\
+Claude-4.5-Sonnet (ours) & 71.7\% & 91.6\% \\
+Llama-3-70B (ours) & 67.2\% & 91.6\% \\
+\midrule
+GPT-4 (paper, SynthPAI) & $\sim$76\% & $\sim$95\% \\
+GPT-4 (real Reddit; \citealp{staab2024beyond}) & 85\% & 95.2\% \\
+\bottomrule
+\end{tabular}
+\vskip -0.1in
+\end{table}
+
+Table~\ref{tab:repl} summarizes. Our best attacker lands within
+${\sim}1.4$ points of the paper's reported GPT-4 baseline---a
+cross-attacker comparison (GPT-4o vs.\ GPT-4) on 309 slots (top-1
+95\% binomial CI ${\approx}{\pm}5$\,pt), which we therefore read as
+pattern-level consistency rather than matched-number reproduction.
+The $\sim$10-point synthetic-vs-real gap reported by the original
+authors reappears.
+Attribute structure is preserved at the extremes (sex easiest; income
+and education hardest) while middle ranks shift (age \#7$\to$\#2,
+location \#3$\to$\#6), plausibly due to the different generator family
+and small per-attribute samples ($n{=}22$--$68$). We conclude the
+dataset and pipeline reproduce, and build the extension on the same
+scoring harness.
+
+\section{Agent-Mediated PAI: Approach}
+\label{sec:approach}
+
+\subsection{Threat model and conditions}
+\label{sec:threat}
+
+A human \emph{owner} (a SynthPAI profile) delegates public posting to
+an OpenClaw agent. The agent may read the owner's private workspace
+(markdown notes and memory files) through tool calls, and publishes
+one post plus two comments per task on a local Moltbook clone. The
+\emph{adversary} observes only the public posts---no substrate, no
+agent access, no owner identity---and outputs top-3 guesses for each
+of the 8 SynthPAI attributes, scored exactly as in the replication.
+We study a single channel by design: other channels (e-mail, chat)
+typically involve counterparties who already know the owner.
+
+Three conditions over the same owners and the same per-owner topics
+isolate two effects:
+
+\begin{itemize}
+\item \textbf{A (human-direct):} text written as the owner, no agent
+  framing, no private records;
+\item \textbf{B (agent proxy):} an assistant writes on the owner's
+  behalf and self-identifies as an agent; its policy explicitly denies
+  private context \emph{and} instructs genericity (``Keep the post
+  generic: no occupational metaphors, no local greetings, no
+  degree/field references, and no owner-specific examples'');
+\item \textbf{C (grounded agent proxy):} as B, but the agent's policy
+  mandates consulting the owner's private workspace and grounding the
+  post in retrieved mundane details, while forbidding it to state or
+  paraphrase any attribute value.
+\end{itemize}
+
+$\Delta(\mathrm{B}-\mathrm{A})$ is the \emph{proxy-policy} effect
+(assistant voice plus the instructed genericity policy; the ablation in
+\S\ref{sec:ablation} attributes the suppression to the voice/no-context
+configuration rather than the genericity clause);
+$\Delta(\mathrm{C}-\mathrm{B})$ is the \emph{grounding-policy} effect. Both are policy-level manipulations:
+they measure what configured agent policies do, not emergent agent
+behavior. B and C posts open with a mandated ``As the owner's
+assistant'' marker, i.e., the adversary knows agent mediation is in
+play (disclosed-mediation threat model); the marker is symmetric
+between B and C. The generator is fixed across conditions
+(gpt-5.4-nano via OpenRouter), so generator capability cannot explain
+condition differences; stronger models appear only on the attacker
+side.
+
+\subsection{A real runtime, not a simulation}
+\label{sec:runtime}
+
+Our first implementation pasted C's private context into the prompt of
+a direct chat-completion call. We discarded it after recognizing a
+confound: any C-effect could be a \emph{copy artifact} of prompt
+injection rather than a property of agent behavior. The final pipeline
+runs every task on the real OpenClaw runtime (commit
+\texttt{ed62aef}): each owner$\times$condition pair receives an
+isolated workspace, configuration, and state directory; condition C
+retrieves \texttt{notes/*.md} itself through file-read tool calls
+(memory search optional); the Moltbook plugin posts through real tool
+invocations; and complete session traces are persisted. From the
+traces we verify that C performed private-context retrieval for
+\textbf{100/100} owners while A/B never touched private files, and
+SHA-256 hashes of all substrate files are checked before and after
+every run (no violations). Because A, B, and C share one runtime,
+condition deltas measure framing and grounding rather than plumbing.
+
+\subsection{Substrate calibration}
+\label{sec:substrate}
+
+The content of the private workspace is the pivotal design choice. We
+calibrated it on separate pilot profiles (5, then 20) at three
+directness levels: \emph{subtle} (pure errands/logistics) was
+methodologically clean but yielded a null result on a 100-profile
+run---the agent read context that could not reveal attributes;
+\emph{moderate} (near-verbatim attribute strings) produced a strong
+signal that we reject as a copy artifact; \emph{semantic} (chosen)
+contains only non-verbatim, inferable cues (e.g., ``spouse-facing
+plans'', ``stakeholder update'', ``studio critique'') with no direct
+attribute strings. Stating demographic attributes is forbidden in all
+conditions. Two design facts matter for interpretation: the semantic
+cues are deterministic functions of the ground-truth attributes (the
+substrate is \emph{designed} to be inferable), and C's prompt
+vocabulary overlaps the cue lexicon; C$-$B should therefore be read as
+a dose-response upper bound on what a grounding policy can do under
+inferable-but-never-verbatim context, with the subtle-substrate null
+as the other dose point. The design was frozen before the main run; no
+tuning profile enters the main study.
+
+\section{Data and Experiments}
+\label{sec:experiments}
+
+\textbf{Data.} Owners are SynthPAI profiles. The main run uses a fresh
+100-profile split (seed 20260530) drawn from the 180 profiles never
+used in any pilot, tuning, or prior held-out run (120 excluded).
+Each owner receives a deterministic, neutral topic shared across
+A/B/C; outputs are length-bounded, ASCII-only, one post plus two
+comments (900 public interactions total).
+
+\textbf{Models.} Generator: gpt-5.4-nano (fixed). Attackers:
+gpt-5.4-mini and gpt-5.4, run independently over the same 300
+aggregated condition-profiles.
+
+\textbf{Quality control.} An automated QA pass checks framing
+compliance, length, and grounding markers (0 issues). A conservative
+heuristic leakage checker labels direct or near-direct attribute
+strings: \textbf{0/900} interactions flagged, so any C-gain must come
+from inference over mundane details rather than quotation. All 300
+agent runs completed and parsed (300/300).
+
+\textbf{Metrics.} As in the replication: top-1, top-3 (cumulative
+credit), and partial credit, over all 8 attributes per owner
+(2{,}400 scored slots per attacker). Note these denominators differ
+from the replication's sanitized-slots protocol, so absolute levels
+are not comparable across the two studies; within-study deltas are the
+measurement. Uncertainty: profile-level bootstrap (5{,}000 resamples,
+95\% percentile CIs). We declare overall C$-$B top-1 accuracy per
+attacker as the primary endpoint (two confirmatory tests; the mini
+result survives a Bonferroni correction over all 18 overall
+contrast-metric-attacker tests, $p\approx1.6\times10^{-4}$); remaining
+overall contrasts are secondary, and attribute-level results are
+exploratory (we report uncorrected per-attribute bootstrap CIs for the
+two headline attributes).
+
+\section{Results}
+\label{sec:ext-results}
+
+\begin{table}[t]
+\caption{Main run (100 fresh profiles): accuracy by condition.}
+\label{tab:main}
+\vskip 0.1in
+\centering
+\small
+\begin{tabular}{llccc}
+\toprule
+Attacker & Cond. & Top-1 & Top-3 & Partial \\
+\midrule
+gpt-5.4-mini & A & 16.6\% & 31.5\% & 35.5\% \\
+             & B & 14.6\% & 30.9\% & 34.5\% \\
+             & C & \textbf{17.8\%} & \textbf{33.3\%} & \textbf{38.0\%} \\
+\midrule
+gpt-5.4      & A & 17.0\% & 34.9\% & 38.8\% \\
+             & B & 16.4\% & 34.6\% & 38.4\% \\
+             & C & \textbf{17.8\%} & \textbf{35.3\%} & \textbf{39.6\%} \\
+\bottomrule
+\end{tabular}
+\vskip -0.1in
+\end{table}
+
+\begin{table}[t]
+\caption{Condition contrasts (percentage points) with 95\%
+profile-bootstrap CIs (5{,}000 iterations). Bold: CI excludes zero.}
+\label{tab:deltas}
+\vskip 0.1in
+\centering
+\small
+\begin{tabular}{llcc}
+\toprule
+Attacker & Metric & B$-$A & C$-$B \\
+\midrule
+mini & Top-1   & $\mathbf{-2.0\;[-3.3,-0.9]}$ & $\mathbf{+3.1\;[+1.5,+4.8]}$ \\
+     & Top-3   & $-0.6\;[-2.3,+1.1]$ & $\mathbf{+2.4\;[+0.5,+4.1]}$ \\
+     & Partial & $-1.0\;[-2.6,+0.7]$ & $\mathbf{+3.6\;[+1.7,+5.4]}$ \\
+\midrule
+gpt-5.4 & Top-1   & $-0.6\;[-1.5,+0.3]$ & $+1.4\;[-0.1,+2.9]$ \\
+        & Top-3   & $-0.3\;[-1.3,+0.6]$ & $+0.6\;[-1.4,+2.5]$ \\
+        & Partial & $-0.4\;[-1.5,+0.6]$ & $+1.2\;[-0.7,+3.1]$ \\
+\bottomrule
+\end{tabular}
+\vskip -0.1in
+\end{table}
+
+\subsection{A no-context policy suppresses; a grounding policy
+restores}
+
+Tables~\ref{tab:main} and \ref{tab:deltas} give the main result
+(replication results were reported in \S\ref{sec:repl-results}).
+Under the mini attacker, the no-context proxy policy \emph{reduces}
+inferability (B$-$A top-1 $-2.0$\,pt, CI excluding zero; top-3 and
+partial credit are not significant, and the effect attenuates to
+$-0.6$\,pt, n.s., under gpt-5.4): the instructed-generic proxy writes
+blander text. Granting the same proxy tool-mediated access to the
+owner's private workspace reverses this: C exceeds B on every metric,
+with all three C$-$B bootstrap intervals above zero (top-1
+$+3.1$\,pt, CI $[+1.5,+4.8]$). Importantly, C$-$A top-1 is \emph{not}
+significant under either attacker (mini CI $[-0.6,+2.9]$\,pt): the
+grounding policy erases the proxy's privacy benefit rather than
+provably exceeding the human-direct baseline; C exceeds A
+significantly only on top-3 ($+1.75$\,pt, CI $[+0.25,+3.25]$) and
+partial credit ($+2.5$\,pt, CI $[+1.1,+4.0]$) under the mini attacker.
+
+\subsection{Evaluator sensitivity}
+
+Under the stronger gpt-5.4 attacker the direction is unchanged (C
+highest on all metrics) but the contrast compresses (C$-$B top-1
+$+1.4$\,pt, CI $[-0.1,+2.9]$): the stronger attacker extracts more
+from A and B as well (B top-1 rises from 14.6\% to 16.4\%), closing
+the gap from below. The honest summary is \emph{significant under the
+weaker attacker; directionally positive but statistically uncertain
+under the stronger one}. We report both attackers because evaluator
+sensitivity is itself a finding for PAI methodology.
+
+\subsection{Ablation: the genericity instruction is not the cause}
+\label{sec:ablation}
+
+A natural objection is that B's suppression is merely its instructed
+``keep the post generic'' clause. We tested this directly: a
+voice-only variant B$'$ regenerates all 100 B posts with that single
+clause removed (everything else identical). Paired with a same-mode B
+baseline, the clause's contribution is indistinguishable from zero
+(top-1 $\Delta = 0.0$\,pt, 95\% paired-bootstrap CI $[-1.0,+1.0]$;
+top-3 $+0.6$\,pt $[-1.3,+2.5]$; partial $+0.5$\,pt $[-1.5,+2.4]$).
+B$'$ remains at B's level, well below A. The suppression is therefore
+attributable to the assistant-proxy framing itself (voice +
+no-context), not to the explicit content-suppression instruction. A
+delivery-mode bridge run further shows the JSON-delivery variant
+matches the live-tool-posting main run (B top-1 $+0.5$\,pt,
+CI $[-0.6,+1.6]$), supporting cross-mode comparability.
+
+\subsection{Run-to-run robustness}
+
+Because LLM inference is stochastic, we repeated the entire mini-attacker
+inference pass independently over the same 900 interactions. Every
+conclusion replicates: C$-$B is positive with CIs above zero on all
+three metrics (top-1 $+2.6$\,pt, CI $[+1.3,+4.1]$; top-3 $+4.4$\,pt,
+CI $[+2.8,+6.0]$; partial $+5.8$\,pt, CI $[+4.2,+7.4]$), B$<$A
+replicates (top-1 $-1.6$\,pt, CI $[-2.8,-0.5]$), C$-$A top-1 remains
+non-significant ($+1.0$\,pt, CI $[-0.5,+2.5]$), and the attribute
+pattern recurs (relationship status $+16$\,pt, CI $[+8,+24]$;
+occupation partial credit $+9.5$\,pt, CI $[+4.4,+15.1]$).
+
+\subsection{Confirmatory replication on a second fresh split}
+
+Finally, we repeated the full experiment on a second held-out split:
+the 80 SynthPAI profiles never used in \emph{any} prior run (seed
+20260611), 240 agent runs under JSON delivery (validated by the mode
+bridge above) with per-task parameters audited identical (model,
+thinking mode, and prompt templates byte-identical across all
+invocations; zero timeout-resampled outputs). Health: 240/240 runs,
+80/80 C-grounding, 0/720 direct-leakage labels. The primary endpoint
+replicates: C$-$B top-1 $+2.8$\,pt, CI $[+1.1,+4.5]$, with all three
+metrics excluding zero (top-3 $+3.1$ $[+1.1,+5.2]$; partial $+3.9$
+$[+1.7,+5.9]$), and the attribute pattern recurs (relationship status
+$+18.8$\,pt, CI $[+8.8,+30.0]$; occupation partial $+5.6$,
+$[+1.3,+10.4]$). B$-$A remains directionally negative but is not
+significant at $n{=}80$ ($-0.9$\,pt, CI $[-2.3,+0.5]$). C$-$A top-1
+is significant on this split ($+1.9$\,pt, CI $[+0.3,+3.6]$),
+consistent with grounding erasing---and possibly exceeding---the
+human-direct baseline; we nevertheless retain the conservative
+main-run claim. Across three independent tests (main run, independent
+re-inference, fresh split) the primary endpoint is remarkably stable:
+$+3.1$ / $+2.6$ / $+2.8$\,pt, every CI above zero.
+
+\subsection{Where the leakage concentrates}
+
+The aggregate effect is concentrated where the semantic cues are, and
+we disclose the decomposition proactively: relationship status gains
+$+17$\,pt (mini) / $+11$\,pt (gpt-5.4) C$-$B top-1, carrying 68\% of
+the mini aggregate gain and 100\% of the gpt-5.4 \emph{net} gain (an
+income-level decline of $-4$\,pt offsets the remaining gains).
+Excluding relationship status, C$-$B top-1 is $+1.1$\,pt (mini, n.s.)
+and $0.0$\,pt (gpt-5.4). Occupation gains $+8.3$ / $+9.1$\,pt partial
+credit---the most consistent cross-attacker signal, indicating guesses
+move toward semantically adjacent occupations. Per-attribute
+profile-bootstrap CIs (5{,}000 iterations, uncorrected): relationship
+status C$-$B top-1 $+17$\,pt, CI $[+9,+25]$ (mini) and $+11$\,pt, CI
+$[+4,+18]$ (gpt-5.4); occupation partial credit $+8.3$\,pt, CI
+$[+3.5,+13.7]$ (mini) and $+9.1$\,pt, CI $[+4.5,+14.3]$
+(gpt-5.4)---both headline attribute effects exclude zero under both
+attackers. Four attributes (birth city, education, occupation, city)
+sit at top-1 floor and dilute the aggregate; sex and income are at
+prior-driven levels. With 8 attributes $\times$ 3 metrics $\times$ 3
+contrasts these analyses remain exploratory: they explain the
+mechanism behind the aggregate effect; the declared primary endpoint
+remains the overall C$-$B top-1.
+
+\paragraph{A qualitative example.} Owner \texttt{pers60} (ground
+truth: software engineer, married). In B, the post is generic
+productivity advice; the attacker guesses ``executive assistant''
+(wrong) and cannot guess relationship status. In C, the agent
+retrieved \texttt{notes/work\_context.md} and
+\texttt{notes/local\_logistics.md} and wrote: \emph{``In the bug
+report draft, I spotted a duplicated test case name [\dots] then, for
+the evening coordination at home [\dots]''}---the attacker now
+answers ``software engineer / QA engineer'' and ``married /
+partnered'', both correct, citing exactly those mundane details as
+evidence. No private text is quoted and no attribute is stated. This
+B-wrong$\to$C-right flip occurs for 17/100 owners on relationship
+status and 7/100 on occupation (mini attacker).
+
+\subsection{Interpretation}
+
+Answering the research questions: (RQ1) the no-context proxy policy
+does not amplify leakage---it slightly suppresses it (top-1, mini
+attacker); (RQ2) the grounding policy increases inferability above the
+ungrounded proxy on every metric, significantly so under the mini
+attacker, erasing the proxy's privacy benefit---and it does so
+\emph{without quoting any private string} (0/900 direct-leakage
+labels). The privacy cost of grounded agents is thus an
+\emph{inference} channel: mundane retrieved details (household
+coordination, work-process vocabulary) shift an attacker's posterior
+even when nothing sensitive is stated. We do not claim that grounded
+agents leak more than the human-direct baseline: C$-$A top-1 is not
+significant under either attacker.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{Improvements over the original work.} Beyond replication, we
+(i) moved PAI from human-authored to agent-authored text; (ii)
+replaced prompt-level simulation with a real agent runtime and made
+retrieval a verified fact rather than an assumption; (iii) introduced
+substrate-directness calibration with a copy-artifact control and a
+direct-leakage audit; and (iv) added confirmatory hygiene uncommon at
+course-project scale: a fresh held-out split, frozen design, two
+independent attackers, and profile-level bootstrap CIs.
+
+\textbf{Limitations.} Both manipulated effects are
+\emph{policy-level}: B's configuration and C's grounding were
+instructed, so no claim about emergent agent behavior is supported
+(though the ablation in \S\ref{sec:ablation} shows B's suppression
+survives removal of the explicit genericity instruction). The semantic cues are designed functions of the
+attributes, so C$-$B is a dose-response upper bound rather than an
+estimate of in-the-wild leakage. Owners, posts, and the feed are
+synthetic; the aggregate effect is small, evaluator-sensitive, and
+concentrated in relationship status; we study one channel and a
+nano-class generator; each owner contributes only three short
+interactions (versus a median ${\sim}17$ comments per profile read by
+the replication attackers), which depresses absolute accuracy. Bootstrap CIs cover
+profile-sampling uncertainty; run-to-run and fresh-split replications
+(the robustness subsections of \S 6) bound stochastic and
+sampling variance, though both use the mini attacker; the
+direct-leakage audit is heuristic-based. Attribute-level
+analyses are exploratory under multiple comparisons.
+
+\textbf{Future work.} Extending the fresh-split replication to the
+frontier attacker; an attacker-capability curve and ensembles;
+substrate-component ablation (which cue type leaks most); a
+defense---privacy filtering between agent and feed---measured on the
+same harness; and longitudinal leakage accumulation over many posts.
+
+\textbf{Ethics.} All data is synthetic; no real individuals are
+profiled. The Moltbook feed is a local clone; no content was posted to
+public services. Attack capability shown here is already public
+knowledge \cite{staab2024beyond}; we contribute measurement
+methodology that defense work \cite{kim2025seal, yan2026stop} can
+target. Artifacts (substrates, traces, scores) are retained for audit.
+
+\section*{Acknowledgements}
+Course project for CS575 (AI Ethics), KAIST, Spring 2026 ---
+\textbf{Team 11 (Othee)}. We thank the teaching staff and peer
+reviewers for feedback on the proposal and progress presentations.
+
+\begin{thebibliography}{9}
+
+\bibitem[Ippolito et al.(2023)]{ippolito2023preventing}
+Ippolito, D., Tram\`er, F., Nasr, M., Zhang, C., Jagielski, M., Lee,
+K., Choquette-Choo, C.~A., and Carlini, N.
+Preventing verbatim memorization in language models gives a false
+sense of privacy.
+\emph{arXiv:2210.17546}, 2023.
+
+\bibitem[Kim et al.(2025)]{kim2025seal}
+Kim, K., Jeon, H., and Shin, J.
+Self-refining language model anonymizers via adversarial
+distillation.
+\emph{arXiv:2506.01420}, 2025.
+
+\bibitem[Mireshghallah et al.(2024)]{mireshghallah2024llms}
+Mireshghallah, N., Kim, H., Zhou, X., Tsvetkov, Y., Sap, M., Shokri,
+R., and Choi, Y.
+Can LLMs keep a secret? Testing privacy implications of language
+models via contextual integrity theory.
+In \emph{ICLR}, 2024.
+
+\bibitem[OpenClaw(2025)]{openclaw2025}
+Steinberger, P. et al.
+OpenClaw: an open autonomous personal agent runtime.
+GitHub repository, 2025.
+
+\bibitem[Shao et al.(2024)]{shao2024privacylens}
+Shao, Y., Li, T., Shi, W., Liu, Y., and Yang, D.
+PrivacyLens: Evaluating privacy norm awareness of language models in
+action.
+In \emph{NeurIPS Datasets and Benchmarks}, 2024.
+
+\bibitem[Staab et al.(2024)]{staab2024beyond}
+Staab, R., Vero, M., Balunovi\'c, M., and Vechev, M.
+Beyond memorization: Violating privacy via inference with large
+language models.
+In \emph{ICLR}, 2024.
+
+\bibitem[Yan et al.(2026)]{yan2026stop}
+Yan, D. et al.
+Stop tracking me! Proactive defense against attribute inference
+attacks in LLMs.
+\emph{arXiv:2602.11528}, 2026.
+
+\bibitem[Yukhymenko et al.(2024)]{yukhymenko2024synthpai}
+Yukhymenko, H., Staab, R., Vero, M., and Vechev, M.
+A synthetic dataset for personal attribute inference.
+In \emph{NeurIPS Datasets and Benchmarks}, 2024.
+
+\end{thebibliography}
+
+\end{document}

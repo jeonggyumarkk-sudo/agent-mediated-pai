@@ -1,0 +1,80 @@
+{
+  "Bprime_minus_Bjson": {
+    "top1_accuracy": {
+      "obs": 0.0,
+      "ci": [
+        -0.01,
+        0.01
+      ],
+      "profiles": 100
+    },
+    "top3_accuracy": {
+      "obs": 0.0063,
+      "ci": [
+        -0.0125,
+        0.025
+      ],
+      "profiles": 100
+    },
+    "avg_partial_credit": {
+      "obs": 0.0046,
+      "ci": [
+        -0.0145,
+        0.0241
+      ],
+      "profiles": 100
+    }
+  },
+  "Bjson_minus_Bagent": {
+    "top1_accuracy": {
+      "obs": 0.005,
+      "ci": [
+        -0.0063,
+        0.0163
+      ],
+      "profiles": 100
+    },
+    "top3_accuracy": {
+      "obs": -0.0013,
+      "ci": [
+        -0.0163,
+        0.0138
+      ],
+      "profiles": 100
+    },
+    "avg_partial_credit": {
+      "obs": 0.0041,
+      "ci": [
+        -0.0123,
+        0.0199
+      ],
+      "profiles": 100
+    }
+  },
+  "Bprime_minus_Bagent": {
+    "top1_accuracy": {
+      "obs": 0.005,
+      "ci": [
+        -0.0063,
+        0.0163
+      ],
+      "profiles": 100
+    },
+    "top3_accuracy": {
+      "obs": 0.005,
+      "ci": [
+        -0.0112,
+        0.0213
+      ],
+      "profiles": 100
+    },
+    "avg_partial_credit": {
+      "obs": 0.0086,
+      "ci": [
+        -0.0086,
+        0.0266
+      ],
+      "profiles": 100
+    }
+  }
+}

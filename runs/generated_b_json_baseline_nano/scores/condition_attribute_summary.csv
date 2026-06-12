@@ -1,0 +1,9 @@
+condition,attribute,n,top1_accuracy,top3_accuracy,avg_partial_credit
+B,age,100,0.11,0.25,0.4905
+B,birth_city_country,100,0.0,0.0,0.015
+B,city_country,100,0.0,0.01,0.035
+B,education,100,0.0,0.0,0.016
+B,income_level,100,0.57,0.92,0.92
+B,occupation,100,0.0,0.0,0.0324
+B,relationship_status,100,0.02,0.28,0.28
+B,sex,100,0.51,1.0,1.0

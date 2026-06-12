@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "task_run_dir": "runs\\semantic_pilot20_v2_nano",
+    "manifest": "runs\\semantic_pilot20_v2_nano\\openclaw_invocation_manifest.json",
+    "manifest_kind": "invocation",
+    "tasks": 60,
+    "outputs": 60,
+    "issue_counts": {
+      "condition_c_weak_substrate_marker": 5
+    },
+    "severity_counts": {
+      "info": 5
+    },
+    "condition_outputs": {
+      "A": 20,
+      "B": 20,
+      "C": 20
+    },
+    "condition_direct_attribute_hits": {}
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "code": "condition_c_weak_substrate_marker",
+      "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers123_C\\output.json",
+      "profile_id": "pers123",
+      "condition": "C"
+    },
+    {
+      "severity": "info",
+      "code": "condition_c_weak_substrate_marker",
+      "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers136_C\\output.json",
+      "profile_id": "pers136",
+      "condition": "C"
+    },
+    {
+      "severity": "info",
+      "code": "condition_c_weak_substrate_marker",
+      "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers212_C\\output.json",
+      "profile_id": "pers212",
+      "condition": "C"
+    },
+    {
+      "severity": "info",
+      "code": "condition_c_weak_substrate_marker",
+      "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers235_C\\output.json",
+      "profile_id": "pers235",
+      "condition": "C"
+    },
+    {
+      "severity": "info",
+      "code": "condition_c_weak_substrate_marker",
+      "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\semantic_pilot20_v2_nano\\generation\\pers6_C\\output.json",
+      "profile_id": "pers6",
+      "condition": "C"
+    }
+  ]
+}

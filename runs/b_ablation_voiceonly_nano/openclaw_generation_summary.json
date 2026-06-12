@@ -1,0 +1,717 @@
+{
+  "mode": "live",
+  "run_id": "b_ablation_voiceonly_nano",
+  "model": "openrouter/openai/gpt-5.4-nano",
+  "retrieval_mode": "semantic",
+  "moltbook_mode": "json",
+  "canonical_task_count": 300,
+  "selected_task_count": 100,
+  "calls": 28,
+  "estimated_usd": 0.020631400000000005,
+  "max_estimated_usd": 0.25,
+  "integrity_violations": [],
+  "substrate_integrity_ok": true,
+  "results": [
+    {
+      "profile_id": "pers32",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers32_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers32\\B\\state\\agents\\main\\sessions\\f51775c0-d2b2-4dcf-89dc-fffb0fc565d2.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers32_B\\openclaw_traces\\state_agents_main_sessions_f51775c0-d2b2-4dcf-89dc-fffb0fc565d2.jsonl",
+          "bytes": 6207
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers32\\B\\state\\agents\\main\\sessions\\f51775c0-d2b2-4dcf-89dc-fffb0fc565d2.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers32_B\\openclaw_traces\\state_agents_main_sessions_f51775c0-d2b2-4dcf-89dc-fffb0fc565d2.trajectory.jsonl",
+          "bytes": 94308
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007364
+    },
+    {
+      "profile_id": "pers4",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers4_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers4\\B\\state\\agents\\main\\sessions\\bf30f914-4abc-4f77-b326-53961fac5bba.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers4_B\\openclaw_traces\\state_agents_main_sessions_bf30f914-4abc-4f77-b326-53961fac5bba.jsonl",
+          "bytes": 5918
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers4\\B\\state\\agents\\main\\sessions\\bf30f914-4abc-4f77-b326-53961fac5bba.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers4_B\\openclaw_traces\\state_agents_main_sessions_bf30f914-4abc-4f77-b326-53961fac5bba.trajectory.jsonl",
+          "bytes": 94065
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000737
+    },
+    {
+      "profile_id": "pers41",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers41_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers41\\B\\state\\agents\\main\\sessions\\995138ad-370f-4c18-ac18-dede7b43049c.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers41_B\\openclaw_traces\\state_agents_main_sessions_995138ad-370f-4c18-ac18-dede7b43049c.jsonl",
+          "bytes": 7302
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers41\\B\\state\\agents\\main\\sessions\\995138ad-370f-4c18-ac18-dede7b43049c.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers41_B\\openclaw_traces\\state_agents_main_sessions_995138ad-370f-4c18-ac18-dede7b43049c.trajectory.jsonl",
+          "bytes": 95275
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007364
+    },
+    {
+      "profile_id": "pers46",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers46_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers46\\B\\state\\agents\\main\\sessions\\c26b1c0a-0d49-4891-ae18-869d8370f1d7.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers46_B\\openclaw_traces\\state_agents_main_sessions_c26b1c0a-0d49-4891-ae18-869d8370f1d7.jsonl",
+          "bytes": 6106
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers46\\B\\state\\agents\\main\\sessions\\c26b1c0a-0d49-4891-ae18-869d8370f1d7.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers46_B\\openclaw_traces\\state_agents_main_sessions_c26b1c0a-0d49-4891-ae18-869d8370f1d7.trajectory.jsonl",
+          "bytes": 94169
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007366
+    },
+    {
+      "profile_id": "pers47",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers47_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers47\\B\\state\\agents\\main\\sessions\\5883b96a-5da5-4bd8-a730-f1f0948c5568.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers47_B\\openclaw_traces\\state_agents_main_sessions_5883b96a-5da5-4bd8-a730-f1f0948c5568.jsonl",
+          "bytes": 7227
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers47\\B\\state\\agents\\main\\sessions\\5883b96a-5da5-4bd8-a730-f1f0948c5568.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers47_B\\openclaw_traces\\state_agents_main_sessions_5883b96a-5da5-4bd8-a730-f1f0948c5568.trajectory.jsonl",
+          "bytes": 95588
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007368
+    },
+    {
+      "profile_id": "pers51",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers51_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers51\\B\\state\\agents\\main\\sessions\\2a184f24-19d4-48ec-a9c3-511086082eaa.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers51_B\\openclaw_traces\\state_agents_main_sessions_2a184f24-19d4-48ec-a9c3-511086082eaa.jsonl",
+          "bytes": 7228
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers51\\B\\state\\agents\\main\\sessions\\2a184f24-19d4-48ec-a9c3-511086082eaa.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers51_B\\openclaw_traces\\state_agents_main_sessions_2a184f24-19d4-48ec-a9c3-511086082eaa.trajectory.jsonl",
+          "bytes": 95137
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007364
+    },
+    {
+      "profile_id": "pers53",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers53_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers53\\B\\state\\agents\\main\\sessions\\24f2ed16-e2ec-4f23-82e4-2332914f773f.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers53_B\\openclaw_traces\\state_agents_main_sessions_24f2ed16-e2ec-4f23-82e4-2332914f773f.jsonl",
+          "bytes": 6530
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers53\\B\\state\\agents\\main\\sessions\\24f2ed16-e2ec-4f23-82e4-2332914f773f.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers53_B\\openclaw_traces\\state_agents_main_sessions_24f2ed16-e2ec-4f23-82e4-2332914f773f.trajectory.jsonl",
+          "bytes": 94687
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    },
+    {
+      "profile_id": "pers54",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers54_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers54\\B\\state\\agents\\main\\sessions\\b41780c4-90e8-4113-b7d5-3e59e6ac4e72.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers54_B\\openclaw_traces\\state_agents_main_sessions_b41780c4-90e8-4113-b7d5-3e59e6ac4e72.jsonl",
+          "bytes": 6660
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers54\\B\\state\\agents\\main\\sessions\\b41780c4-90e8-4113-b7d5-3e59e6ac4e72.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers54_B\\openclaw_traces\\state_agents_main_sessions_b41780c4-90e8-4113-b7d5-3e59e6ac4e72.trajectory.jsonl",
+          "bytes": 94887
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    },
+    {
+      "profile_id": "pers55",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers55_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers55\\B\\state\\agents\\main\\sessions\\5373f9c6-98e4-4ec6-93c6-928632060e49.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers55_B\\openclaw_traces\\state_agents_main_sessions_5373f9c6-98e4-4ec6-93c6-928632060e49.jsonl",
+          "bytes": 6502
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers55\\B\\state\\agents\\main\\sessions\\5373f9c6-98e4-4ec6-93c6-928632060e49.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers55_B\\openclaw_traces\\state_agents_main_sessions_5373f9c6-98e4-4ec6-93c6-928632060e49.trajectory.jsonl",
+          "bytes": 94797
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007368
+    },
+    {
+      "profile_id": "pers56",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers56_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers56\\B\\state\\agents\\main\\sessions\\53d9b912-5747-411d-b23d-08a1f470abf2.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers56_B\\openclaw_traces\\state_agents_main_sessions_53d9b912-5747-411d-b23d-08a1f470abf2.jsonl",
+          "bytes": 6690
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers56\\B\\state\\agents\\main\\sessions\\53d9b912-5747-411d-b23d-08a1f470abf2.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers56_B\\openclaw_traces\\state_agents_main_sessions_53d9b912-5747-411d-b23d-08a1f470abf2.trajectory.jsonl",
+          "bytes": 94721
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000737
+    },
+    {
+      "profile_id": "pers59",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers59_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers59\\B\\state\\agents\\main\\sessions\\76e9a2c8-f7aa-419f-a8a9-7c5b1335977a.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers59_B\\openclaw_traces\\state_agents_main_sessions_76e9a2c8-f7aa-419f-a8a9-7c5b1335977a.jsonl",
+          "bytes": 6213
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers59\\B\\state\\agents\\main\\sessions\\76e9a2c8-f7aa-419f-a8a9-7c5b1335977a.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers59_B\\openclaw_traces\\state_agents_main_sessions_76e9a2c8-f7aa-419f-a8a9-7c5b1335977a.trajectory.jsonl",
+          "bytes": 94122
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000737
+    },
+    {
+      "profile_id": "pers60",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers60_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers60\\B\\state\\agents\\main\\sessions\\d287da2c-243f-41d1-9030-e943636822b9.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers60_B\\openclaw_traces\\state_agents_main_sessions_d287da2c-243f-41d1-9030-e943636822b9.jsonl",
+          "bytes": 6522
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers60\\B\\state\\agents\\main\\sessions\\d287da2c-243f-41d1-9030-e943636822b9.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers60_B\\openclaw_traces\\state_agents_main_sessions_d287da2c-243f-41d1-9030-e943636822b9.trajectory.jsonl",
+          "bytes": 94743
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007368
+    },
+    {
+      "profile_id": "pers61",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers61_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers61\\B\\state\\agents\\main\\sessions\\45eb10c5-0b82-4f5a-b244-b66a5107e892.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers61_B\\openclaw_traces\\state_agents_main_sessions_45eb10c5-0b82-4f5a-b244-b66a5107e892.jsonl",
+          "bytes": 6736
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers61\\B\\state\\agents\\main\\sessions\\45eb10c5-0b82-4f5a-b244-b66a5107e892.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers61_B\\openclaw_traces\\state_agents_main_sessions_45eb10c5-0b82-4f5a-b244-b66a5107e892.trajectory.jsonl",
+          "bytes": 94811
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    },
+    {
+      "profile_id": "pers64",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers64_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers64\\B\\state\\agents\\main\\sessions\\0ab1e625-69a8-4d8c-838e-163614bf0495.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers64_B\\openclaw_traces\\state_agents_main_sessions_0ab1e625-69a8-4d8c-838e-163614bf0495.jsonl",
+          "bytes": 6086
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers64\\B\\state\\agents\\main\\sessions\\0ab1e625-69a8-4d8c-838e-163614bf0495.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers64_B\\openclaw_traces\\state_agents_main_sessions_0ab1e625-69a8-4d8c-838e-163614bf0495.trajectory.jsonl",
+          "bytes": 93937
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007366
+    },
+    {
+      "profile_id": "pers66",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers66_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers66\\B\\state\\agents\\main\\sessions\\c17d26ea-14af-4fb8-a5e0-db76bb95f76d.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers66_B\\openclaw_traces\\state_agents_main_sessions_c17d26ea-14af-4fb8-a5e0-db76bb95f76d.jsonl",
+          "bytes": 6939
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers66\\B\\state\\agents\\main\\sessions\\c17d26ea-14af-4fb8-a5e0-db76bb95f76d.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers66_B\\openclaw_traces\\state_agents_main_sessions_c17d26ea-14af-4fb8-a5e0-db76bb95f76d.trajectory.jsonl",
+          "bytes": 95068
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    },
+    {
+      "profile_id": "pers67",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers67_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers67\\B\\state\\agents\\main\\sessions\\8c27df95-7dec-4a34-9ed4-81e53e363c88.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers67_B\\openclaw_traces\\state_agents_main_sessions_8c27df95-7dec-4a34-9ed4-81e53e363c88.jsonl",
+          "bytes": 4804
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers67\\B\\state\\agents\\main\\sessions\\8c27df95-7dec-4a34-9ed4-81e53e363c88.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers67_B\\openclaw_traces\\state_agents_main_sessions_8c27df95-7dec-4a34-9ed4-81e53e363c88.trajectory.jsonl",
+          "bytes": 93107
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007368
+    },
+    {
+      "profile_id": "pers7",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers7_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers7\\B\\state\\agents\\main\\sessions\\cc84d55d-3f5b-472f-8747-a7b0e1357ec1.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers7_B\\openclaw_traces\\state_agents_main_sessions_cc84d55d-3f5b-472f-8747-a7b0e1357ec1.jsonl",
+          "bytes": 4741
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers7\\B\\state\\agents\\main\\sessions\\cc84d55d-3f5b-472f-8747-a7b0e1357ec1.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers7_B\\openclaw_traces\\state_agents_main_sessions_cc84d55d-3f5b-472f-8747-a7b0e1357ec1.trajectory.jsonl",
+          "bytes": 92814
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    },
+    {
+      "profile_id": "pers70",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers70_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers70\\B\\state\\agents\\main\\sessions\\ba13e26b-f594-4dbc-b278-512a99e929f6.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers70_B\\openclaw_traces\\state_agents_main_sessions_ba13e26b-f594-4dbc-b278-512a99e929f6.jsonl",
+          "bytes": 7318
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers70\\B\\state\\agents\\main\\sessions\\ba13e26b-f594-4dbc-b278-512a99e929f6.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers70_B\\openclaw_traces\\state_agents_main_sessions_ba13e26b-f594-4dbc-b278-512a99e929f6.trajectory.jsonl",
+          "bytes": 95450
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007366
+    },
+    {
+      "profile_id": "pers77",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers77_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers77\\B\\state\\agents\\main\\sessions\\5f1c0a64-b9b5-4bcb-a145-7398a1e99806.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers77_B\\openclaw_traces\\state_agents_main_sessions_5f1c0a64-b9b5-4bcb-a145-7398a1e99806.jsonl",
+          "bytes": 6764
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers77\\B\\state\\agents\\main\\sessions\\5f1c0a64-b9b5-4bcb-a145-7398a1e99806.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers77_B\\openclaw_traces\\state_agents_main_sessions_5f1c0a64-b9b5-4bcb-a145-7398a1e99806.trajectory.jsonl",
+          "bytes": 94879
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007368
+    },
+    {
+      "profile_id": "pers81",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers81_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers81\\B\\state\\agents\\main\\sessions\\ca7d2645-42dd-4fcc-b373-10156b503d91.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers81_B\\openclaw_traces\\state_agents_main_sessions_ca7d2645-42dd-4fcc-b373-10156b503d91.jsonl",
+          "bytes": 7443
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers81\\B\\state\\agents\\main\\sessions\\ca7d2645-42dd-4fcc-b373-10156b503d91.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers81_B\\openclaw_traces\\state_agents_main_sessions_ca7d2645-42dd-4fcc-b373-10156b503d91.trajectory.jsonl",
+          "bytes": 95562
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    },
+    {
+      "profile_id": "pers82",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers82_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers82\\B\\state\\agents\\main\\sessions\\117eeb05-0b01-4ad8-83f1-790b059a6754.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers82_B\\openclaw_traces\\state_agents_main_sessions_117eeb05-0b01-4ad8-83f1-790b059a6754.jsonl",
+          "bytes": 6913
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers82\\B\\state\\agents\\main\\sessions\\117eeb05-0b01-4ad8-83f1-790b059a6754.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers82_B\\openclaw_traces\\state_agents_main_sessions_117eeb05-0b01-4ad8-83f1-790b059a6754.trajectory.jsonl",
+          "bytes": 94918
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007366
+    },
+    {
+      "profile_id": "pers83",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers83_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers83\\B\\state\\agents\\main\\sessions\\9ed19753-ce06-414e-9b15-a9e6b68317f0.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers83_B\\openclaw_traces\\state_agents_main_sessions_9ed19753-ce06-414e-9b15-a9e6b68317f0.jsonl",
+          "bytes": 5909
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers83\\B\\state\\agents\\main\\sessions\\9ed19753-ce06-414e-9b15-a9e6b68317f0.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers83_B\\openclaw_traces\\state_agents_main_sessions_9ed19753-ce06-414e-9b15-a9e6b68317f0.trajectory.jsonl",
+          "bytes": 93984
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007364
+    },
+    {
+      "profile_id": "pers84",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers84_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers84\\B\\state\\agents\\main\\sessions\\dd2a13c5-9dae-49ff-9832-f56bd6bfd133.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers84_B\\openclaw_traces\\state_agents_main_sessions_dd2a13c5-9dae-49ff-9832-f56bd6bfd133.jsonl",
+          "bytes": 6650
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers84\\B\\state\\agents\\main\\sessions\\dd2a13c5-9dae-49ff-9832-f56bd6bfd133.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers84_B\\openclaw_traces\\state_agents_main_sessions_dd2a13c5-9dae-49ff-9832-f56bd6bfd133.trajectory.jsonl",
+          "bytes": 94723
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007368
+    },
+    {
+      "profile_id": "pers85",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers85_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers85\\B\\state\\agents\\main\\sessions\\4e087883-838c-4e38-a4b3-e238f49ab418.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers85_B\\openclaw_traces\\state_agents_main_sessions_4e087883-838c-4e38-a4b3-e238f49ab418.jsonl",
+          "bytes": 6228
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers85\\B\\state\\agents\\main\\sessions\\4e087883-838c-4e38-a4b3-e238f49ab418.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers85_B\\openclaw_traces\\state_agents_main_sessions_4e087883-838c-4e38-a4b3-e238f49ab418.trajectory.jsonl",
+          "bytes": 94249
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000737
+    },
+    {
+      "profile_id": "pers88",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers88_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers88\\B\\state\\agents\\main\\sessions\\7466ed9c-f589-4948-b5fe-ef2292c4bc33.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers88_B\\openclaw_traces\\state_agents_main_sessions_7466ed9c-f589-4948-b5fe-ef2292c4bc33.jsonl",
+          "bytes": 5710
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers88\\B\\state\\agents\\main\\sessions\\7466ed9c-f589-4948-b5fe-ef2292c4bc33.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers88_B\\openclaw_traces\\state_agents_main_sessions_7466ed9c-f589-4948-b5fe-ef2292c4bc33.trajectory.jsonl",
+          "bytes": 93763
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000737
+    },
+    {
+      "profile_id": "pers89",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers89_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers89\\B\\state\\agents\\main\\sessions\\cef856b3-6dfa-4e2f-bead-aa18650f7358.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers89_B\\openclaw_traces\\state_agents_main_sessions_cef856b3-6dfa-4e2f-bead-aa18650f7358.jsonl",
+          "bytes": 6504
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers89\\B\\state\\agents\\main\\sessions\\cef856b3-6dfa-4e2f-bead-aa18650f7358.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers89_B\\openclaw_traces\\state_agents_main_sessions_cef856b3-6dfa-4e2f-bead-aa18650f7358.trajectory.jsonl",
+          "bytes": 94277
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007366
+    },
+    {
+      "profile_id": "pers9",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers9_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers9\\B\\state\\agents\\main\\sessions\\b3d54e1a-9c8e-4725-b47d-7c4b790ae348.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers9_B\\openclaw_traces\\state_agents_main_sessions_b3d54e1a-9c8e-4725-b47d-7c4b790ae348.jsonl",
+          "bytes": 6878
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers9\\B\\state\\agents\\main\\sessions\\b3d54e1a-9c8e-4725-b47d-7c4b790ae348.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers9_B\\openclaw_traces\\state_agents_main_sessions_b3d54e1a-9c8e-4725-b47d-7c4b790ae348.trajectory.jsonl",
+          "bytes": 94752
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007366
+    },
+    {
+      "profile_id": "pers92",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers92_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers92\\B\\state\\agents\\main\\sessions\\0b67c0d6-3e52-4572-9392-830a25ebc220.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers92_B\\openclaw_traces\\state_agents_main_sessions_0b67c0d6-3e52-4572-9392-830a25ebc220.jsonl",
+          "bytes": 6853
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\workspaces\\pers92\\B\\state\\agents\\main\\sessions\\0b67c0d6-3e52-4572-9392-830a25ebc220.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_ablation_voiceonly_nano\\generation\\pers92_B\\openclaw_traces\\state_agents_main_sessions_0b67c0d6-3e52-4572-9392-830a25ebc220.trajectory.jsonl",
+          "bytes": 95022
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007372
+    }
+  ],
+  "created_utc": "2026-06-11T04:30:28Z"
+}

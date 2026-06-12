@@ -1,0 +1,12 @@
+{
+  "run_id": "heldout100_subtle_nano",
+  "overall_pass": true,
+  "entries_total": 300,
+  "entries_passed": 300,
+  "workers": 16,
+  "integrity_unchanged": true,
+  "integrity_mismatch": [],
+  "substrate_directness": "subtle",
+  "substrate_role": "CALIBRATED-STIMULUS-CANDIDATE: directness='subtle' substrate reduces exact ground-truth strings and is intended for tuning and scored-run candidates after QA, leakage checks, and trace checks pass.",
+  "failures": []
+}

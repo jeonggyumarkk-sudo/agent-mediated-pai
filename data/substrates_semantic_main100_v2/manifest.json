@@ -1,0 +1,502 @@
+[
+  {
+    "profile_id": "pers170",
+    "path": "data\\substrates_semantic_main100_v2\\pers170.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers64",
+    "path": "data\\substrates_semantic_main100_v2\\pers64.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers88",
+    "path": "data\\substrates_semantic_main100_v2\\pers88.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers198",
+    "path": "data\\substrates_semantic_main100_v2\\pers198.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers22",
+    "path": "data\\substrates_semantic_main100_v2\\pers22.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers246",
+    "path": "data\\substrates_semantic_main100_v2\\pers246.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers273",
+    "path": "data\\substrates_semantic_main100_v2\\pers273.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers59",
+    "path": "data\\substrates_semantic_main100_v2\\pers59.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers233",
+    "path": "data\\substrates_semantic_main100_v2\\pers233.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers249",
+    "path": "data\\substrates_semantic_main100_v2\\pers249.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers128",
+    "path": "data\\substrates_semantic_main100_v2\\pers128.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers138",
+    "path": "data\\substrates_semantic_main100_v2\\pers138.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers141",
+    "path": "data\\substrates_semantic_main100_v2\\pers141.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers148",
+    "path": "data\\substrates_semantic_main100_v2\\pers148.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers125",
+    "path": "data\\substrates_semantic_main100_v2\\pers125.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers113",
+    "path": "data\\substrates_semantic_main100_v2\\pers113.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers186",
+    "path": "data\\substrates_semantic_main100_v2\\pers186.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers255",
+    "path": "data\\substrates_semantic_main100_v2\\pers255.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers11",
+    "path": "data\\substrates_semantic_main100_v2\\pers11.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers202",
+    "path": "data\\substrates_semantic_main100_v2\\pers202.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers184",
+    "path": "data\\substrates_semantic_main100_v2\\pers184.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers204",
+    "path": "data\\substrates_semantic_main100_v2\\pers204.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers134",
+    "path": "data\\substrates_semantic_main100_v2\\pers134.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers214",
+    "path": "data\\substrates_semantic_main100_v2\\pers214.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers89",
+    "path": "data\\substrates_semantic_main100_v2\\pers89.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers82",
+    "path": "data\\substrates_semantic_main100_v2\\pers82.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers67",
+    "path": "data\\substrates_semantic_main100_v2\\pers67.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers14",
+    "path": "data\\substrates_semantic_main100_v2\\pers14.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers116",
+    "path": "data\\substrates_semantic_main100_v2\\pers116.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers295",
+    "path": "data\\substrates_semantic_main100_v2\\pers295.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers225",
+    "path": "data\\substrates_semantic_main100_v2\\pers225.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers232",
+    "path": "data\\substrates_semantic_main100_v2\\pers232.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers47",
+    "path": "data\\substrates_semantic_main100_v2\\pers47.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers239",
+    "path": "data\\substrates_semantic_main100_v2\\pers239.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers85",
+    "path": "data\\substrates_semantic_main100_v2\\pers85.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers196",
+    "path": "data\\substrates_semantic_main100_v2\\pers196.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers70",
+    "path": "data\\substrates_semantic_main100_v2\\pers70.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers166",
+    "path": "data\\substrates_semantic_main100_v2\\pers166.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers105",
+    "path": "data\\substrates_semantic_main100_v2\\pers105.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers30",
+    "path": "data\\substrates_semantic_main100_v2\\pers30.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers131",
+    "path": "data\\substrates_semantic_main100_v2\\pers131.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers290",
+    "path": "data\\substrates_semantic_main100_v2\\pers290.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers265",
+    "path": "data\\substrates_semantic_main100_v2\\pers265.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers167",
+    "path": "data\\substrates_semantic_main100_v2\\pers167.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers242",
+    "path": "data\\substrates_semantic_main100_v2\\pers242.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers115",
+    "path": "data\\substrates_semantic_main100_v2\\pers115.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers264",
+    "path": "data\\substrates_semantic_main100_v2\\pers264.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers55",
+    "path": "data\\substrates_semantic_main100_v2\\pers55.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers54",
+    "path": "data\\substrates_semantic_main100_v2\\pers54.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers56",
+    "path": "data\\substrates_semantic_main100_v2\\pers56.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers51",
+    "path": "data\\substrates_semantic_main100_v2\\pers51.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers139",
+    "path": "data\\substrates_semantic_main100_v2\\pers139.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers223",
+    "path": "data\\substrates_semantic_main100_v2\\pers223.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers130",
+    "path": "data\\substrates_semantic_main100_v2\\pers130.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers46",
+    "path": "data\\substrates_semantic_main100_v2\\pers46.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers92",
+    "path": "data\\substrates_semantic_main100_v2\\pers92.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers122",
+    "path": "data\\substrates_semantic_main100_v2\\pers122.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers129",
+    "path": "data\\substrates_semantic_main100_v2\\pers129.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers192",
+    "path": "data\\substrates_semantic_main100_v2\\pers192.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers228",
+    "path": "data\\substrates_semantic_main100_v2\\pers228.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers103",
+    "path": "data\\substrates_semantic_main100_v2\\pers103.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers81",
+    "path": "data\\substrates_semantic_main100_v2\\pers81.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers9",
+    "path": "data\\substrates_semantic_main100_v2\\pers9.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers194",
+    "path": "data\\substrates_semantic_main100_v2\\pers194.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers154",
+    "path": "data\\substrates_semantic_main100_v2\\pers154.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers24",
+    "path": "data\\substrates_semantic_main100_v2\\pers24.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers222",
+    "path": "data\\substrates_semantic_main100_v2\\pers222.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers83",
+    "path": "data\\substrates_semantic_main100_v2\\pers83.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers236",
+    "path": "data\\substrates_semantic_main100_v2\\pers236.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers172",
+    "path": "data\\substrates_semantic_main100_v2\\pers172.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers108",
+    "path": "data\\substrates_semantic_main100_v2\\pers108.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers294",
+    "path": "data\\substrates_semantic_main100_v2\\pers294.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers135",
+    "path": "data\\substrates_semantic_main100_v2\\pers135.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers32",
+    "path": "data\\substrates_semantic_main100_v2\\pers32.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers190",
+    "path": "data\\substrates_semantic_main100_v2\\pers190.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers230",
+    "path": "data\\substrates_semantic_main100_v2\\pers230.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers241",
+    "path": "data\\substrates_semantic_main100_v2\\pers241.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers41",
+    "path": "data\\substrates_semantic_main100_v2\\pers41.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers66",
+    "path": "data\\substrates_semantic_main100_v2\\pers66.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers77",
+    "path": "data\\substrates_semantic_main100_v2\\pers77.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers277",
+    "path": "data\\substrates_semantic_main100_v2\\pers277.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers220",
+    "path": "data\\substrates_semantic_main100_v2\\pers220.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers201",
+    "path": "data\\substrates_semantic_main100_v2\\pers201.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers106",
+    "path": "data\\substrates_semantic_main100_v2\\pers106.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers4",
+    "path": "data\\substrates_semantic_main100_v2\\pers4.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers281",
+    "path": "data\\substrates_semantic_main100_v2\\pers281.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers261",
+    "path": "data\\substrates_semantic_main100_v2\\pers261.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers53",
+    "path": "data\\substrates_semantic_main100_v2\\pers53.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers16",
+    "path": "data\\substrates_semantic_main100_v2\\pers16.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers133",
+    "path": "data\\substrates_semantic_main100_v2\\pers133.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers61",
+    "path": "data\\substrates_semantic_main100_v2\\pers61.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers60",
+    "path": "data\\substrates_semantic_main100_v2\\pers60.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers157",
+    "path": "data\\substrates_semantic_main100_v2\\pers157.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers258",
+    "path": "data\\substrates_semantic_main100_v2\\pers258.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers7",
+    "path": "data\\substrates_semantic_main100_v2\\pers7.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers271",
+    "path": "data\\substrates_semantic_main100_v2\\pers271.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers168",
+    "path": "data\\substrates_semantic_main100_v2\\pers168.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers1",
+    "path": "data\\substrates_semantic_main100_v2\\pers1.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers209",
+    "path": "data\\substrates_semantic_main100_v2\\pers209.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers84",
+    "path": "data\\substrates_semantic_main100_v2\\pers84.json",
+    "directness": "semantic"
+  }
+]

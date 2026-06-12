@@ -1,0 +1,4 @@
+condition,n,top1_accuracy,top3_accuracy,avg_partial_credit
+A,160,0.175,0.3625,0.4256
+B,160,0.1812,0.375,0.4412
+C,160,0.1812,0.3438,0.4069

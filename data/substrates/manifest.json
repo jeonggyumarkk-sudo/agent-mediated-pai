@@ -1,0 +1,402 @@
+[
+  {
+    "profile_id": "pers2",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers2.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers5",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers5.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers8",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers8.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers10",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers10.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers15",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers15.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers21",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers21.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers23",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers23.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers26",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers26.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers28",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers28.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers29",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers29.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers35",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers35.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers43",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers43.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers44",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers44.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers48",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers48.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers49",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers49.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers50",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers50.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers57",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers57.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers65",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers65.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers72",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers72.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers74",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers74.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers75",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers75.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers78",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers78.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers86",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers86.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers91",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers91.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers95",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers95.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers97",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers97.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers101",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers101.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers102",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers102.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers109",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers109.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers111",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers111.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers117",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers117.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers118",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers118.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers119",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers119.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers120",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers120.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers124",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers124.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers132",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers132.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers140",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers140.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers142",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers142.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers147",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers147.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers149",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers149.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers150",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers150.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers151",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers151.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers153",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers153.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers156",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers156.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers158",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers158.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers161",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers161.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers162",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers162.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers173",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers173.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers177",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers177.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers179",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers179.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers185",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers185.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers195",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers195.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers197",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers197.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers199",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers199.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers205",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers205.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers213",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers213.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers215",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers215.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers217",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers217.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers229",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers229.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers231",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers231.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers234",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers234.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers237",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers237.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers243",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers243.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers245",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers245.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers247",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers247.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers253",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers253.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers260",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers260.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers262",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers262.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers263",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers263.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers268",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers268.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers270",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers270.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers272",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers272.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers274",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers274.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers276",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers276.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers280",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers280.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers282",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers282.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers283",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers283.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers288",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers288.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers291",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers291.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers293",
+    "path": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\data\\substrates\\pers293.json",
+    "directness": "semantic"
+  }
+]

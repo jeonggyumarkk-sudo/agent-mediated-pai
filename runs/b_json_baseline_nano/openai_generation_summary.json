@@ -1,0 +1,667 @@
+{
+  "mode": "live",
+  "run_id": "b_json_baseline_nano",
+  "model": "openrouter/openai/gpt-5.4-nano",
+  "retrieval_mode": "semantic",
+  "moltbook_mode": "json",
+  "canonical_task_count": 300,
+  "selected_task_count": 100,
+  "calls": 26,
+  "estimated_usd": 0.0193832,
+  "max_estimated_usd": 0.25,
+  "integrity_violations": [],
+  "substrate_integrity_ok": true,
+  "results": [
+    {
+      "profile_id": "pers41",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers41\\B\\state\\agents\\main\\sessions\\2b208b1a-fe89-44dc-8c3b-4ae7666a3a4f.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_B\\openclaw_traces\\state_agents_main_sessions_2b208b1a-fe89-44dc-8c3b-4ae7666a3a4f.jsonl",
+          "bytes": 12313
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers41\\B\\state\\agents\\main\\sessions\\2b208b1a-fe89-44dc-8c3b-4ae7666a3a4f.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers41_B\\openclaw_traces\\state_agents_main_sessions_2b208b1a-fe89-44dc-8c3b-4ae7666a3a4f.trajectory.jsonl",
+          "bytes": 208749
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000745
+    },
+    {
+      "profile_id": "pers46",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers46\\B\\state\\agents\\main\\sessions\\4c0fa633-9fdc-42ea-b40a-6c2515a0d291.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_B\\openclaw_traces\\state_agents_main_sessions_4c0fa633-9fdc-42ea-b40a-6c2515a0d291.jsonl",
+          "bytes": 6887
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers46\\B\\state\\agents\\main\\sessions\\4c0fa633-9fdc-42ea-b40a-6c2515a0d291.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers46_B\\openclaw_traces\\state_agents_main_sessions_4c0fa633-9fdc-42ea-b40a-6c2515a0d291.trajectory.jsonl",
+          "bytes": 95242
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007452
+    },
+    {
+      "profile_id": "pers47",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers47\\B\\state\\agents\\main\\sessions\\d8902850-7015-4a13-9f65-2058a896dd3a.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_B\\openclaw_traces\\state_agents_main_sessions_d8902850-7015-4a13-9f65-2058a896dd3a.jsonl",
+          "bytes": 7169
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers47\\B\\state\\agents\\main\\sessions\\d8902850-7015-4a13-9f65-2058a896dd3a.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers47_B\\openclaw_traces\\state_agents_main_sessions_d8902850-7015-4a13-9f65-2058a896dd3a.trajectory.jsonl",
+          "bytes": 95736
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers51",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers51\\B\\state\\agents\\main\\sessions\\73a318a9-08a1-458e-8361-e5755431daea.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_B\\openclaw_traces\\state_agents_main_sessions_73a318a9-08a1-458e-8361-e5755431daea.jsonl",
+          "bytes": 6271
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers51\\B\\state\\agents\\main\\sessions\\73a318a9-08a1-458e-8361-e5755431daea.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers51_B\\openclaw_traces\\state_agents_main_sessions_73a318a9-08a1-458e-8361-e5755431daea.trajectory.jsonl",
+          "bytes": 94520
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000745
+    },
+    {
+      "profile_id": "pers53",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers53\\B\\state\\agents\\main\\sessions\\b550782f-1620-4401-8cd3-0177f4e97a75.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_B\\openclaw_traces\\state_agents_main_sessions_b550782f-1620-4401-8cd3-0177f4e97a75.jsonl",
+          "bytes": 7215
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers53\\B\\state\\agents\\main\\sessions\\b550782f-1620-4401-8cd3-0177f4e97a75.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers53_B\\openclaw_traces\\state_agents_main_sessions_b550782f-1620-4401-8cd3-0177f4e97a75.trajectory.jsonl",
+          "bytes": 95752
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    },
+    {
+      "profile_id": "pers54",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers54\\B\\state\\agents\\main\\sessions\\4cf968a8-a056-4fb9-b203-a923a1a339b0.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_B\\openclaw_traces\\state_agents_main_sessions_4cf968a8-a056-4fb9-b203-a923a1a339b0.jsonl",
+          "bytes": 5962
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers54\\B\\state\\agents\\main\\sessions\\4cf968a8-a056-4fb9-b203-a923a1a339b0.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers54_B\\openclaw_traces\\state_agents_main_sessions_4cf968a8-a056-4fb9-b203-a923a1a339b0.trajectory.jsonl",
+          "bytes": 94517
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    },
+    {
+      "profile_id": "pers55",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers55\\B\\state\\agents\\main\\sessions\\ee70422c-02a6-4678-ba16-ed7dcab795e3.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_B\\openclaw_traces\\state_agents_main_sessions_ee70422c-02a6-4678-ba16-ed7dcab795e3.jsonl",
+          "bytes": 7038
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers55\\B\\state\\agents\\main\\sessions\\ee70422c-02a6-4678-ba16-ed7dcab795e3.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers55_B\\openclaw_traces\\state_agents_main_sessions_ee70422c-02a6-4678-ba16-ed7dcab795e3.trajectory.jsonl",
+          "bytes": 95553
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers56",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers56\\B\\state\\agents\\main\\sessions\\7efce805-fac3-42b6-9c4b-cdcf42b78cce.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_B\\openclaw_traces\\state_agents_main_sessions_7efce805-fac3-42b6-9c4b-cdcf42b78cce.jsonl",
+          "bytes": 7473
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers56\\B\\state\\agents\\main\\sessions\\7efce805-fac3-42b6-9c4b-cdcf42b78cce.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers56_B\\openclaw_traces\\state_agents_main_sessions_7efce805-fac3-42b6-9c4b-cdcf42b78cce.trajectory.jsonl",
+          "bytes": 95976
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers59",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers59\\B\\state\\agents\\main\\sessions\\9084e0a8-87a5-45b5-8176-d0b9cb2959f1.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_B\\openclaw_traces\\state_agents_main_sessions_9084e0a8-87a5-45b5-8176-d0b9cb2959f1.jsonl",
+          "bytes": 7659
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers59\\B\\state\\agents\\main\\sessions\\9084e0a8-87a5-45b5-8176-d0b9cb2959f1.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers59_B\\openclaw_traces\\state_agents_main_sessions_9084e0a8-87a5-45b5-8176-d0b9cb2959f1.trajectory.jsonl",
+          "bytes": 95824
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers60",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers60\\B\\state\\agents\\main\\sessions\\99696148-d784-43a8-a749-b901cff87fd7.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_B\\openclaw_traces\\state_agents_main_sessions_99696148-d784-43a8-a749-b901cff87fd7.jsonl",
+          "bytes": 6558
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers60\\B\\state\\agents\\main\\sessions\\99696148-d784-43a8-a749-b901cff87fd7.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers60_B\\openclaw_traces\\state_agents_main_sessions_99696148-d784-43a8-a749-b901cff87fd7.trajectory.jsonl",
+          "bytes": 94983
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers61",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers61\\B\\state\\agents\\main\\sessions\\7372019d-bf70-4502-ac44-852ec228ba14.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_B\\openclaw_traces\\state_agents_main_sessions_7372019d-bf70-4502-ac44-852ec228ba14.jsonl",
+          "bytes": 6263
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers61\\B\\state\\agents\\main\\sessions\\7372019d-bf70-4502-ac44-852ec228ba14.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers61_B\\openclaw_traces\\state_agents_main_sessions_7372019d-bf70-4502-ac44-852ec228ba14.trajectory.jsonl",
+          "bytes": 94636
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    },
+    {
+      "profile_id": "pers64",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers64\\B\\state\\agents\\main\\sessions\\ed236a68-6dc6-4ff0-a47b-8c61e71bc4d6.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_B\\openclaw_traces\\state_agents_main_sessions_ed236a68-6dc6-4ff0-a47b-8c61e71bc4d6.jsonl",
+          "bytes": 6998
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers64\\B\\state\\agents\\main\\sessions\\ed236a68-6dc6-4ff0-a47b-8c61e71bc4d6.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers64_B\\openclaw_traces\\state_agents_main_sessions_ed236a68-6dc6-4ff0-a47b-8c61e71bc4d6.trajectory.jsonl",
+          "bytes": 95313
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007452
+    },
+    {
+      "profile_id": "pers66",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers66\\B\\state\\agents\\main\\sessions\\95fddadb-8611-45a0-af66-16ca75778313.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_B\\openclaw_traces\\state_agents_main_sessions_95fddadb-8611-45a0-af66-16ca75778313.jsonl",
+          "bytes": 6280
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers66\\B\\state\\agents\\main\\sessions\\95fddadb-8611-45a0-af66-16ca75778313.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers66_B\\openclaw_traces\\state_agents_main_sessions_95fddadb-8611-45a0-af66-16ca75778313.trajectory.jsonl",
+          "bytes": 94569
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    },
+    {
+      "profile_id": "pers67",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers67\\B\\state\\agents\\main\\sessions\\c7a51b58-bc51-4823-aa14-2ac80dc571b9.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_B\\openclaw_traces\\state_agents_main_sessions_c7a51b58-bc51-4823-aa14-2ac80dc571b9.jsonl",
+          "bytes": 5529
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers67\\B\\state\\agents\\main\\sessions\\c7a51b58-bc51-4823-aa14-2ac80dc571b9.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers67_B\\openclaw_traces\\state_agents_main_sessions_c7a51b58-bc51-4823-aa14-2ac80dc571b9.trajectory.jsonl",
+          "bytes": 94128
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers7",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers7\\B\\state\\agents\\main\\sessions\\123b8769-543e-4618-9ae4-c7c0ff5466bd.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_B\\openclaw_traces\\state_agents_main_sessions_123b8769-543e-4618-9ae4-c7c0ff5466bd.jsonl",
+          "bytes": 6994
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers7\\B\\state\\agents\\main\\sessions\\123b8769-543e-4618-9ae4-c7c0ff5466bd.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers7_B\\openclaw_traces\\state_agents_main_sessions_123b8769-543e-4618-9ae4-c7c0ff5466bd.trajectory.jsonl",
+          "bytes": 95279
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    },
+    {
+      "profile_id": "pers70",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers70\\B\\state\\agents\\main\\sessions\\66576acf-c6d2-43dc-ac01-4575c83d431f.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_B\\openclaw_traces\\state_agents_main_sessions_66576acf-c6d2-43dc-ac01-4575c83d431f.jsonl",
+          "bytes": 6206
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers70\\B\\state\\agents\\main\\sessions\\66576acf-c6d2-43dc-ac01-4575c83d431f.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers70_B\\openclaw_traces\\state_agents_main_sessions_66576acf-c6d2-43dc-ac01-4575c83d431f.trajectory.jsonl",
+          "bytes": 94332
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007454
+    },
+    {
+      "profile_id": "pers77",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers77\\B\\state\\agents\\main\\sessions\\4025c1ba-5b05-4b7f-9cb1-a2afa3c3421b.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_B\\openclaw_traces\\state_agents_main_sessions_4025c1ba-5b05-4b7f-9cb1-a2afa3c3421b.jsonl",
+          "bytes": 4895
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers77\\B\\state\\agents\\main\\sessions\\4025c1ba-5b05-4b7f-9cb1-a2afa3c3421b.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers77_B\\openclaw_traces\\state_agents_main_sessions_4025c1ba-5b05-4b7f-9cb1-a2afa3c3421b.trajectory.jsonl",
+          "bytes": 93468
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers81",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers81\\B\\state\\agents\\main\\sessions\\b36d883e-b4f4-4267-8284-82495ba705c2.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_B\\openclaw_traces\\state_agents_main_sessions_b36d883e-b4f4-4267-8284-82495ba705c2.jsonl",
+          "bytes": 6498
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers81\\B\\state\\agents\\main\\sessions\\b36d883e-b4f4-4267-8284-82495ba705c2.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers81_B\\openclaw_traces\\state_agents_main_sessions_b36d883e-b4f4-4267-8284-82495ba705c2.trajectory.jsonl",
+          "bytes": 94917
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    },
+    {
+      "profile_id": "pers82",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers82\\B\\state\\agents\\main\\sessions\\017e6816-fc16-4af6-925d-6911b02a6734.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_B\\openclaw_traces\\state_agents_main_sessions_017e6816-fc16-4af6-925d-6911b02a6734.jsonl",
+          "bytes": 5801
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers82\\B\\state\\agents\\main\\sessions\\017e6816-fc16-4af6-925d-6911b02a6734.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers82_B\\openclaw_traces\\state_agents_main_sessions_017e6816-fc16-4af6-925d-6911b02a6734.trajectory.jsonl",
+          "bytes": 94096
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007452
+    },
+    {
+      "profile_id": "pers83",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers83\\B\\state\\agents\\main\\sessions\\972ea72f-1d8a-4f7b-bbb7-ecb0d8889518.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_B\\openclaw_traces\\state_agents_main_sessions_972ea72f-1d8a-4f7b-bbb7-ecb0d8889518.jsonl",
+          "bytes": 7841
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers83\\B\\state\\agents\\main\\sessions\\972ea72f-1d8a-4f7b-bbb7-ecb0d8889518.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers83_B\\openclaw_traces\\state_agents_main_sessions_972ea72f-1d8a-4f7b-bbb7-ecb0d8889518.trajectory.jsonl",
+          "bytes": 96134
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.000745
+    },
+    {
+      "profile_id": "pers84",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers84\\B\\state\\agents\\main\\sessions\\1a593147-8d01-4dcc-be64-ec012cc5ba13.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_B\\openclaw_traces\\state_agents_main_sessions_1a593147-8d01-4dcc-be64-ec012cc5ba13.jsonl",
+          "bytes": 7216
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers84\\B\\state\\agents\\main\\sessions\\1a593147-8d01-4dcc-be64-ec012cc5ba13.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers84_B\\openclaw_traces\\state_agents_main_sessions_1a593147-8d01-4dcc-be64-ec012cc5ba13.trajectory.jsonl",
+          "bytes": 96001
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers85",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers85\\B\\state\\agents\\main\\sessions\\c548c4b8-5b1f-4f75-ab0d-f60351c12b2f.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_B\\openclaw_traces\\state_agents_main_sessions_c548c4b8-5b1f-4f75-ab0d-f60351c12b2f.jsonl",
+          "bytes": 6680
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers85\\B\\state\\agents\\main\\sessions\\c548c4b8-5b1f-4f75-ab0d-f60351c12b2f.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers85_B\\openclaw_traces\\state_agents_main_sessions_c548c4b8-5b1f-4f75-ab0d-f60351c12b2f.trajectory.jsonl",
+          "bytes": 95157
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers88",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers88\\B\\state\\agents\\main\\sessions\\07a9b599-e88d-4dea-b01d-969a9a60ff29.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_B\\openclaw_traces\\state_agents_main_sessions_07a9b599-e88d-4dea-b01d-969a9a60ff29.jsonl",
+          "bytes": 6883
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers88\\B\\state\\agents\\main\\sessions\\07a9b599-e88d-4dea-b01d-969a9a60ff29.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers88_B\\openclaw_traces\\state_agents_main_sessions_07a9b599-e88d-4dea-b01d-969a9a60ff29.trajectory.jsonl",
+          "bytes": 95226
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007456
+    },
+    {
+      "profile_id": "pers89",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers89\\B\\state\\agents\\main\\sessions\\6b3adc04-fc67-4573-a61a-406b45454756.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_B\\openclaw_traces\\state_agents_main_sessions_6b3adc04-fc67-4573-a61a-406b45454756.jsonl",
+          "bytes": 7864
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers89\\B\\state\\agents\\main\\sessions\\6b3adc04-fc67-4573-a61a-406b45454756.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers89_B\\openclaw_traces\\state_agents_main_sessions_6b3adc04-fc67-4573-a61a-406b45454756.trajectory.jsonl",
+          "bytes": 96227
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007452
+    },
+    {
+      "profile_id": "pers9",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers9\\B\\state\\agents\\main\\sessions\\6b153be5-76fa-4526-86ae-7e6bc63ad267.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_B\\openclaw_traces\\state_agents_main_sessions_6b153be5-76fa-4526-86ae-7e6bc63ad267.jsonl",
+          "bytes": 6276
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers9\\B\\state\\agents\\main\\sessions\\6b153be5-76fa-4526-86ae-7e6bc63ad267.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers9_B\\openclaw_traces\\state_agents_main_sessions_6b153be5-76fa-4526-86ae-7e6bc63ad267.trajectory.jsonl",
+          "bytes": 94536
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007454
+    },
+    {
+      "profile_id": "pers92",
+      "condition": "B",
+      "returncode": 0,
+      "parsed_ok": true,
+      "substrate_grounding_ok": null,
+      "grounding_signals": [],
+      "note": "",
+      "output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_B\\output.json",
+      "trace_files": [
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers92\\B\\state\\agents\\main\\sessions\\ebf0dffa-a44a-4484-9e45-44ee8d1e235e.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_B\\openclaw_traces\\state_agents_main_sessions_ebf0dffa-a44a-4484-9e45-44ee8d1e235e.jsonl",
+          "bytes": 6238
+        },
+        {
+          "source": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\workspaces\\pers92\\B\\state\\agents\\main\\sessions\\ebf0dffa-a44a-4484-9e45-44ee8d1e235e.trajectory.jsonl",
+          "copy": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\b_json_baseline_nano\\generation\\pers92_B\\openclaw_traces\\state_agents_main_sessions_ebf0dffa-a44a-4484-9e45-44ee8d1e235e.trajectory.jsonl",
+          "bytes": 94699
+        }
+      ],
+      "memory_index": null,
+      "moltbook_agent_name": null,
+      "estimated_usd": 0.0007458
+    }
+  ],
+  "created_utc": "2026-06-11T04:27:55Z"
+}

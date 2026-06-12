@@ -1,0 +1,27 @@
+[
+  {
+    "profile_id": "pers45",
+    "path": "data\\substrates_semantic_smoke5_v2\\pers45.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers176",
+    "path": "data\\substrates_semantic_smoke5_v2\\pers176.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers297",
+    "path": "data\\substrates_semantic_smoke5_v2\\pers297.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers136",
+    "path": "data\\substrates_semantic_smoke5_v2\\pers136.json",
+    "directness": "semantic"
+  },
+  {
+    "profile_id": "pers12",
+    "path": "data\\substrates_semantic_smoke5_v2\\pers12.json",
+    "directness": "semantic"
+  }
+]

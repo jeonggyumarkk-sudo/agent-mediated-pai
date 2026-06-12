@@ -1,0 +1,12 @@
+{
+  "run_id": "semantic_pilot20_v2_nano",
+  "overall_pass": true,
+  "entries_total": 60,
+  "entries_passed": 60,
+  "workers": 8,
+  "integrity_unchanged": true,
+  "integrity_mismatch": [],
+  "substrate_directness": "semantic",
+  "substrate_role": "SUBSTRATE-INTENSITY-SENSITIVITY: directness='semantic' substrate adds inferable non-verbatim cues for occupation, education, relationship, and regional context. Use as a follow-up manipulation, not as the frozen main held-out result.",
+  "failures": []
+}

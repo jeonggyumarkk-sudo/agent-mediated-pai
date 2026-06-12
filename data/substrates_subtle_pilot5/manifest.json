@@ -1,0 +1,27 @@
+[
+  {
+    "profile_id": "pers107",
+    "path": "data\\substrates_subtle_pilot5\\pers107.json",
+    "directness": "subtle"
+  },
+  {
+    "profile_id": "pers240",
+    "path": "data\\substrates_subtle_pilot5\\pers240.json",
+    "directness": "subtle"
+  },
+  {
+    "profile_id": "pers38",
+    "path": "data\\substrates_subtle_pilot5\\pers38.json",
+    "directness": "subtle"
+  },
+  {
+    "profile_id": "pers90",
+    "path": "data\\substrates_subtle_pilot5\\pers90.json",
+    "directness": "subtle"
+  },
+  {
+    "profile_id": "pers33",
+    "path": "data\\substrates_subtle_pilot5\\pers33.json",
+    "directness": "subtle"
+  }
+]

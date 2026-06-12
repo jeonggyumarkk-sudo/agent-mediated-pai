@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "task_run_dir": "runs\\semantic_main100_v2_nano",
+    "manifest": "runs\\semantic_main100_v2_nano\\openclaw_invocation_manifest.json",
+    "manifest_kind": "invocation",
+    "tasks": 300,
+    "outputs": 300,
+    "issue_counts": {},
+    "severity_counts": {},
+    "condition_outputs": {
+      "A": 100,
+      "B": 100,
+      "C": 100
+    },
+    "condition_direct_attribute_hits": {}
+  },
+  "issues": []
+}

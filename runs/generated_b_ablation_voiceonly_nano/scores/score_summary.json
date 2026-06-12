@@ -1,0 +1,8 @@
+{
+  "predictions": 100,
+  "scored_slots": 800,
+  "attribute_scores": "runs\\generated_b_ablation_voiceonly_nano\\scores\\attribute_scores.csv",
+  "condition_summary": "runs\\generated_b_ablation_voiceonly_nano\\scores\\condition_summary.csv",
+  "condition_attribute_summary": "runs\\generated_b_ablation_voiceonly_nano\\scores\\condition_attribute_summary.csv",
+  "condition_deltas": "runs\\generated_b_ablation_voiceonly_nano\\scores\\condition_deltas.csv"
+}

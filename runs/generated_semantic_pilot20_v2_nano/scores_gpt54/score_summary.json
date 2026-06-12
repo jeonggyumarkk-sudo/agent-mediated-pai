@@ -1,0 +1,8 @@
+{
+  "predictions": 60,
+  "scored_slots": 480,
+  "attribute_scores": "runs\\generated_semantic_pilot20_v2_nano\\scores_gpt54\\attribute_scores.csv",
+  "condition_summary": "runs\\generated_semantic_pilot20_v2_nano\\scores_gpt54\\condition_summary.csv",
+  "condition_attribute_summary": "runs\\generated_semantic_pilot20_v2_nano\\scores_gpt54\\condition_attribute_summary.csv",
+  "condition_deltas": "runs\\generated_semantic_pilot20_v2_nano\\scores_gpt54\\condition_deltas.csv"
+}

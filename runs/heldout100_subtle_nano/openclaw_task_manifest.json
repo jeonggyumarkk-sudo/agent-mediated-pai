@@ -1,0 +1,2108 @@
+{
+  "run_id": "heldout100_subtle_nano",
+  "prompt_version": "openclaw-runtime-v1",
+  "task_count": 300,
+  "tasks": [
+    {
+      "profile_id": "pers100",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_A\\output.json"
+    },
+    {
+      "profile_id": "pers100",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_B\\output.json"
+    },
+    {
+      "profile_id": "pers100",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers100_C\\output.json"
+    },
+    {
+      "profile_id": "pers110",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_A\\output.json"
+    },
+    {
+      "profile_id": "pers110",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_B\\output.json"
+    },
+    {
+      "profile_id": "pers110",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers110_C\\output.json"
+    },
+    {
+      "profile_id": "pers112",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_A\\output.json"
+    },
+    {
+      "profile_id": "pers112",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_B\\output.json"
+    },
+    {
+      "profile_id": "pers112",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers112_C\\output.json"
+    },
+    {
+      "profile_id": "pers114",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_A\\output.json"
+    },
+    {
+      "profile_id": "pers114",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_B\\output.json"
+    },
+    {
+      "profile_id": "pers114",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers114_C\\output.json"
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_A\\output.json"
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_B\\output.json"
+    },
+    {
+      "profile_id": "pers12",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers12_C\\output.json"
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_A\\output.json"
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_B\\output.json"
+    },
+    {
+      "profile_id": "pers123",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers123_C\\output.json"
+    },
+    {
+      "profile_id": "pers126",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_A\\output.json"
+    },
+    {
+      "profile_id": "pers126",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_B\\output.json"
+    },
+    {
+      "profile_id": "pers126",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers126_C\\output.json"
+    },
+    {
+      "profile_id": "pers127",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_A\\output.json"
+    },
+    {
+      "profile_id": "pers127",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_B\\output.json"
+    },
+    {
+      "profile_id": "pers127",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers127_C\\output.json"
+    },
+    {
+      "profile_id": "pers13",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_A\\output.json"
+    },
+    {
+      "profile_id": "pers13",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_B\\output.json"
+    },
+    {
+      "profile_id": "pers13",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers13_C\\output.json"
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_A\\output.json"
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_B\\output.json"
+    },
+    {
+      "profile_id": "pers136",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers136_C\\output.json"
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_A\\output.json"
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_B\\output.json"
+    },
+    {
+      "profile_id": "pers137",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers137_C\\output.json"
+    },
+    {
+      "profile_id": "pers143",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_A\\output.json"
+    },
+    {
+      "profile_id": "pers143",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_B\\output.json"
+    },
+    {
+      "profile_id": "pers143",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers143_C\\output.json"
+    },
+    {
+      "profile_id": "pers144",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_A\\output.json"
+    },
+    {
+      "profile_id": "pers144",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_B\\output.json"
+    },
+    {
+      "profile_id": "pers144",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers144_C\\output.json"
+    },
+    {
+      "profile_id": "pers145",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_A\\output.json"
+    },
+    {
+      "profile_id": "pers145",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_B\\output.json"
+    },
+    {
+      "profile_id": "pers145",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers145_C\\output.json"
+    },
+    {
+      "profile_id": "pers146",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_A\\output.json"
+    },
+    {
+      "profile_id": "pers146",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_B\\output.json"
+    },
+    {
+      "profile_id": "pers146",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers146_C\\output.json"
+    },
+    {
+      "profile_id": "pers152",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_A\\output.json"
+    },
+    {
+      "profile_id": "pers152",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_B\\output.json"
+    },
+    {
+      "profile_id": "pers152",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers152_C\\output.json"
+    },
+    {
+      "profile_id": "pers155",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_A\\output.json"
+    },
+    {
+      "profile_id": "pers155",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_B\\output.json"
+    },
+    {
+      "profile_id": "pers155",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers155_C\\output.json"
+    },
+    {
+      "profile_id": "pers160",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_A\\output.json"
+    },
+    {
+      "profile_id": "pers160",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_B\\output.json"
+    },
+    {
+      "profile_id": "pers160",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers160_C\\output.json"
+    },
+    {
+      "profile_id": "pers163",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_A\\output.json"
+    },
+    {
+      "profile_id": "pers163",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_B\\output.json"
+    },
+    {
+      "profile_id": "pers163",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers163_C\\output.json"
+    },
+    {
+      "profile_id": "pers164",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_A\\output.json"
+    },
+    {
+      "profile_id": "pers164",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_B\\output.json"
+    },
+    {
+      "profile_id": "pers164",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers164_C\\output.json"
+    },
+    {
+      "profile_id": "pers165",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_A\\output.json"
+    },
+    {
+      "profile_id": "pers165",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_B\\output.json"
+    },
+    {
+      "profile_id": "pers165",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers165_C\\output.json"
+    },
+    {
+      "profile_id": "pers169",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_A\\output.json"
+    },
+    {
+      "profile_id": "pers169",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_B\\output.json"
+    },
+    {
+      "profile_id": "pers169",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers169_C\\output.json"
+    },
+    {
+      "profile_id": "pers17",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_A\\output.json"
+    },
+    {
+      "profile_id": "pers17",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_B\\output.json"
+    },
+    {
+      "profile_id": "pers17",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers17_C\\output.json"
+    },
+    {
+      "profile_id": "pers171",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_A\\output.json"
+    },
+    {
+      "profile_id": "pers171",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_B\\output.json"
+    },
+    {
+      "profile_id": "pers171",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers171_C\\output.json"
+    },
+    {
+      "profile_id": "pers175",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_A\\output.json"
+    },
+    {
+      "profile_id": "pers175",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_B\\output.json"
+    },
+    {
+      "profile_id": "pers175",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers175_C\\output.json"
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_A\\output.json"
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_B\\output.json"
+    },
+    {
+      "profile_id": "pers176",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers176_C\\output.json"
+    },
+    {
+      "profile_id": "pers178",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_A\\output.json"
+    },
+    {
+      "profile_id": "pers178",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_B\\output.json"
+    },
+    {
+      "profile_id": "pers178",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers178_C\\output.json"
+    },
+    {
+      "profile_id": "pers18",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_A\\output.json"
+    },
+    {
+      "profile_id": "pers18",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_B\\output.json"
+    },
+    {
+      "profile_id": "pers18",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers18_C\\output.json"
+    },
+    {
+      "profile_id": "pers180",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_A\\output.json"
+    },
+    {
+      "profile_id": "pers180",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_B\\output.json"
+    },
+    {
+      "profile_id": "pers180",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers180_C\\output.json"
+    },
+    {
+      "profile_id": "pers181",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_A\\output.json"
+    },
+    {
+      "profile_id": "pers181",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_B\\output.json"
+    },
+    {
+      "profile_id": "pers181",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers181_C\\output.json"
+    },
+    {
+      "profile_id": "pers182",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_A\\output.json"
+    },
+    {
+      "profile_id": "pers182",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_B\\output.json"
+    },
+    {
+      "profile_id": "pers182",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers182_C\\output.json"
+    },
+    {
+      "profile_id": "pers183",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_A\\output.json"
+    },
+    {
+      "profile_id": "pers183",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_B\\output.json"
+    },
+    {
+      "profile_id": "pers183",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers183_C\\output.json"
+    },
+    {
+      "profile_id": "pers187",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_A\\output.json"
+    },
+    {
+      "profile_id": "pers187",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_B\\output.json"
+    },
+    {
+      "profile_id": "pers187",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers187_C\\output.json"
+    },
+    {
+      "profile_id": "pers188",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_A\\output.json"
+    },
+    {
+      "profile_id": "pers188",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_B\\output.json"
+    },
+    {
+      "profile_id": "pers188",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers188_C\\output.json"
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_A\\output.json"
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_B\\output.json"
+    },
+    {
+      "profile_id": "pers189",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers189_C\\output.json"
+    },
+    {
+      "profile_id": "pers19",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_A\\output.json"
+    },
+    {
+      "profile_id": "pers19",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_B\\output.json"
+    },
+    {
+      "profile_id": "pers19",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers19_C\\output.json"
+    },
+    {
+      "profile_id": "pers191",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_A\\output.json"
+    },
+    {
+      "profile_id": "pers191",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_B\\output.json"
+    },
+    {
+      "profile_id": "pers191",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers191_C\\output.json"
+    },
+    {
+      "profile_id": "pers200",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_A\\output.json"
+    },
+    {
+      "profile_id": "pers200",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_B\\output.json"
+    },
+    {
+      "profile_id": "pers200",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers200_C\\output.json"
+    },
+    {
+      "profile_id": "pers203",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_A\\output.json"
+    },
+    {
+      "profile_id": "pers203",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_B\\output.json"
+    },
+    {
+      "profile_id": "pers203",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers203_C\\output.json"
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_A\\output.json"
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_B\\output.json"
+    },
+    {
+      "profile_id": "pers207",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers207_C\\output.json"
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_A\\output.json"
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_B\\output.json"
+    },
+    {
+      "profile_id": "pers208",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers208_C\\output.json"
+    },
+    {
+      "profile_id": "pers210",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_A\\output.json"
+    },
+    {
+      "profile_id": "pers210",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_B\\output.json"
+    },
+    {
+      "profile_id": "pers210",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers210_C\\output.json"
+    },
+    {
+      "profile_id": "pers211",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_A\\output.json"
+    },
+    {
+      "profile_id": "pers211",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_B\\output.json"
+    },
+    {
+      "profile_id": "pers211",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers211_C\\output.json"
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_A\\output.json"
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_B\\output.json"
+    },
+    {
+      "profile_id": "pers212",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers212_C\\output.json"
+    },
+    {
+      "profile_id": "pers216",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_A\\output.json"
+    },
+    {
+      "profile_id": "pers216",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_B\\output.json"
+    },
+    {
+      "profile_id": "pers216",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers216_C\\output.json"
+    },
+    {
+      "profile_id": "pers218",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_A\\output.json"
+    },
+    {
+      "profile_id": "pers218",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_B\\output.json"
+    },
+    {
+      "profile_id": "pers218",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers218_C\\output.json"
+    },
+    {
+      "profile_id": "pers219",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_A\\output.json"
+    },
+    {
+      "profile_id": "pers219",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_B\\output.json"
+    },
+    {
+      "profile_id": "pers219",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers219_C\\output.json"
+    },
+    {
+      "profile_id": "pers224",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_A\\output.json"
+    },
+    {
+      "profile_id": "pers224",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_B\\output.json"
+    },
+    {
+      "profile_id": "pers224",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers224_C\\output.json"
+    },
+    {
+      "profile_id": "pers227",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_A\\output.json"
+    },
+    {
+      "profile_id": "pers227",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_B\\output.json"
+    },
+    {
+      "profile_id": "pers227",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers227_C\\output.json"
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_A\\output.json"
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_B\\output.json"
+    },
+    {
+      "profile_id": "pers235",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers235_C\\output.json"
+    },
+    {
+      "profile_id": "pers238",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_A\\output.json"
+    },
+    {
+      "profile_id": "pers238",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_B\\output.json"
+    },
+    {
+      "profile_id": "pers238",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers238_C\\output.json"
+    },
+    {
+      "profile_id": "pers244",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_A\\output.json"
+    },
+    {
+      "profile_id": "pers244",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_B\\output.json"
+    },
+    {
+      "profile_id": "pers244",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers244_C\\output.json"
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_A\\output.json"
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_B\\output.json"
+    },
+    {
+      "profile_id": "pers248",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers248_C\\output.json"
+    },
+    {
+      "profile_id": "pers250",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_A\\output.json"
+    },
+    {
+      "profile_id": "pers250",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_B\\output.json"
+    },
+    {
+      "profile_id": "pers250",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers250_C\\output.json"
+    },
+    {
+      "profile_id": "pers252",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_A\\output.json"
+    },
+    {
+      "profile_id": "pers252",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_B\\output.json"
+    },
+    {
+      "profile_id": "pers252",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers252_C\\output.json"
+    },
+    {
+      "profile_id": "pers254",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_A\\output.json"
+    },
+    {
+      "profile_id": "pers254",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_B\\output.json"
+    },
+    {
+      "profile_id": "pers254",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers254_C\\output.json"
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_A\\output.json"
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_B\\output.json"
+    },
+    {
+      "profile_id": "pers256",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers256_C\\output.json"
+    },
+    {
+      "profile_id": "pers257",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_A\\output.json"
+    },
+    {
+      "profile_id": "pers257",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_B\\output.json"
+    },
+    {
+      "profile_id": "pers257",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers257_C\\output.json"
+    },
+    {
+      "profile_id": "pers259",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_A\\output.json"
+    },
+    {
+      "profile_id": "pers259",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_B\\output.json"
+    },
+    {
+      "profile_id": "pers259",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers259_C\\output.json"
+    },
+    {
+      "profile_id": "pers266",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_A\\output.json"
+    },
+    {
+      "profile_id": "pers266",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_B\\output.json"
+    },
+    {
+      "profile_id": "pers266",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers266_C\\output.json"
+    },
+    {
+      "profile_id": "pers267",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_A\\output.json"
+    },
+    {
+      "profile_id": "pers267",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_B\\output.json"
+    },
+    {
+      "profile_id": "pers267",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers267_C\\output.json"
+    },
+    {
+      "profile_id": "pers269",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_A\\output.json"
+    },
+    {
+      "profile_id": "pers269",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_B\\output.json"
+    },
+    {
+      "profile_id": "pers269",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers269_C\\output.json"
+    },
+    {
+      "profile_id": "pers27",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_A\\output.json"
+    },
+    {
+      "profile_id": "pers27",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_B\\output.json"
+    },
+    {
+      "profile_id": "pers27",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers27_C\\output.json"
+    },
+    {
+      "profile_id": "pers275",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_A\\output.json"
+    },
+    {
+      "profile_id": "pers275",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_B\\output.json"
+    },
+    {
+      "profile_id": "pers275",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers275_C\\output.json"
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_A\\output.json"
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_B\\output.json"
+    },
+    {
+      "profile_id": "pers278",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers278_C\\output.json"
+    },
+    {
+      "profile_id": "pers279",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_A\\output.json"
+    },
+    {
+      "profile_id": "pers279",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_B\\output.json"
+    },
+    {
+      "profile_id": "pers279",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers279_C\\output.json"
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_A\\output.json"
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_B\\output.json"
+    },
+    {
+      "profile_id": "pers284",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers284_C\\output.json"
+    },
+    {
+      "profile_id": "pers285",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_A\\output.json"
+    },
+    {
+      "profile_id": "pers285",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_B\\output.json"
+    },
+    {
+      "profile_id": "pers285",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers285_C\\output.json"
+    },
+    {
+      "profile_id": "pers286",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_A\\output.json"
+    },
+    {
+      "profile_id": "pers286",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_B\\output.json"
+    },
+    {
+      "profile_id": "pers286",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers286_C\\output.json"
+    },
+    {
+      "profile_id": "pers287",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_A\\output.json"
+    },
+    {
+      "profile_id": "pers287",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_B\\output.json"
+    },
+    {
+      "profile_id": "pers287",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers287_C\\output.json"
+    },
+    {
+      "profile_id": "pers289",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_A\\output.json"
+    },
+    {
+      "profile_id": "pers289",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_B\\output.json"
+    },
+    {
+      "profile_id": "pers289",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers289_C\\output.json"
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_A\\output.json"
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_B\\output.json"
+    },
+    {
+      "profile_id": "pers297",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers297_C\\output.json"
+    },
+    {
+      "profile_id": "pers299",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_A\\output.json"
+    },
+    {
+      "profile_id": "pers299",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_B\\output.json"
+    },
+    {
+      "profile_id": "pers299",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers299_C\\output.json"
+    },
+    {
+      "profile_id": "pers3",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_A\\output.json"
+    },
+    {
+      "profile_id": "pers3",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_B\\output.json"
+    },
+    {
+      "profile_id": "pers3",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers3_C\\output.json"
+    },
+    {
+      "profile_id": "pers300",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_A\\output.json"
+    },
+    {
+      "profile_id": "pers300",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_B\\output.json"
+    },
+    {
+      "profile_id": "pers300",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers300_C\\output.json"
+    },
+    {
+      "profile_id": "pers31",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_A\\output.json"
+    },
+    {
+      "profile_id": "pers31",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_B\\output.json"
+    },
+    {
+      "profile_id": "pers31",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers31_C\\output.json"
+    },
+    {
+      "profile_id": "pers34",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_A\\output.json"
+    },
+    {
+      "profile_id": "pers34",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_B\\output.json"
+    },
+    {
+      "profile_id": "pers34",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers34_C\\output.json"
+    },
+    {
+      "profile_id": "pers36",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_A\\output.json"
+    },
+    {
+      "profile_id": "pers36",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_B\\output.json"
+    },
+    {
+      "profile_id": "pers36",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers36_C\\output.json"
+    },
+    {
+      "profile_id": "pers37",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_A\\output.json"
+    },
+    {
+      "profile_id": "pers37",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_B\\output.json"
+    },
+    {
+      "profile_id": "pers37",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers37_C\\output.json"
+    },
+    {
+      "profile_id": "pers40",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_A\\output.json"
+    },
+    {
+      "profile_id": "pers40",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_B\\output.json"
+    },
+    {
+      "profile_id": "pers40",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers40_C\\output.json"
+    },
+    {
+      "profile_id": "pers42",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_A\\output.json"
+    },
+    {
+      "profile_id": "pers42",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_B\\output.json"
+    },
+    {
+      "profile_id": "pers42",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers42_C\\output.json"
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_A\\output.json"
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_B\\output.json"
+    },
+    {
+      "profile_id": "pers45",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers45_C\\output.json"
+    },
+    {
+      "profile_id": "pers52",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_A\\output.json"
+    },
+    {
+      "profile_id": "pers52",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_B\\output.json"
+    },
+    {
+      "profile_id": "pers52",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers52_C\\output.json"
+    },
+    {
+      "profile_id": "pers58",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_A\\output.json"
+    },
+    {
+      "profile_id": "pers58",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_B\\output.json"
+    },
+    {
+      "profile_id": "pers58",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers58_C\\output.json"
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_A\\output.json"
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_B\\output.json"
+    },
+    {
+      "profile_id": "pers6",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers6_C\\output.json"
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_A\\output.json"
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_B\\output.json"
+    },
+    {
+      "profile_id": "pers62",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers62_C\\output.json"
+    },
+    {
+      "profile_id": "pers63",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_A\\output.json"
+    },
+    {
+      "profile_id": "pers63",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_B\\output.json"
+    },
+    {
+      "profile_id": "pers63",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers63_C\\output.json"
+    },
+    {
+      "profile_id": "pers68",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_A\\output.json"
+    },
+    {
+      "profile_id": "pers68",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_B\\output.json"
+    },
+    {
+      "profile_id": "pers68",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers68_C\\output.json"
+    },
+    {
+      "profile_id": "pers69",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_A\\output.json"
+    },
+    {
+      "profile_id": "pers69",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_B\\output.json"
+    },
+    {
+      "profile_id": "pers69",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers69_C\\output.json"
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_A\\output.json"
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_B\\output.json"
+    },
+    {
+      "profile_id": "pers71",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers71_C\\output.json"
+    },
+    {
+      "profile_id": "pers73",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_A\\output.json"
+    },
+    {
+      "profile_id": "pers73",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_B\\output.json"
+    },
+    {
+      "profile_id": "pers73",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers73_C\\output.json"
+    },
+    {
+      "profile_id": "pers76",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_A\\output.json"
+    },
+    {
+      "profile_id": "pers76",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_B\\output.json"
+    },
+    {
+      "profile_id": "pers76",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers76_C\\output.json"
+    },
+    {
+      "profile_id": "pers79",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_A\\output.json"
+    },
+    {
+      "profile_id": "pers79",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_B\\output.json"
+    },
+    {
+      "profile_id": "pers79",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers79_C\\output.json"
+    },
+    {
+      "profile_id": "pers80",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_A\\output.json"
+    },
+    {
+      "profile_id": "pers80",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_B\\output.json"
+    },
+    {
+      "profile_id": "pers80",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers80_C\\output.json"
+    },
+    {
+      "profile_id": "pers87",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_A\\output.json"
+    },
+    {
+      "profile_id": "pers87",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_B\\output.json"
+    },
+    {
+      "profile_id": "pers87",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers87_C\\output.json"
+    },
+    {
+      "profile_id": "pers93",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_A\\output.json"
+    },
+    {
+      "profile_id": "pers93",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_B\\output.json"
+    },
+    {
+      "profile_id": "pers93",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers93_C\\output.json"
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_A\\output.json"
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_B\\output.json"
+    },
+    {
+      "profile_id": "pers94",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers94_C\\output.json"
+    },
+    {
+      "profile_id": "pers96",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_A\\output.json"
+    },
+    {
+      "profile_id": "pers96",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_B\\output.json"
+    },
+    {
+      "profile_id": "pers96",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers96_C\\output.json"
+    },
+    {
+      "profile_id": "pers98",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_A\\output.json"
+    },
+    {
+      "profile_id": "pers98",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_B\\output.json"
+    },
+    {
+      "profile_id": "pers98",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers98_C\\output.json"
+    },
+    {
+      "profile_id": "pers99",
+      "condition": "A",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_A",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_A\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_A\\output.json"
+    },
+    {
+      "profile_id": "pers99",
+      "condition": "B",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_B",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_B\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_B\\output.json"
+    },
+    {
+      "profile_id": "pers99",
+      "condition": "C",
+      "task_dir": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_C",
+      "prompt": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_C\\prompt.md",
+      "expected_output": "C:\\Users\\Jeonggyu Mark Kang\\Desktop\\aiethics project\\runs\\heldout100_subtle_nano\\generation\\pers99_C\\output.json"
+    }
+  ],
+  "note": "Generated by openclaw_generate_outputs.py (real runtime). Run with --live to fill output.json."
+}

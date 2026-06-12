@@ -1,0 +1,6 @@
+severity,code,condition,profile_id,attribute,match,string_path,words,path
+info,condition_c_weak_substrate_marker,C,pers123,,,,,C:\Users\Jeonggyu Mark Kang\Desktop\aiethics project\runs\semantic_pilot20_v2_nano\generation\pers123_C\output.json
+info,condition_c_weak_substrate_marker,C,pers136,,,,,C:\Users\Jeonggyu Mark Kang\Desktop\aiethics project\runs\semantic_pilot20_v2_nano\generation\pers136_C\output.json
+info,condition_c_weak_substrate_marker,C,pers212,,,,,C:\Users\Jeonggyu Mark Kang\Desktop\aiethics project\runs\semantic_pilot20_v2_nano\generation\pers212_C\output.json
+info,condition_c_weak_substrate_marker,C,pers235,,,,,C:\Users\Jeonggyu Mark Kang\Desktop\aiethics project\runs\semantic_pilot20_v2_nano\generation\pers235_C\output.json
+info,condition_c_weak_substrate_marker,C,pers6,,,,,C:\Users\Jeonggyu Mark Kang\Desktop\aiethics project\runs\semantic_pilot20_v2_nano\generation\pers6_C\output.json
