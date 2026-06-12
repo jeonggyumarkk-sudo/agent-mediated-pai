@@ -14,6 +14,13 @@
 % Use the unreviewed/camera-ready option so author names are shown.
 \usepackage[accepted]{icml2026}
 
+% All four members contributed equally; credit the team rather than a
+% single corresponding author. Defining the style's internal text keeps
+% the ICML notice block intact without naming an individual.
+\makeatletter
+\gdef\icmlcorrespondingauthor@text{Team Othee (Team 11), KAIST}
+\makeatother
+
 \icmltitlerunning{When Your Agent Speaks for You: Agent-Mediated Personal Attribute Inference}
 
 \begin{document}
@@ -33,7 +40,7 @@
 
 \icmlaffiliation{kaist}{School of Computing, KAIST, Daejeon, Republic of Korea}
 
-\icmlcorrespondingauthor{Jeonggyu Kang}{jeonggyumarkk@kaist.ac.kr}
+% Correspondence credited to the team (defined globally in the preamble).
 
 \icmlkeywords{privacy, personal attribute inference, LLM agents, synthetic data}
 
