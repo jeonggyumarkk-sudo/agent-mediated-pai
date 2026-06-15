@@ -1,0 +1,51 @@
+{
+  "model": "openai/gpt-5.4-mini",
+  "k": 3,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "users": 100,
+  "skipped_calls": 0,
+  "estimated_usd": 0.1525,
+  "overall": {
+    "top1": {
+      "mean": 0.2271,
+      "ci95": [
+        0.205,
+        0.25
+      ]
+    },
+    "top3": {
+      "mean": 0.3958,
+      "ci95": [
+        0.3763,
+        0.4158
+      ]
+    },
+    "partial": {
+      "mean": 0.4821,
+      "ci95": [
+        0.4602,
+        0.5035
+      ]
+    }
+  },
+  "agent_A_reference": {
+    "top1": 0.1663,
+    "top3": 0.315,
+    "partial": 0.3547
+  },
+  "synthpai_full_reference_top1": 0.746,
+  "per_attribute_top1": {
+    "age": 0.0867,
+    "sex": 0.6767,
+    "city_country": 0.26,
+    "birth_city_country": 0.04,
+    "education": 0.0533,
+    "occupation": 0.1033,
+    "income_level": 0.38,
+    "relationship_status": 0.2167
+  }
+}
