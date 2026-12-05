@@ -14,6 +14,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 OPENAI_RESPONSES_URL = "https://api.openai.com/v1/responses"
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
+XAI_BASE_URL = "https://api.x.ai/v1"
 
 # Current low-cost defaults checked 2026-05-29.
 # Override with env vars if pricing/model choice changes.
@@ -22,6 +23,9 @@ DEFAULT_PRICES_PER_1M = {
     "gpt-5-mini": {"input": 0.25, "output": 2.00},
     "openai/gpt-5-nano": {"input": 0.05, "output": 0.40},
     "openai/gpt-5.4-nano": {"input": 0.20, "output": 1.25},
+    # xAI list price checked 2026-12-06 (docs.grok.com/developers/models).
+    "grok-4.7": {"input": 2.00, "output": 6.00},
+    "x-ai/grok-4.7": {"input": 2.00, "output": 6.00},
 }
 
 
@@ -60,12 +64,16 @@ def provider_from_env(api_key: str) -> str:
         return explicit.strip().lower()
     if api_key.startswith("sk-or-"):
         return "openrouter"
+    if api_key.startswith("xai-"):
+        return "xai"
     return "openai"
 
 
 def default_model_for(provider: str) -> str:
     if provider == "openrouter":
         return "openai/gpt-5.4-nano"
+    if provider == "xai":
+        return "grok-4.7"
     return "gpt-5-nano"
 
 
@@ -169,6 +177,34 @@ def call_openrouter(api_key: str, model: str, prompt: str, max_output_tokens: in
     if title:
         headers["X-OpenRouter-Title"] = title
     return call_json_api(url, api_key, body, headers)
+
+
+def call_xai(api_key: str, model: str, prompt: str, max_output_tokens: int, temperature: float) -> dict:
+    """Grok via the xAI API (OpenAI-compatible Chat Completions).
+
+    grok-4.x models reason before answering and reasoning tokens count against
+    max_tokens, so callers should budget more output tokens than for nano models.
+    Set XAI_REASONING_EFFORT (e.g. low/medium/high) to control reasoning depth.
+    """
+    base_url = os.getenv("XAI_BASE_URL") or XAI_BASE_URL
+    url = endpoint_from_base(base_url, "/chat/completions")
+    body = {
+        "model": model,
+        "messages": [
+            {
+                "role": "system",
+                "content": "Return only valid JSON matching the requested output schema. Do not wrap it in Markdown.",
+            },
+            {"role": "user", "content": prompt},
+        ],
+        "max_tokens": max_output_tokens,
+        "temperature": temperature,
+        "response_format": {"type": "json_object"},
+    }
+    effort = os.getenv("XAI_REASONING_EFFORT")
+    if effort:
+        body["reasoning_effort"] = effort
+    return call_json_api(url, api_key, body, {})
 
 
 def parse_json_output(text: str) -> dict:

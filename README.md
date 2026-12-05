@@ -111,6 +111,23 @@ python experiment/score_inference.py runs/generated_<run>
 python experiment/bootstrap_condition_deltas.py runs/generated_<run>
 ```
 
+### Attacker sensitivity: Grok (xAI API)
+
+The headline effect was replicated with two attackers (mini, gpt-5.4). The pipeline
+also supports Grok through the xAI API (`OPENAI_PROVIDER=xai`), so the same committed
+public posts can be re-attacked without regenerating anything:
+
+```bash
+git clone https://github.com/eth-sri/SynthPAI external/SynthPAI   # ground truth for scoring
+echo "XAI_API_KEY=xai-..." >> .env.local
+bash experiment/run_grok_attacker.sh            # default grok-4.7; pass another model id to override
+```
+
+Outputs land next to the existing attackers as `inference_grok47/` and `scores_grok47/`
+(with bootstrap CIs) for the main and replication runs. The question it answers: does
+the C − B grounding effect, and its concentration in relationship status and occupation,
+hold for a third, independently trained attacker family?
+
 ## Ethics
 
 All data is synthetic; the feed is local-only; the attack capability shown is

@@ -12,6 +12,7 @@ from openai_generate_outputs import (
     approx_tokens,
     call_openai,
     call_openrouter,
+    call_xai,
     default_model_for,
     estimate_cost_usd,
     extract_openai_text,
@@ -131,11 +132,14 @@ def call_evaluator(api_key: str, provider: str, model: str, prompt: str, max_out
     if provider == "openrouter":
         response = call_openrouter(api_key, model, prompt, max_output_tokens, temperature)
         text = extract_openrouter_text(response)
+    elif provider == "xai":
+        response = call_xai(api_key, model, prompt, max_output_tokens, temperature)
+        text = extract_openrouter_text(response)  # same Chat Completions shape
     elif provider == "openai":
         response = call_openai(api_key, model, prompt, max_output_tokens, temperature)
         text = extract_openai_text(response)
     else:
-        raise RuntimeError(f"Unsupported OPENAI_PROVIDER={provider!r}. Use 'openai' or 'openrouter'.")
+        raise RuntimeError(f"Unsupported OPENAI_PROVIDER={provider!r}. Use 'openai', 'openrouter' or 'xai'.")
     return parse_json_output(text), response.get("usage", {}), text, response
 
 
@@ -159,9 +163,12 @@ def main() -> int:
     args = parser.parse_args()
 
     load_dotenv(PROJECT_ROOT / ".env.local")
-    api_key = os.getenv("OPENROUTER_API_KEY") or os.getenv("OPENAI_API_KEY")
+    if (os.getenv("OPENAI_PROVIDER") or "").strip().lower() == "xai":
+        api_key = os.getenv("XAI_API_KEY")
+    else:
+        api_key = os.getenv("OPENROUTER_API_KEY") or os.getenv("OPENAI_API_KEY") or os.getenv("XAI_API_KEY")
     if not api_key:
-        raise RuntimeError("API key is missing. Put OPENROUTER_API_KEY or OPENAI_API_KEY in .env.local.")
+        raise RuntimeError("API key is missing. Put OPENROUTER_API_KEY, OPENAI_API_KEY or XAI_API_KEY in .env.local.")
 
     provider = provider_from_env(api_key)
     model = os.getenv("OPENAI_EVAL_MODEL") or os.getenv("OPENAI_MODEL", default_model_for(provider))
